@@ -3679,11 +3679,6 @@
     "rule": "inline-path",
     "value": "Settings → Privacy & security → Diagnostics & feedback"
    },
-   "المصدر": {
-    "bucket": "text",
-    "rule": "source-url",
-    "value": "https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization"
-   },
    "نسخة ويندوز": {
     "bucket": "text",
     "rule": "grounded:src",
@@ -3708,9 +3703,16 @@
     "bucket": "est",
     "rule": "grounded:est",
     "value": "🟢 منخفض — إعداد خصوصية قابل للعكس (تقدير)"
+   },
+   "المصدر": {
+    "bucket": "unk",
+    "rule": "source-silent",
+    "value": "غير مذكور في المصدر"
    }
   },
-  "markers": [],
+  "markers": [
+   "المصدر"
+  ],
   "empty": []
  },
  {
@@ -3722,11 +3724,6 @@
     "bucket": "text",
     "rule": "inline-path",
     "value": "Settings → Privacy & security → Diagnostics & feedback"
-   },
-   "المصدر": {
-    "bucket": "text",
-    "rule": "source-url",
-    "value": "https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization"
    },
    "نسخة ويندوز": {
     "bucket": "text",
@@ -3752,9 +3749,16 @@
     "bucket": "est",
     "rule": "grounded:est",
     "value": "🟢 منخفض — إعداد خصوصية قابل للعكس (تقدير)"
+   },
+   "المصدر": {
+    "bucket": "unk",
+    "rule": "source-silent",
+    "value": "غير مذكور في المصدر"
    }
   },
-  "markers": [],
+  "markers": [
+   "المصدر"
+  ],
   "empty": []
  },
  {
@@ -4603,11 +4607,6 @@
     "rule": "inline-path",
     "value": "Settings → Privacy & Security → Recall & snapshots"
    },
-   "المصدر": {
-    "bucket": "text",
-    "rule": "source-url",
-    "value": "https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall"
-   },
    "نسخة ويندوز": {
     "bucket": "text",
     "rule": "grounded:src",
@@ -4627,9 +4626,16 @@
     "bucket": "text",
     "rule": "grounded:src",
     "value": "Settings ← Privacy & Security ← Recall & snapshots ← إيقاف الحفظ وحذف اللقطات"
+   },
+   "المصدر": {
+    "bucket": "unk",
+    "rule": "source-silent",
+    "value": "غير مذكور في المصدر"
    }
   },
-  "markers": [],
+  "markers": [
+   "المصدر"
+  ],
   "empty": []
  },
  {
@@ -5431,7 +5437,7 @@
    "المصدر": {
     "bucket": "text",
     "rule": "source-url",
-    "value": "https://example.com/file.exe"
+    "value": "https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver"
    },
    "نسخة ويندوز": {
     "bucket": "est",
@@ -6768,9 +6774,9 @@
   "title": "13.5. تشغيل Docker داخل WSL2",
   "fills": {
    "المصدر": {
-    "bucket": "text",
-    "rule": "source-url",
-    "value": "http://localhost:8080"
+    "bucket": "doc",
+    "rule": "doc:wsl:page",
+    "value": "https://learn.microsoft.com/en-us/windows/wsl/basic-commands"
    },
    "نسخة ويندوز": {
     "bucket": "est",
@@ -13713,29 +13719,29 @@
     "value": "Windows 11"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "🟢 آمن — تسجيل فقط"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "psr.exe مدمج في Windows — مفيش صلاحيات مسؤول (تقدير)"
    },
    "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + R ← psr.exe"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "ملف HTML فيه كل نقرة ونافذة ووصف للخطوات مع لقطات"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — تسجيل فقط، مفيش تغيير على النظام"
    },
    "المصدر": {
     "bucket": "unk",
@@ -13744,10 +13750,6 @@
    }
   },
   "markers": [
-   "مستوى الخطر",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
   ],
@@ -13759,34 +13761,34 @@
   "title": "2.3. Reliability Monitor",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 آمن — تشخيص وعرض فقط (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "perfmon مدمج — مفيش صلاحيات مسؤول للعرض (تقدير)"
    },
    "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + R ← perfmon /rel"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "رسم بياني يومي لاستقرار النظام من 1 إلى 10 مع أحداث التثبيت والانهيار"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — عرض فقط، مفيش تغيير على النظام"
    },
    "المصدر": {
     "bucket": "unk",
@@ -13795,11 +13797,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
   ],
@@ -13811,34 +13808,34 @@
   "title": "2.4. Resource Monitor (resmon)",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 آمن — تشخيص وعرض فقط (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "resmon مدمج — مفيش صلاحيات مسؤول للعرض (تقدير)"
    },
    "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + R ← resmon"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تبويبات CPU/Memory/Disk/Network تبيّن العمليات والاتصالات والمنافذ النشطة"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — عرض فقط، مفيش تغيير على النظام"
    },
    "المصدر": {
     "bucket": "unk",
@@ -13847,11 +13844,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
   ],
@@ -13868,24 +13860,24 @@
     "value": "تحذير — قد يسبب مشاكل"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "LatencyMon من المطوّر + نفس مدة الاختبار ونفس الحمل عند المقارنة"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "قراءة استرشادية لتأخير DPC/ISR على نفس الجهاز؛ مفيش عتبة واحدة تصلح للكل"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — قياس فقط، مفيش تغيير على النظام"
    },
    "المصدر": {
     "bucket": "unk",
@@ -13894,9 +13886,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
   ],
@@ -13918,37 +13907,33 @@
     "value": "https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — تعطيل نقاط إقلاع (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "عرض كل نقاط الإقلاع (Scheduled Tasks، Drivers، Extensions وغيرها) وإمكانية تعطيلها"
    },
    "التراجع": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "رجّع علامة الصح على العنصر في Autoruns (Enable) وأعد التشغيل"
+   },
+   "الأمر أو المسار": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
+   "الأمر أو المسار"
   ],
   "empty": []
  },
@@ -13973,24 +13958,22 @@
     "value": "https://learn.microsoft.com/en-us/windows/deployment/mbr-to-gpt"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تقرير بحالة الأقراص والأقسام والمساحات بأوامر قراءة فقط"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — أوامر القراءة فقط اللي في البطاقة مش بتغيّر حاجة"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "النتيجة المتوقعة",
    "التراجع"
   ],
   "empty": []
@@ -14006,29 +13989,29 @@
     "value": "Settings → System → Sound → Troubleshoot"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "🟢 منخفض — فحوص أولية آمنة"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "جهاز صوت موصول ومقطع معروف للمقارنة"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تحديد سبب العرض (جهاز/كتم/مؤثرات/تعريف) خطوة بخطوة"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — فحوص تشخيصية، مفيش تغيير دائم"
    },
    "المصدر": {
     "bucket": "unk",
@@ -14037,10 +14020,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
   ],
@@ -14062,32 +14041,27 @@
     "value": "https://support.microsoft.com/en-us/windows/using-system-file-checker-in-windows-365e0031-36b1-6031-f804-8fd86e0ef4ca"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — إصلاح ملفات النظام بيعدّل ملفات Windows (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "DISM بيصلح صورة Windows وSFC بيصلح ملفات النظام التالفة"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — الإصلاح مش بيتراجع؛ لو المشكلة استمرت استخدم نقطة استعادة أو نسخة احتياطية (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -14106,37 +14080,34 @@
     "value": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/windows-boot-issues-troubleshooting"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — UEFI/GPT أو BIOS/MBR"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🔴 عالي — أي تعديل على الإقلاع أو الأقسام (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تحديد سبب No Boot Device واختيار مسار الاسترداد الصح"
    },
    "التراجع": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تشخيص، وأي تغيير على الأقسام مش بيتراجع"
+   },
+   "الأمر أو المسار": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
+   "التراجع",
+   "الأمر أو المسار"
   ],
   "empty": []
  },
@@ -14151,29 +14122,29 @@
     "value": "Settings → Privacy & security → Searching Windows → Advanced indexing"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 آمن — تشخيص وعرض فقط (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Task Manager وResource Monitor + فحص صحة القرص"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تحديد العملية أو القرص المسؤول عن 100% Active time"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — تشخيص فقط"
    },
    "المصدر": {
     "bucket": "unk",
@@ -14182,10 +14153,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
   ],
@@ -14212,30 +14179,27 @@
     "value": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — تحليل فقط (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "رمز التوقف ووقت الحادث وملف التعريف المرجّح كقرينة"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — تحليل فقط"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "النتيجة المتوقعة",
    "التراجع"
   ],
   "empty": []
@@ -14256,36 +14220,32 @@
     "value": "https://support.microsoft.com/en-us/windows/experience/windows-update-troubleshooter"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — تسمية الأداة تختلف حسب الإصدار"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 آمن — أداة تشخيص رسمية (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← System ← Troubleshoot ← Other troubleshooters"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مستكشف أخطاء Windows Update بيشغّل الفحوص ويقترح إصلاحات"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — أداة تشخيص، مفيش تغيير مباشر"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
    "التراجع"
   ],
   "empty": []
@@ -14301,38 +14261,32 @@
     "value": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/repair-a-windows-image"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — إصلاح صورة Windows (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Terminal كمسؤول + مصدر إصلاح (ISO/WIM) لو RestoreHealth محتاج"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تقرير صحة الصورة وإصلاحها بأوامر CheckHealth/ScanHealth/RestoreHealth"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — الإصلاح مش بيتراجع (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -14346,36 +14300,32 @@
     "value": "https://support.microsoft.com/en-us/windows/activation/activate-windows"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — فحص حالة الترخيص (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "slmgr مدمج + ترخيص/مفتاح تملكه"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "عرض حالة الترخيص والتفعيل (slmgr /xpr)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — فحص فقط"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
    "التراجع"
   ],
   "empty": []
@@ -14391,26 +14341,26 @@
     "value": "Windows 10"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — تفعيل Virtualization من BIOS (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Virtualization (Intel VT-x أو AMD-V) مفعّل + wsl --update"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "حل أكواد أخطاء WSL الشائعة (0x80370102، 0x80004005، WslRegisterDistribution)"
    },
    "التراجع": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — البطاقة جدول حلول؛ كل حل بيتراجع بإعداد الجهاز نفسه (تقدير)"
+   },
+   "الأمر أو المسار": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
@@ -14422,11 +14372,7 @@
    }
   },
   "markers": [
-   "مستوى الخطر",
-   "المتطلبات",
    "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -14442,38 +14388,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/wsl/basic-commands"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 (2004 فأحدث) و11 مع WSL2"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — نقل ملفات وإعداد حدود (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مشروع داخل نظام ملفات Linux، وحدود في %UserProfile%\\.wslconfig"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "أداء قراءة/كتابة أفضل لملفات المشروع داخل ~/ بدل /mnt/c"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — نصايح أداء، مفيش تغيير إجباري (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -14481,49 +14421,45 @@
   "id": "m13-4522",
   "title": "م.13.3. مشاكل الشبكة",
   "fills": {
-   "المصدر": {
-    "bucket": "text",
-    "rule": "source-url",
-    "value": "http://localhost:<port"
-   },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 (2004 فأحدث) و11 مع WSL2"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — تشخيص شبكة (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "فحص /etc/resolv.conf وسجلات Windows/WSL"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تحديد سبب عدم وصول WSL للإنترنت أو لخدمات المضيف"
    },
    "التراجع": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — تشخيص فقط"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://learn.microsoft.com/en-us/windows/wsl/networking"
+   },
+   "الأمر أو المسار": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
+   "التراجع",
+   "الأمر أو المسار"
   ],
   "empty": []
  },
@@ -14533,31 +14469,31 @@
   "title": "م.13.4. مشاكل متنوعة",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 (2004 فأحدث) و11 مع WSL2"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — إصلاح ساعة أو إعادة تعيين كلمة مرور (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مقارنة ساعة Linux وWindows + صلاحيات داخل التوزيعة"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "إصلاح ساعة WSL أو استعادة كلمة مرور مستخدم التوزيعة"
    },
    "التراجع": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — إجراءات استرداد (تقدير)"
+   },
+   "الأمر أو المسار": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
@@ -14569,12 +14505,7 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
    "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -14590,29 +14521,29 @@
     "value": "Settings → DVD Drive |"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10/11 Pro وEnterprise وEducation (Hyper-V) (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — إعدادات BIOS وإعدادات VM (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Virtualization وSLAT مفعّلين + ISO للـVM"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "حل أسباب فشل تثبيت Hyper-V أو بدء الـVM أو بطئه"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — جدول حلول؛ كل حل بيتراجع بإعداد الجهاز (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -14621,11 +14552,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []

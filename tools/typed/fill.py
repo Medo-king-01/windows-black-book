@@ -39,6 +39,9 @@ UNK = "غير مذكور في المصدر"
 
 FENCE = re.compile(r"^\s*(```|~~~).*?^\s*\1[^\n]*$", re.M | re.S)
 URL_RE = re.compile(r"https?://[^\s)\]|>\"'،]+")
+# example/placeholder hosts are never a source: a card that shows
+# https://example.com/file.exe or http://localhost:<port> is quoting a sample
+PLACEHOLDER_RE = re.compile(r"example\.(com|org|net)|localhost|127\.0\.0\.1|<[a-z]+>|your[-_]|xxx", re.I)
 ADMIN_RE = re.compile(r"كمسؤول|كمسئول|Run as administrator|Administrator|صلاحيات المسؤول|صلاحيات مسؤول|بصلاحيات إدارية", re.I)
 VER_RE = re.compile(r"Windows\s*(?:11|10|8\.1|8|7)|Win\s*(?:11|10)\b|Windows Server\s*20\d\d|Windows 10/11")
 RISK_RE = re.compile(r"(🔴|⚠️|🟡|🟢)\s*\**\s*(خطر|تحذير|احترس|تنبيه|آمن|منخفض|عالٍ|مرتفع|طبيعي)")
@@ -247,7 +250,7 @@ def fill(cards, simple, verified, grounded=None):
             dom = re.search(r"🔗\s*([a-z0-9][a-z0-9.\-/]*)", text, re.I)
             if dom:
                 put("المصدر", dom.group(1).strip("/"), "text", "site-address")  # quoted as written
-        urls = URL_RE.findall(text)
+        urls = [u for u in URL_RE.findall(text) if not PLACEHOLDER_RE.search(u)]
         if urls:
             put("المصدر", urls[0], "text", "source-url")
         cmd_text = f["الأمر أو المسار"]

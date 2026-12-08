@@ -1134,7 +1134,7 @@ Export-WindowsDriver -Online -Destination "D:\DriversBackup"
 ::: field التراجع
 لا ينطبق — لا تغيير على إعدادات النظام؛ احذف الملف المنزّل أو مجلد النسخ إن لم تحتجه
 ::: field المصدر
-https://example.com/file.exe
+https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver
 ::: end
 
 ::: card
@@ -4941,7 +4941,7 @@ docker run -d -p 127.0.0.1:8080:80 nginx
 ::: field التراجع
 docker rm -f <اسم أو معرّف الحاوية> لإيقافها وحذفها، وdocker rmi nginx لحذف الصورة (تقدير)
 ::: field المصدر
-http://localhost:8080
+https://learn.microsoft.com/en-us/windows/wsl/basic-commands
 ::: end
 
 ::: card

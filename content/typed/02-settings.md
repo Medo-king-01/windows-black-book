@@ -410,7 +410,7 @@ Settings → Privacy & security → Diagnostics & feedback
 ::: field التراجع
 رجّع مستوى Diagnostics & feedback من نفس الصفحة للقيمة السابقة
 ::: field المصدر
-https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization
+غير مذكور في المصدر
 ::: end
 
 ::: card
@@ -441,7 +441,7 @@ Settings → Privacy & security → Diagnostics & feedback
 ::: field التراجع
 رجّع Send optional diagnostic data إلى On من نفس الصفحة
 ::: field المصدر
-https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization
+غير مذكور في المصدر
 ::: end
 
 ::: card
@@ -1273,7 +1273,7 @@ Settings → Privacy & Security → Recall & snapshots
 ::: field التراجع
 Settings ← Privacy & Security ← Recall & snapshots ← إيقاف الحفظ وحذف اللقطات
 ::: field المصدر
-https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall
+غير مذكور في المصدر
 ::: end
 
 ::: card

@@ -1,12 +1,12 @@
 {
  "cards": 419,
  "buckets": {
-  "na": 449,
-  "unk": 619,
-  "text": 280,
+  "na": 461,
+  "unk": 533,
+  "text": 316,
   "type": 296,
-  "doc": 93,
-  "est": 292
+  "doc": 95,
+  "est": 328
  },
  "fields_total": 3771,
  "by_section": {
@@ -18,8 +18,8 @@
   },
   "settings": {
    "cards": 39,
-   "filled": 195,
-   "markers": 26,
+   "filled": 192,
+   "markers": 29,
    "empty": 0
   },
   "commands": {
@@ -72,8 +72,8 @@
   },
   "repair": {
    "cards": 19,
-   "filled": 18,
-   "markers": 103,
+   "filled": 95,
+   "markers": 26,
    "empty": 0
   },
   "refs": {
@@ -88,10 +88,12 @@
   "intro-328",
   "intro-360",
   "m13-4501",
+  "m13-4522",
   "p10-3505",
   "p13-4379",
   "p13-4409",
   "p13-4446",
+  "p13-4466",
   "p14-4554",
   "p14-4594",
   "p16-2398",
