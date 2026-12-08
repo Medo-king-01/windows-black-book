@@ -1,12 +1,12 @@
 {
  "cards": 419,
  "buckets": {
-  "na": 443,
-  "unk": 787,
-  "text": 180,
+  "na": 449,
+  "unk": 619,
+  "text": 280,
   "type": 296,
-  "doc": 92,
-  "est": 231
+  "doc": 93,
+  "est": 292
  },
  "fields_total": 3771,
  "by_section": {
@@ -18,8 +18,8 @@
   },
   "settings": {
    "cards": 39,
-   "filled": 33,
-   "markers": 188,
+   "filled": 195,
+   "markers": 26,
    "empty": 0
   },
   "commands": {
@@ -109,6 +109,7 @@
   "p24-730",
   "p27-3404",
   "p27-3437",
+  "p28-2792",
   "p28-2816",
   "p3-812",
   "p3-842",

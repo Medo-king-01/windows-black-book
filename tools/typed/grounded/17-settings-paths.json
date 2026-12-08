@@ -1,0 +1,7 @@
+{
+ "intro-121": {"الأمر أو المسار": ["Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ← Disable", "src"]},
+ "intro-176": {"الأمر أو المسار": ["Win + R ← powercfg.cpl ← Show additional plans ← High performance", "src"]},
+ "intro-193": {"الأمر أو المسار": ["Win + R ← sysdm.cpl ← Advanced ← Performance ← Settings ← Custom", "src"]},
+ "intro-284": {"الأمر أو المسار": ["Win + R ← sysdm.cpl ← Advanced ← Performance ← Settings ← Advanced ← Virtual memory ← Change", "src"]},
+ "p26-4707": {"الأمر أو المسار": ["Windows Security ← App & browser control ← Smart App Control", "src"]}
+}

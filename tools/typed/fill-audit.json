@@ -3340,32 +3340,27 @@
     "value": "https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Task Manager — مفيش صلاحيات مسؤول مطلوبة لتعطيل برنامج بدء تشغيل (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "البرامج المعطّلة ما بتشتغلش تلقائياً مع الإقلاع، فيقل عدد العمليات وقت الإقلاع (تقدير)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Task Manager ← Startup apps ← اختر البرنامج ← Enable"
+   },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ← Disable"
    }
   },
-  "markers": [
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -3379,19 +3374,19 @@
     "value": "Windows 10، Windows 11"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Settings — مفيش صلاحيات مسؤول (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "التطبيقات المقيدة ما بتحدّثش بياناتها ولا بتبعتش إشعارات وهي في الخلفية (تقدير)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← Privacy ← Background apps ← رجّع Let apps run in the background إلى On، أو Background apps permissions إلى Always لكل تطبيق"
    },
    "المصدر": {
     "bucket": "unk",
@@ -3400,9 +3395,6 @@
    }
   },
   "markers": [
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -3418,38 +3410,32 @@
     "value": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 — powercfg.cpl موجود في الاتنين (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "خطة High performance ممكن تكون مخفية؛ تظهر بعد Show additional plans"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "خطة الطاقة النشطة تبقى High performance، فالاستجابة تتحسن على حساب استهلاك الكهرباء والحرارة (تقدير)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "powercfg.cpl ← اختر Balanced"
+   },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + R ← powercfg.cpl ← Show additional plans ← High performance"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -3458,29 +3444,29 @@
   "title": "أ. ضبط المؤثرات المرئية لأفضل أداء",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 — نفس المسار sysdm.cpl (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "System Properties ← Advanced ← Performance Settings؛ التغيير على مستوى المستخدم (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "الحركات والظلال والشفافية تتوقف، وده بيقلل حمل GPU/CPU على الأجهزة المتوسطة (تقدير)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "System Properties ← Advanced ← Performance ← Settings ← اختر Let Windows choose what's best for my computer"
+   },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + R ← sysdm.cpl ← Advanced ← Performance ← Settings ← Custom"
    },
    "المصدر": {
     "bucket": "unk",
@@ -3489,11 +3475,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -3514,20 +3495,17 @@
     "value": "https://devblogs.microsoft.com/directx/hardware-accelerated-gpu-scheduling/"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 (2004 فأحدث) و11 — الخيار يظهر فقط لو الكرت والتعريف بيدعموه"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← System ← Display ← Graphics ← Change default graphics settings ← Hardware-Accelerated GPU Scheduling: Off ثم أعد التشغيل"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -3536,24 +3514,24 @@
   "title": "أ. تفعيل Storage Sense",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 — الخيارات المتاحة تختلف حسب البناء (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مساحة على قرص النظام، ومراجعة خيارات الحذف قبل التفعيل"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Storage Sense بيحذف الملفات المؤقتة ومحتويات السلة وDownloads حسب الجدول اللي تختاره"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← System ← Storage ← Storage Sense: Off"
    },
    "المصدر": {
     "bucket": "unk",
@@ -3562,10 +3540,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -3581,38 +3555,32 @@
     "value": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/how-to-determine-the-appropriate-page-file-size-for-64-bit-versions-of-windows"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "صلاحيات مسؤول لتغيير حجم ملف الترحيل + إعادة تشغيل (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "ملف الترحيل بيدعم الذاكرة الملتزم بها وتفريغ الأعطال؛ الإدارة التلقائية هي الافتراضي الموصى به"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "System Properties ← Advanced ← Performance ← Advanced ← Virtual memory ← ✔ Automatically manage paging file size for all drives"
+   },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + R ← sysdm.cpl ← Advanced ← Performance ← Settings ← Advanced ← Virtual memory ← Change"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -3626,38 +3594,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/win32/com/clsid-key-hklm"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مجلد جديد على سطح المكتب أو أي مسار، والاسم بالـCLSID بالحرف"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مجلد بيفتح لوحة تحكم مطورة فيها أدوات إدارة كثيرة"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "احذف المجلد — مفيش تغيير على النظام"
+   },
+   "مستوى الخطر": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "🟢 آمن — إنشاء مجلد فقط"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -3671,29 +3633,29 @@
     "value": "gpedit.msc"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — gpedit.msc مش مدرج رسمياً في طبعة Home"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "طبعة Windows بتدعم Group Policy (Pro/Enterprise/Education) أو إدارة مركزية"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "توضيح إن تعديل السياسات محتاج طبعة مدعومة؛ مفيش تنفيذ في البطاقة"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة توضيح، مفيش تغيير على النظام"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — قراءة وتوضيح (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -3702,10 +3664,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
   ],
@@ -3727,38 +3685,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — الخيارات تختلف حسب الطبعة وسياسة المؤسسة"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← Privacy & security ← Diagnostics & feedback"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تقليل مستوى بيانات التشخيص الاختيارية مع إبقاء ما يحتاجه التحديث والدعم"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "رجّع مستوى Diagnostics & feedback من نفس الصفحة للقيمة السابقة"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — إعداد خصوصية قابل للعكس (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -3777,38 +3729,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — الخيارات تختلف حسب الطبعة والسياسة"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← Privacy & security ← Diagnostics & feedback"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "إيقاف إرسال البيانات التشخيصية الاختيارية مع بقاء المطلوب للتشغيل"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "رجّع Send optional diagnostic data إلى On من نفس الصفحة"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — إعداد خصوصية قابل للعكس (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -3817,29 +3763,29 @@
   "title": "5.3. إدارة التطبيقات في الخلفية (المستوى المتقدم)",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "PowerShell (يفضّل تشغيله كمسؤول لتعديل صلاحيات الحزم) (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "عرض التطبيقات المثبتة وأسمائها الكاملة، وحظر إذن الخلفية لتطبيق محدد"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← Apps ← Installed apps ← Advanced options ← Background apps permissions: Always"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — تعديل صلاحيات تطبيقات UWP (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -3848,11 +3794,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -3863,29 +3804,29 @@
   "title": "لـ NVIDIA",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — إعدادات تعريف NVIDIA على أي إصدار Windows مدعوم"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "كرت NVIDIA وتعريف مثبّت + NVIDIA Control Panel"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تطبيق الإعدادات على كل التطبيقات (Global) أو على لعبة محددة (Program Settings)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "NVIDIA Control Panel ← Manage 3D Settings ← Restore Defaults (تقدير)"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 منخفض إلى متوسط — إعدادات عرض وتعريف (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -3895,10 +3836,6 @@
   },
   "markers": [
    "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -3914,37 +3851,33 @@
     "value": "https://www.nvidia.com/en-us/support/"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — إعدادات تعريف AMD على أي إصدار Windows مدعوم"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "كرت AMD وبرنامج AMD Software: Adrenalin Edition"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تطبيق ملف تعريف الأداء والإعدادات المختارة على الألعاب"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "AMD Software ← Gaming ← Global Graphics ← Reset إلى الافتراضي (تقدير)"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 منخفض إلى متوسط — إعدادات عرض وتعريف (تقدير)"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
+   "نسخة ويندوز"
   ],
   "empty": []
  },
@@ -3954,24 +3887,24 @@
   "title": "5.10. تعطيل Hardware Acceleration في المتصفحات",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — إعداد متصفح (Chrome/Edge/Firefox) على أي إصدار Windows"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "متصفح حديث، والإعداد من صفحة إعدادات المتصفح نفسه"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "المتصفح يعرض الصفحات بدون تسريع GPU؛ مفيد فقط عند مشاكل رسومية"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "رجّع Use hardware acceleration إلى On، أو فعّل Use recommended performance settings"
    },
    "المصدر": {
     "bucket": "unk",
@@ -3981,9 +3914,6 @@
   },
   "markers": [
    "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4004,32 +3934,27 @@
     "value": "https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/overview"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 — بعض ميزات Storage Spaces في الإصدارات المتقدمة (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مساحة تخزين منطقية بمساحة أكبر حسب النوع (Simple/Mirror/Parity)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Control Panel ← Storage Spaces ← Delete pool بعد نقل البيانات (تقدير)"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — إدارة أقراص وبيانات (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4038,24 +3963,24 @@
   "title": "16.6. WriteCache Policy للـ SSD",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "SSD + Device Manager؛ يفضّل جهاز ببطارية أو UPS"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تمكين write caching يسرّع الكتابة على SSD، مع خطر فقدان بيانات غير محفوظة عند انقطاع الكهرباء"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Device Manager ← Disk Drives ← SSD ← Properties ← Policies ← ألغِ Enable write caching on the device"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4064,10 +3989,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4078,24 +3999,24 @@
   "title": "16.7. ReadyBoost - السر المنسي لأجهزة HDD",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — ReadyBoost موجود، لكنه مش مفيد مع SSD"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "فلاشة USB 3.0 وجهاز بـHDD أو RAM أقل من 8GB"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows بيستخدم الفلاشة ككاش لتسريع قراءة الملفات من الـHDD"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Properties ← ReadyBoost ← Do not use this device"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4104,10 +4025,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4122,38 +4039,34 @@
     "rule": "version-mention",
     "value": "Windows 11"
    },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "powercfg مدمج؛ الاستعلام ما بيحتاجش صلاحيات مسؤول (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "عرض الخطة النشطة وإعداداتها بدون تعديل"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة استعلام فقط"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — قراءة فقط (تقدير)"
    },
    "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options"
    }
   },
   "markers": [
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -4168,29 +4081,29 @@
     "value": "Settings → System → Sound"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "جهاز إخراج/إدخال موصول ومعرّف"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "اختيار جهاز الصوت الافتراضي الصحيح للإخراج والإدخال"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← System ← Sound ← رجّع الجهاز السابق كافتراضي"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — إعداد قابل للعكس (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4199,11 +4112,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4219,29 +4127,29 @@
     "value": "Settings → Accessibility → Audio"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — الخيارات تظهر حسب التعريف"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تعريف صوت يدعم المؤثرات (Equalizer/Spatial)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تطبيق أو إيقاف المؤثرات لتشخيص الفرق في الصوت"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "أعد تفعيل Disable all enhancements أو رجّع المؤثرات لحالتها السابقة"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — إعداد قابل للعكس (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4250,11 +4158,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4270,29 +4173,29 @@
     "value": "Control Panel → Playback → Properties → Advanced"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Sound Control Panel ← Playback ← Properties ← Advanced"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تثبيت تنسيق التشغيل والسماح أو المنع للوضع الحصري (Exclusive mode)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "رجّع التنسيق الافتراضي وأعد تفعيل Allow applications to take exclusive control of this device"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — إعداد قابل للعكس (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4301,11 +4204,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4316,29 +4214,29 @@
   "title": "9.2. إعدادات كرت الشبكة المتقدمة",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "تعريف الشبكة + Device Manager؛ بعض الخيارات تحتاج صلاحيات مسؤول (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تغيير سلوك كرت الشبكة حسب القيم المختارة (التجوال، القدرة، إلخ)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Device Manager ← Network Adapters ← Properties ← Advanced ← Restore Defaults أو رجّع كل خيار لقيمته (تقدير)"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — إعدادات شبكة قد تقطع الاتصال مؤقتاً (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4347,11 +4245,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4367,32 +4260,27 @@
     "value": "https://1.1.1.1/dns/"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — المسار تحت Advanced network settings في Win11"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "صلاحيات مسؤول لتعديل خصائص المحول (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "الجهاز بيستخدم محلل DNS المختار؛ التأثير في زمن حل الأسماء فقط"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "IPv4 Properties ← Obtain DNS server address automatically"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4401,24 +4289,24 @@
   "title": "9.5. تعطيل بروتوكولات",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مافيش مشاركة ملفات أو طابعات ولا Remote Desktop داخلي"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "عدد الخدمات اللي بتستمع على الشبكة يقل، فيقل السطح الهجومي"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "أعد تحديد File and Printer Sharing for Microsoft Networks وClient for Microsoft Networks في خصائص المحول"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4427,10 +4315,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4446,38 +4330,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10/11 Pro وEnterprise — gpedit مش في Home (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "طبعة فيها Group Policy + كلمة مرور أو فلاش USB عند الإقلاع"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "BitLocker يشتغل على جهاز بدون TPM مع مصادقة إضافية عند الإقلاع"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "رجّع السياسة إلى Not Configured، وفكّ التشفير قبل تعطيل BitLocker (تقدير)"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — تشفير قرص؛ فقدان مفتاح الاسترداد يعني فقدان البيانات (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4491,38 +4369,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/wsl/wsl-config"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 (2004 فأحدث) و11 مع WSL2 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "WSL2 مثبت + ملف %UserProfile%\\.wslconfig"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "حدود موارد VM الـWSL2 (ذاكرة/معالجات/swap) بدل الاستهلاك غير المحدود"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "احذف ملف .wslconfig أو امسح الأسطر، ثم wsl --shutdown (تقدير)"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — حدود غير مناسبة تعطّل عمليات Linux (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4531,29 +4403,29 @@
   "title": "14.2. إنشاء جهاز افتراضي (VM)",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10/11 Pro وEnterprise وEducation (Hyper-V) (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Hyper-V مفعّل + ISO مرخّص + مساحة كافية + vSwitch موجود"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "جهاز افتراضي Generation 2 بذاكرة 4GB وقرص VHD جديد"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Remove-VM -Name 'TestVM' ثم احذف ملفات الـVHD (تقدير)"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — إنشاء VM بياكل مساحة وموارد (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4562,11 +4434,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4587,19 +4454,19 @@
     "value": "صلاحيات المسؤول (Administrator)"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10/11 Pro مع Hyper-V (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "نقل الجلسة عبر HvSocket مع اختيار الموارد المحلية المشاركة من VMConnect"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Set-VM -VMName 'TestVM' -EnhancedSessionTransportType Auto، أو عطّل Enhanced Session Mode (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4608,9 +4475,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4630,27 +4494,23 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview"
    },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "ميزة Containers-DisposableClientVM مفعّلة وWindows Sandbox متاح من قائمة Start"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Disable-WindowsOptionalFeature -Online -FeatureName 'Containers-DisposableClientVM' أو ألغِ التحديد من Windows features"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟢 منخفض — ميزة معزولة وقابلة للإيقاف (تقدير)"
    }
   },
-  "markers": [
-   "مستوى الخطر",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4664,24 +4524,24 @@
     "value": "منخفض — قراءة فقط بلا تغيير"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10/11 Pro وEnterprise وEducation (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows Sandbox مفعّل + ملف .wsb"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تشغيل Sandbox بدون شبكة وبدون vGPU وبحد ذاكرة 4GB"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "اقفل الـSandbox — الإعدادات في ملف .wsb ومش بتتغير على المضيف"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4690,10 +4550,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4709,38 +4565,32 @@
     "value": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 11 (بس) — وغالباً متاح على تثبيت نظيف (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 11 بحالة تثبيت نظيفة؛ الخيار مش متاح دايماً بعدين (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows بيحظر التطبيقات غير الموثوقة حسب السمعة والتوقيع"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows Security ← App & browser control ← Smart App Control ← Off — والرجوع لـOn مش مضمون بدون إعادة تثبيت"
+   },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows Security ← App & browser control ← Smart App Control"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4759,32 +4609,27 @@
     "value": "https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "أجهزة Copilot+ فقط (Windows 11)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "جهاز Copilot+ مؤهل + Windows Hello"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "حفظ لقطات دورية مشفّرة محلياً للبحث في المحتوى السابق"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← Privacy & Security ← Recall & snapshots ← إيقاف الحفظ وحذف اللقطات"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4803,24 +4648,22 @@
     "value": "https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/tpm-fundamentals"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "TPM موجود ومفعّل من UEFI/BIOS + صلاحيات مسؤول"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "عرض حالة TPM (Present/Ready/Enabled/Owned) بدون تغيير"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة فحص؛ مسح TPM إجراء استرداد مش قابل للتراجع"
    }
   },
   "markers": [
-   "المتطلبات",
-   "النتيجة المتوقعة",
    "التراجع"
   ],
   "empty": []
@@ -4841,20 +4684,17 @@
     "value": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/use-auto-hdr-for-better-gaming-in-windows"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "توسيع السطوع والألوان لألعاب SDR متوافقة عند عرضها على شاشة HDR"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← System ← Display ← HDR ← Auto HDR: Off"
    }
   },
-  "markers": [
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -4863,24 +4703,24 @@
   "title": "29.2. تخصيص Quick Settings وشريط المهام",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 11 — Quick Settings وWin + A"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Settings — مفيش صلاحيات مسؤول (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "ترتيب أزرار Quick Settings وتخصيص عناصر شريط المهام وأسطح المكتب الافتراضية"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Settings ← Personalization ← Taskbar ← رجّع العناصر، وأعد ترتيب أزرار Quick Settings يدوياً (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4889,10 +4729,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4908,24 +4744,24 @@
     "value": "Settings → Personalization → Taskbar → Widgets: Off"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 11 — خيار Widgets في شريط المهام"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Settings — مفيش صلاحيات مسؤول (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "زر Widgets يختفي من شريط المهام (من غير إزالة الحزمة)"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Settings ← Personalization ← Taskbar ← Widgets: On"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4934,10 +4770,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4948,24 +4780,24 @@
   "title": "29.4. ميزات متفرقة جديدة في Windows 11 2026",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 11 — ضغط 7z/TAR من 24H2 فأحدث"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 11 24H2 فأحدث لصيغ 7z/TAR"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "ضغط الملفات بصيغ ZIP/7z/TAR من قائمة سياق File Explorer"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — الضغط بينتج ملف جديد؛ امسحه لو مش محتاجه (تقدير)"
    },
    "المصدر": {
     "bucket": "unk",
@@ -4974,10 +4806,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع",
    "المصدر"
   ],
   "empty": []
@@ -4993,38 +4821,32 @@
     "value": "https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "PowerShell + مسار محمي للسكربت + اختبار السكربت يدوياً قبل الجدولة"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "مهمة مجدولة بتشغّل السكربت تحت حساب محدود الصلاحيات"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Unregister-ScheduledTask -TaskName '<اسم المهمة>' أو احذفها من Task Scheduler"
+   },
+   "مستوى الخطر": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — مهمة مجدولة بتنفّذ سكربت تلقائياً (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
