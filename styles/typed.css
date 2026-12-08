@@ -44,7 +44,7 @@
 }
 .tf dd {
   margin: 0; padding: .62rem .85rem .62rem 0; border-bottom: 1px solid var(--grid-line); font-size: .88rem; line-height: 1.85;
-  min-width: 0; overflow-wrap: anywhere; align-self: start;
+  min-width: 0; overflow-wrap: break-word; align-self: start;
 }
 .tf dd > *:first-child { margin-top: 0; }
 .tf dd > *:last-child { margin-bottom: 0; }
@@ -54,6 +54,16 @@
 .tf.is-empty dd { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--grid-line) 6px 7px); }
 .tf-none { color: var(--brand-mid); font-weight: 800; }
 .tf dd figure.code { margin: .35rem 0; }
+/* tables inside a field: ruled rows like the book's own reference tables, so a
+   Latin cell keeps its column width instead of being squeezed one letter per line */
+.tf dd table { width: 100%; border-collapse: collapse; margin: .5rem 0 .7rem; font-size: .92em; line-height: 1.75; }
+.tf dd th, .tf dd td {
+  padding: .45rem .65rem; border-bottom: 1px solid var(--border-color);
+  text-align: start; vertical-align: top; overflow-wrap: break-word;
+}
+.tf dd th { font-weight: 800; border-bottom-width: 2px; }
+.tf dd tr:last-child td { border-bottom: 0; }
+
 
 @media (max-width: 720px) {
   .tfields { grid-template-columns: 1fr; }
