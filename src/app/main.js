@@ -10,6 +10,7 @@ import { createTyped } from '../features/typed/typed.js';
 import { bindBookmarkButton, bindSectionBookmarkButton } from '../features/bookmarks/bookmarks.js';
 import { initScrollProgress, updateReadingProgress } from '../features/progress/progress.js';
 import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.js';
+import { applyBidi } from '../utils/bidi.js';
 
 /* الكتاب الأسود لنظام Windows — منطق الواجهة التفاعلية */
 (() => {
@@ -49,6 +50,15 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     toast('حجم خط القراءة: ' + state.font + 'px');
   });
 
+  /* Every view goes through setView so mixed Arabic/Latin text is laid out the same
+     way everywhere: Latin runs isolated, whole-Latin values left-to-right. */
+  function setView(html) {
+    const view = $('#view');
+    view.innerHTML = html;
+    applyBidi(view);
+    return view;
+  }
+
   /* ---------------- routing ---------------- */
   function typedHref(chapterKey) {
     const sectionId = B.typed?.chapterMap?.[chapterKey];
@@ -70,7 +80,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     document.body.classList.toggle('reader-active', Boolean(r.c) || Boolean(r.t) || Boolean(r.page));
     if (r.page) {
       currentChapter = null;
-      $('#view').innerHTML = typedView.renderPage(r.page);
+      setView(typedView.renderPage(r.page));
       typedView.bind($('#view'));
       window.scrollTo({ top: 0, behavior: 'auto' });
       $('#progress-line').style.width = '0';
@@ -96,7 +106,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
       state.typedRead.add(id); save();
       updateReadingProgress({ state, order: B.typed.sections.map((section) => section.id), read: state.typedRead });
     }
-    $('#view').innerHTML = id ? typedView.renderSection(id, cardId) : typedView.renderIndex();
+    setView(id ? typedView.renderSection(id, cardId) : typedView.renderIndex());
     typedView.bind($('#view'));
     $('#progress-line').style.width = '0';
   }
@@ -142,7 +152,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     const started = state.typedRead.size > 0;
     const checksDone = m.checklist.filter((_, i) => state.checks[i]).length;
     document.title = 'الكتاب الأسود لنظام Windows — قارئ رقمي تفاعلي';
-    $('#view').innerHTML = `
+    setView(`
       <section class="hero rise">
         <div class="vignette-grid"></div>
         <div class="hero-grid">
@@ -199,7 +209,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
         </div>`).join('')}
       </div>
 
-      `;
+      `);
 
     $$('[data-check]').forEach((cb) => cb.addEventListener('change', () => {
       state.checks[cb.dataset.check] = cb.checked;

@@ -1,6 +1,7 @@
 import { $, $$, fmt, esc } from '../../utils/dom.js';
 import { createModal } from '../../components/modal.js';
 import { normalize, highlightText } from '../../utils/text.js';
+import { applyBidi } from '../../utils/bidi.js';
 
 const SUGGESTIONS = ['DNS', 'SysMain', 'winget', 'CHKDSK', 'Get-Process', 'الشاشة الزرقاء', 'Nagle', 'BitLocker', 'Telemetry', 'WSL'];
 
@@ -66,6 +67,7 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
     if (!terms.length) {
       hits = [];
       results.innerHTML = `<div class="empty-state"><b>ابحث في ${fmt(index.length)} مقطعاً من الكتاب</b>جرّب إحدى الكلمات:<div class="suggest">${SUGGESTIONS.map((word) => `<button type="button" data-sg="${esc(word)}">${esc(word)}</button>`).join('')}</div></div>`;
+      applyBidi(results);
       $$('[data-sg]', results).forEach((button) => button.addEventListener('click', () => {
         $('#search-input').value = button.dataset.sg;
         doSearch();
@@ -95,6 +97,7 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
     $('#search-count').innerHTML = `<span class="mono">${fmt(hits.length)}</span>&nbsp;نتيجة`;
     if (!shown.length) {
       results.innerHTML = `<div class="empty-state"><b>لا توجد نتائج لـ «${esc(raw)}»</b>جرّب كلمة أقصر، أو اسم الأمر بالإنجليزية، أو وسّع النطاق إلى «الكل».</div>`;
+      applyBidi(results);
       return;
     }
     results.innerHTML = shown.map(({ entry }, i) => {
@@ -104,6 +107,7 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
         <div class="rt">${highlightText(entry.t, terms, esc)}</div>
         <div class="rx">${snippet(entry.x.trim(), terms)}</div></a>`;
     }).join('');
+    applyBidi(results);
     $$('.r', results).forEach((link) => link.addEventListener('click', () => {
       closeSearch();
       const route = parseRoute();

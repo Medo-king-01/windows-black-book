@@ -1,4 +1,5 @@
 import { $, $$ } from '../../utils/dom.js';
+import { applyBidi } from '../../utils/bidi.js';
 import { store } from '../../services/storage.js';
 import { updateReadingProgress } from '../progress/progress.js';
 
@@ -109,6 +110,7 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
     updateReadingProgress({ state, order: book.typed.sections.map((section) => section.id), read: state.typedRead });
     markActiveNav();
     applyFilter();
+    applyBidi($('#sidebar'));
   }
 
   $('#side-filter').addEventListener('input', applyFilter);

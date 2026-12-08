@@ -30,3 +30,22 @@
 .rise { animation: riseIn var(--motion-base) var(--ease-brand) both; animation-delay: calc(var(--i, 0) * 60ms); }
 @keyframes flash { 0% { background: rgba(229, 39, 41, .18); } 100% { background: transparent; } }
 .flash { animation: flash 1.6s var(--ease-brand); border-radius: .5rem; }
+
+/* ---------- mixed Arabic/Latin text (direction only) ----------
+   src/utils/bidi.js wraps every Latin run inside Arabic text in
+   <bdi class="lat" dir="ltr">. The isolate keeps the run's own order, brackets
+   and punctuation from swapping with the Arabic around it, so a command, path
+   or registry key stays readable in the middle of an Arabic sentence.
+   Nothing here touches colour, type or the identity: only direction, wrapping
+   and alignment of mixed text. */
+bdi.lat { unicode-bidi: isolate; direction: ltr; }
+bdi.lat, bdi.lat * { word-break: normal; overflow-wrap: break-word; }
+/* short values (842–851, Windows 11, a file name) stay on one line */
+bdi.lat.lat-nb { white-space: nowrap; }
+/* inline <code>/<kbd> holding a command: isolated in place, like the run above */
+.lat-atomic { unicode-bidi: isolate; direction: ltr; }
+
+/* A field whose whole value is Latin (a command, path, URL, key sequence): laid
+   out left-to-right and flush left, the way the code blocks above it read, while
+   its Arabic label stays on the right. */
+.tf dd.is-ltr, .tsimple-body.is-ltr { direction: ltr; text-align: left; }
