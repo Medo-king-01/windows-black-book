@@ -1,4 +1,5 @@
 <!-- typed-section: 03-commands-1 -->
+<!-- entry: intro|7|1 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.7. قياس الأداء الأساسي قبل أي تعديل (Baseline Measurement) › الأسطر 328–346 -->
 ##### أ. قياس الأداء العام بـ WinSAT (مدمج في Windows)
 
 ```cmd
@@ -19,6 +20,7 @@ C:\Windows\Performance\WinSAT\DataStore\
 
 > ⚠️ **سجّل النتائج** في ملف نصي أو صورة قبل المتابعة.
 
+<!-- entry: intro|7|2 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.7. قياس الأداء الأساسي قبل أي تعديل (Baseline Measurement) › الأسطر 348–358 -->
 ##### ب. قياس سرعة القرص
 
 **الطريقة السريعة (Task Manager):**
@@ -31,6 +33,7 @@ Ctrl + Shift + Esc → Performance → Disk
 - **CrystalDiskMark** (مجاني): يقيس سرعة القراءة/الكتابة التسلسلية والعشوائية
 - **الرابط:** https://crystalmark.info/en/software/crystaldiskmark/
 
+<!-- entry: intro|7|3 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.7. قياس الأداء الأساسي قبل أي تعديل (Baseline Measurement) › الأسطر 360–371 -->
 ##### ج. قياس وقت الإقلاع
 
 ```powershell
@@ -44,6 +47,7 @@ Event Viewer → Windows Logs → System
 → ابحث عن Event ID: 6013 (وقت التشغيل)
 ```
 
+<!-- entry: p1|2|2 origin: الجزء الأول: الأساسيات التقنية › 1.2. Hybrid Boot و Fast Startup › الأسطر 423–433 -->
 ##### كيفية الإغلاق الحقيقي (Full Shutdown)
 
 **الطريقة الأولى:** اضغط Shift أثناء النقر على Shut down
@@ -56,6 +60,7 @@ shutdown /s /t 0
 **لتعطيل Fast Startup مع الإبقاء على Hibernate:** افتح **Control Panel → Power Options → Choose what the power buttons do → Change settings that are currently unavailable**، ثم أزل خيار **Turn on fast startup** إذا كان متاحاً. لا تستخدم `powercfg /h off` لهذا الغرض؛ فهو يعطّل Hibernate وFast Startup معاً ويحذف ملف الإسبات، وحجم المساحة المحررة ليس ثابتاً ويساوي RAM بالضرورة.
 > 📚 **مرجع:** [Microsoft - Fast Startup](https://learn.microsoft.com/en-us/windows/win32/power/system-power-states)
 
+<!-- entry: p2|6|2 origin: الجزء الثاني: أدوات Windows المدمجة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 546–566 -->
 ##### Get-HotFix — التحديثات المثبتة
 
 > **الفئة:** System Diagnostics · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -78,6 +83,7 @@ Get-HotFix | Sort InstalledOn -Descending | Select -First 10
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-hotfix>
 
+<!-- entry: p2|6|3 origin: الجزء الثاني: أدوات Windows المدمجة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 568–588 -->
 ##### Get-ComputerInfo — تقرير شامل
 
 > **الفئة:** System Diagnostics · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -100,6 +106,7 @@ Get-ComputerInfo | Select WindowsVersion,OsBuildNumber,CsProcessors,BiosVersion,
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-computerinfo>
 
+<!-- entry: p2|6|5 origin: الجزء الثاني: أدوات Windows المدمجة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 610–630 -->
 ##### Get-WindowsCapability — ميزات اختيارية
 
 > **الفئة:** Windows Hidden Commands & Features · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -122,6 +129,7 @@ Get-WindowsCapability -Online | Where State -eq Installed | Select Name
 - **التراجع/الإزالة:** Remove-WindowsCapability -Online -Name <Name>
 - **المرجع:** <https://learn.microsoft.com/powershell/module/dism/get-windowscapability>
 
+<!-- entry: p2|6|6 origin: الجزء الثاني: أدوات Windows المدمجة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 632–650 -->
 ##### البرامج المثبّتة من السجل
 
 > **الفئة:** System Diagnostics · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -142,6 +150,7 @@ Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*,HKL
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-itemproperty>
 
+<!-- entry: p2|6|7 origin: الجزء الثاني: أدوات Windows المدمجة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 652–678 -->
 ##### DISM /Get-Features — فحص ميزات Windows
 
 > **الفئة:** Windows Hidden Commands & Features · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص/معلومات · **الخطورة:** منخفضة للقراءة فقط؛ تغيير الميزة يتطلب مراجعة توافق وصلاحيات Administrator
@@ -169,6 +178,7 @@ DISM /Online /Get-Features /Format:Table
 
 
 <!-- book-chapter:p24 -->
+<!-- entry: p3|1|1 origin: الجزء الثالث: CMD المتقدم › 3.1. أوامر CMD المتقدمة › الأسطر 812–829 -->
 ##### WMIC (Windows Management Instrumentation)
 
 > ⚠️ **ملاحظة:** تم إهمال هذه الأداة رسمياً في Windows 10/11. استخدم PowerShell بدلاً منها للمهام الجديدة. الأوامر التالية مُدرجة للتوافق مع الأنظمة القديمة فقط.
@@ -188,6 +198,7 @@ wmic baseboard get product,Manufacturer,version,serialnumber
 > ```
 > 📚 **مرجع:** [Microsoft - WMIC Deprecation](https://learn.microsoft.com/en-us/windows/win32/wmisdk/wmic)
 
+<!-- entry: p3|1|2 origin: الجزء الثالث: CMD المتقدم › 3.1. أوامر CMD المتقدمة › الأسطر 831–840 -->
 ##### Cipher (الحذف الآمن)
 
 > ⚠️ **تحذير:** هذا الأمر يستغرق ساعات طويلة ويمنع استعادة البيانات نهائيًا.
@@ -199,6 +210,7 @@ cipher /w:C:
 > 💡 **نصيحة:** استبدل `C:` بالقرص المستهدف. تأكد من وجود مساحة كافية.
 > 📚 **مرجع:** [Microsoft - Cipher](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cipher)
 
+<!-- entry: p3|1|3 origin: الجزء الثالث: CMD المتقدم › 3.1. أوامر CMD المتقدمة › الأسطر 842–851 -->
 ##### Driverquery (كشف التعريفات)
 
 **تقرير كامل عن التعريفات:**
@@ -210,6 +222,7 @@ driverquery /v /fo list > C:\drivers_report.txt
 > driverquery /v | findstr "False"
 > ```
 
+<!-- entry: p3|2|1 origin: الجزء الثالث: CMD المتقدم › 3.2. إدارة الصلاحيات (NTFS Permissions) › الأسطر 855–860 -->
 ##### الاستيلاء على الملكية (Take Ownership)
 
 ```cmd
@@ -217,6 +230,7 @@ takeown /f "C:\Windows\System32\example.exe" /a
 ```
 > `/a` تعطي الملكية لمجموعة Administrators وليس للمستخدم الحالي.
 
+<!-- entry: p3|2|2 origin: الجزء الثالث: CMD المتقدم › 3.2. إدارة الصلاحيات (NTFS Permissions) › الأسطر 862–868 -->
 ##### منح صلاحيات كاملة
 
 ```cmd
@@ -225,6 +239,7 @@ icacls "C:\Windows\System32\example.exe" /grant Administrators:F
 > 💡 **للتراجع:** `icacls "..." /reset`
 > 📚 **مرجع:** [Microsoft - Icacls](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/icacls)
 
+<!-- entry: p3|3|0 origin: الجزء الثالث: CMD المتقدم › 3.3. شبكات CMD المتقدمة › الأسطر 870–888 -->
 #### 3.3. شبكات CMD المتقدمة
 
 **عرض كلمة مرور شبكة Wi-Fi محفوظة (لشبكتك/جهازك فقط):**
@@ -246,6 +261,7 @@ ipconfig /flushdns
 > 📚 **مرجع:** [Microsoft - Netsh](https://learn.microsoft.com/en-us/windows-server/networking/technologies/netsh/netsh)
 
 
+<!-- entry: p3|4|1 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 895–912 -->
 ##### robocopy /E /L — معاينة نسخ دون حذف
 
 > **الفئة:** File & Directory Operations · **البيئة:** CMD · **النوع:** معاينة · **الخطورة:** منخفضة مع `/L`
@@ -265,6 +281,7 @@ robocopy D:\Src E:\Backup /E /R:2 /W:2 /MT:8 /L /NP /NDL
 - **التراجع:** النسخ المنفذ قابل للكتابة فوق الملفات؛ احتفظ بنسخ منفصلة واختبر استعادة عينة.
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/robocopy>
 
+<!-- entry: p3|4|2 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 914–934 -->
 ##### certutil -hashfile / Get-FileHash
 
 > **الفئة:** File & Directory Operations · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -287,6 +304,7 @@ Get-FileHash .\file.iso -Algorithm SHA256
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-filehash>
 
+<!-- entry: p3|4|4 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 959–979 -->
 ##### attrib — كشف وإخفاء الملفات
 
 > **الفئة:** Windows Hidden Commands & Features · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** عادي
@@ -309,6 +327,7 @@ attrib -h -s /s /d E:\*
 - **التراجع/الإزالة:** attrib +h +s
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/attrib>
 
+<!-- entry: p3|4|5 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 981–1001 -->
 ##### mklink — روابط رمزية ووصلات
 
 > **الفئة:** Windows Hidden Commands & Features · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator (للرمزية /D ما لم يُفعّل Developer Mode)
@@ -331,6 +350,7 @@ mklink /J C:\Users\Me\Big D:\Big
 - **التراجع/الإزالة:** rmdir C:\Users\Me\Big (يحذف الوصلة فقط)
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/mklink>
 
+<!-- entry: p3|4|6 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1003–1021 -->
 ##### fsutil file createnew — ملف اختبار
 
 > **الفئة:** Windows Hidden Commands & Features · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -351,6 +371,7 @@ fsutil file createnew C:\test.bin 1073741824
 - **التراجع/الإزالة:** del C:\test.bin
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/fsutil-file>
 
+<!-- entry: p3|4|7 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1023–1043 -->
 ##### tar — أرشفة مدمجة
 
 > **الفئة:** File & Directory Operations · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -373,6 +394,7 @@ tar -a -c -f C:\out.zip -C C:\Docs .
 - **التراجع/الإزالة:** احذف الأرشيف
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands>
 
+<!-- entry: p3|4|8 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1045–1065 -->
 ##### quser — من مسجّل الدخول على الجهاز
 
 > **الفئة:** User & Permission Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -395,6 +417,7 @@ quser
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/quser>
 
+<!-- entry: p3|4|9 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1067–1087 -->
 ##### fc /b — مقارنة ملفين بايت ببايت
 
 > **الفئة:** File & Directory Operations · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -417,6 +440,7 @@ fc /b original.iso copy.iso
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/fc>
 
+<!-- entry: p3|4|10 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1089–1109 -->
 ##### subst — قرص افتراضي لمسار طويل
 
 > **الفئة:** Productivity & Time-Saving Commands · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -439,6 +463,7 @@ subst X: C:\Projects\Client\2026\Reports
 - **التراجع/الإزالة:** subst X: /d
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/subst>
 
+<!-- entry: p3|4|11 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1111–1134 -->
 ##### tree /f — شجرة المجلدات
 
 > **الفئة:** File & Directory Operations · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -463,6 +488,7 @@ tree C:\Project /f /a > tree.txt
 
 
 <!-- book-chapter:p4 -->
+<!-- entry: p4|1|0 origin: الجزء الرابع: PowerShell المتقدم › 4.1. تجاوز سياسة التنفيذ (Execution Policy) › الأسطر 1141–1158 -->
 #### 4.1. تجاوز سياسة التنفيذ (Execution Policy)
 
 > ⚠️ **تحذير:** تغيير هذه السياسة يقلل من أمان النظام.
@@ -482,6 +508,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 > 📚 **مرجع:** [Microsoft - Execution Policy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 
+<!-- entry: p4|2|0 origin: الجزء الرابع: PowerShell المتقدم › 4.2. أوامر One-Liner قوية › الأسطر 1160–1181 -->
 #### 4.2. أوامر One-Liner قوية
 
 **تحميل ملف من الإنترنت (لا ينفّذه):**
@@ -505,6 +532,7 @@ Export-WindowsDriver -Online -Destination "D:\DriversBackup"
 > 💡 **استبدل** `D:\DriversBackup` بالمسار المناسب لجهازك.
 > 📚 **مرجع:** [Microsoft - Export-WindowsDriver](https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver)
 
+<!-- entry: p4|3|0 origin: الجزء الرابع: PowerShell المتقدم › 4.3. إدارة العمليات والخدمات › الأسطر 1183–1194 -->
 #### 4.3. إدارة العمليات والخدمات
 
 **عرض عمليات Edge (للقراءة فقط):**
@@ -518,6 +546,7 @@ Get-Process | Where-Object {$_.ProcessName -like "*Edge*"} | Select-Object Proce
 Get-Service | Where-Object {$_.Status -eq 'Running'}
 ```
 
+<!-- entry: p4|4|0 origin: الجزء الرابع: PowerShell المتقدم › 4.4. إدارة Microsoft Defender بأمان › الأسطر 1196–1204 -->
 #### 4.4. إدارة Microsoft Defender بأمان
 
 > 🔴 لا تعطّل الحماية اللحظية ولا تضف استثناءات واسعة كحل للأداء أو لتثبيت برنامج مجهول. الاستثناءات تقلل نطاق الفحص وقد تخفي برمجيات ضارة؛ بعض الإعدادات تخضع لـTamper Protection أو لسياسة المؤسسة.
@@ -529,6 +558,7 @@ Get-Service | Where-Object {$_.Status -eq 'Running'}
 > 📚 **مرجع:** [Microsoft - Set-MpPreference](https://learn.microsoft.com/en-us/powershell/module/defender/set-mppreference)
 
 
+<!-- entry: p4|5|1 origin: الجزء الرابع: PowerShell المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1211–1229 -->
 ##### Get-Content -Wait — متابعة ملف سجل
 
 > **الفئة:** Productivity & Time-Saving Commands · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -549,6 +579,7 @@ Get-Content C:\logs\app.log -Tail 20 -Wait
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-content>
 
+<!-- entry: p4|5|2 origin: الجزء الرابع: PowerShell المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1231–1249 -->
 ##### Measure-Command — قياس زمن أمر
 
 > **الفئة:** Productivity & Time-Saving Commands · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -569,6 +600,7 @@ Measure-Command { Get-ChildItem C:\Windows -Recurse -ErrorAction SilentlyContinu
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/measure-command>
 
+<!-- entry: p4|5|3 origin: الجزء الرابع: PowerShell المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1251–1269 -->
 ##### Start-BitsTransfer — تنزيل ملف
 
 > **الفئة:** Task Automation & Scripting · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -589,6 +621,7 @@ Start-BitsTransfer -Source https://example.com/file.zip -Destination C:\Download
 - **التراجع/الإزالة:** احذف الملف
 - **المرجع:** <https://learn.microsoft.com/powershell/module/bitstransfer/start-bitstransfer>
 
+<!-- entry: p4|5|4 origin: الجزء الرابع: PowerShell المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1271–1296 -->
 ##### سجل أوامر PowerShell وخصوصيته
 
 > **الفئة:** Security & Privacy · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** عادي
@@ -615,6 +648,7 @@ Start-BitsTransfer -Source https://example.com/file.zip -Destination C:\Download
 
 
 <!-- book-chapter:p7 -->
+<!-- entry: p8|3|1 origin: الجزء الثامن: إدارة الخدمات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1353–1374 -->
 ##### Get-Process — أثقل العمليات
 
 > **الفئة:** Process & Service Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -638,6 +672,7 @@ Get-Process | Sort-Object WorkingSet64 -Descending | Select-Object -First 10 Nam
 - **التراجع/الإزالة:** Stop-Process لا يُتراجع عنه
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-process>
 
+<!-- entry: p8|3|2 origin: الجزء الثامن: إدارة الخدمات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1376–1397 -->
 ##### tasklist /svc — العمليات وخدماتها
 
 > **الفئة:** Process & Service Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -661,6 +696,7 @@ tasklist /svc /fi "imagename eq svchost.exe"
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/tasklist>
 
+<!-- entry: p8|3|3 origin: الجزء الثامن: إدارة الخدمات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1399–1419 -->
 ##### Win32_Process — سطر أوامر كل عملية
 
 > **الفئة:** Process & Service Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -683,6 +719,7 @@ Get-CimInstance Win32_Process | Select ProcessId,Name,CommandLine | Where Comman
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows/win32/cimwin32prov/win32-process>
 
+<!-- entry: p22|4|0 origin: الجزء الثاني والعشرون: دليل القياس والأداء (Benchmarking) › 22.4. قياسات قراءة فقط للأمن والأداء › الأسطر 1523–1545 -->
 #### 22.4. قياسات قراءة فقط للأمن والأداء
 
 > نفّذ هذه الفحوصات لتسجيل الحالة ومقارنة الأداء دون تعطيل وسائل الحماية. كرر القياس بالشروط نفسها، ولا تعتبر أمراً واحداً تشخيصاً كاملاً.
@@ -707,6 +744,7 @@ Get-CimInstance Win32_Process | Select ProcessId,Name,CommandLine | Where Comman
 >
 > ⚠️ **لا تعطّل Spectre/Meltdown أو VBS/HVCI لمجرد إجراء Benchmark.** استخدم مقارنة قراءة فقط، وسجّل إعدادات الحماية جنباً إلى جنب مع نتيجة الاختبار؛ تحديث Windows ليس بديلاً عن إبقاء وسائل التخفيف مفعلة.
 
+<!-- entry: p22|5|1 origin: الجزء الثاني والعشرون: دليل القياس والأداء (Benchmarking) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1551–1572 -->
 ##### typeperf — عدّادات الأداء
 
 > **الفئة:** System Monitoring & Logging · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -730,6 +768,7 @@ typeperf "\Processor(_Total)\% Processor Time" -si 2 -sc 5
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/typeperf>
 
+<!-- entry: p22|5|2 origin: الجزء الثاني والعشرون: دليل القياس والأداء (Benchmarking) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1574–1596 -->
 ##### logman — جمع عدّادات الأداء في الخلفية
 
 > **الفئة:** System Monitoring & Logging · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -754,6 +793,7 @@ logman create counter PerfLog -c "\Processor(_Total)\% Processor Time" "\Memory\
 - **التراجع/الإزالة:** logman delete PerfLog
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/logman>
 
+<!-- entry: p22|5|3 origin: الجزء الثاني والعشرون: دليل القياس والأداء (Benchmarking) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1598–1619 -->
 ##### Get-Counter — عدّادات الأداء بـ PowerShell
 
 > **الفئة:** System Monitoring & Logging · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -777,6 +817,7 @@ Get-Counter '\Processor(_Total)\% Processor Time' -SampleInterval 2 -MaxSamples 
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.diagnostics/get-counter>
 
+<!-- entry: p22|5|4 origin: الجزء الثاني والعشرون: دليل القياس والأداء (Benchmarking) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1621–1642 -->
 ##### wpr — تسجيل أداء Windows
 
 > **الفئة:** System Diagnostics · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -800,6 +841,7 @@ wpr -start GeneralProfile -filemode
 - **التراجع/الإزالة:** wpr -cancel
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands>
 
+<!-- entry: p22|5|5 origin: الجزء الثاني والعشرون: دليل القياس والأداء (Benchmarking) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1644–1667 -->
 ##### tracerpt — تحويل ملفات ETL
 
 > **الفئة:** System Monitoring & Logging · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -824,6 +866,7 @@ tracerpt C:\trace.etl -o C:\trace.csv -of CSV -y
 
 
 <!-- book-chapter:p25 -->
+<!-- entry: p5|4|0 origin: الجزء الخامس: تحسين الأداء الشامل › 5.4. إعدادات الطاقة المتقدمة › الأسطر 1793–1810 -->
 #### 5.4. إعدادات الطاقة المتقدمة
 
 **خطة Ultimate Performance (اختيارية):**
@@ -843,6 +886,7 @@ powercfg /a
 إذا ظهر **S0 Low Power Idle (Modern Standby)** فقط، فهذا يعني أن الجهاز يعلن دعم نمط Modern Standby بدلاً من S3 التقليدي. لا يدل ذلك وحده على عطل أو استنزاف؛ افحص تقرير SleepStudy/استهلاك البطارية إذا واجهت مشكلة فعلية.
 > 📚 **مرجع:** [Microsoft — Powercfg command-line options](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options)
 
+<!-- entry: p5|13|0 origin: الجزء الخامس: تحسين الأداء الشامل › 5.13. اختبار Core Parking (للتشخيص المتقدم فقط) › الأسطر 1953–1969 -->
 #### 5.13. اختبار Core Parking (للتشخيص المتقدم فقط)
 
 > 🟡 **مستوى الأمان:** متقدم.
@@ -860,6 +904,7 @@ powercfg -setactive scheme_current
 قارن اللعبة/التطبيق نفسه مع الحرارة والطاقة، ثم أعد القيمة الأصلية المسجلة إذا لم يظهر تحسن واضح. لا تطبق هذا الإعداد على البطارية أو جهاز محمول كقاعدة عامة.
 
 > 📚 **مرجع:** [Microsoft - CPMinCores](https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores) يوضح أن القيمة 100 تعطل خوارزمية Core Parking.
+<!-- entry: p5|18|1 origin: الجزء الخامس: تحسين الأداء الشامل › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2019–2041 -->
 ##### powercfg /energy — تقرير كفاءة الطاقة
 
 > **الفئة:** System Diagnostics · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -884,6 +929,7 @@ powercfg /energy /output "%USERPROFILE%\energy.html"
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options>
 
+<!-- entry: p5|18|2 origin: الجزء الخامس: تحسين الأداء الشامل › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2043–2064 -->
 ##### Get-CimInstance — حالة الذاكرة
 
 > **الفئة:** CPU & RAM Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -907,6 +953,7 @@ Get-CimInstance Win32_OperatingSystem | Select TotalVisibleMemorySize,FreePhysic
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/cimcmdlets/get-ciminstance>
 
+<!-- entry: p5|18|3 origin: الجزء الخامس: تحسين الأداء الشامل › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2066–2092 -->
 ##### compact /compactos — ضغط النظام
 
 > **الفئة:** System Optimization & Performance · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -934,6 +981,7 @@ compact /compactos:query
 
 
 <!-- book-chapter:p6 -->
+<!-- entry: p11|3|0 origin: الجزء الحادي عشر: إدارة التعريفات › 11.3. نسخ التعريفات الحالية › الأسطر 2216–2222 -->
 #### 11.3. نسخ التعريفات الحالية
 
 ```cmd
@@ -943,6 +991,7 @@ dism /online /export-driver /destination:"D:\MyDriversBackup"
 > 📚 **مرجع:** [Microsoft - DISM Export-Driver](https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver)
 
 
+<!-- entry: p11|4|1 origin: الجزء الحادي عشر: إدارة التعريفات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2229–2250 -->
 ##### pnputil — الأجهزة ذات المشاكل
 
 > **الفئة:** Hardware & Driver Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -966,6 +1015,7 @@ pnputil /enum-devices /problem
 - **التراجع/الإزالة:** غير مطلوب للقراءة
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/pnputil>
 
+<!-- entry: p11|4|2 origin: الجزء الحادي عشر: إدارة التعريفات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2252–2272 -->
 ##### Get-StorageReliabilityCounter — صحة الأقراص
 
 > **الفئة:** Hardware & Driver Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -988,6 +1038,7 @@ Get-PhysicalDisk | Get-StorageReliabilityCounter | Select DeviceId,Temperature,W
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/storage/get-physicaldisk>
 
+<!-- entry: p11|4|3 origin: الجزء الحادي عشر: إدارة التعريفات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2274–2294 -->
 ##### driverquery /si — تعريفات غير موقّعة
 
 > **الفئة:** Hardware & Driver Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -1010,6 +1061,7 @@ driverquery /si /fo csv
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/driverquery>
 
+<!-- entry: p11|4|4 origin: الجزء الحادي عشر: إدارة التعريفات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2296–2316 -->
 ##### DISM /Get-Drivers — تعريفات خارجية وتصديرها
 
 > **الفئة:** Hardware & Driver Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -1032,6 +1084,7 @@ DISM /Online /Get-Drivers /Format:Table
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver>
 
+<!-- entry: p11|4|5 origin: الجزء الحادي عشر: إدارة التعريفات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2318–2343 -->
 ##### pnputil /disable-device — تعطيل جهاز من الطرفية
 
 > **الفئة:** Hardware & Driver Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -1058,6 +1111,7 @@ pnputil /disable-device /instanceid "<InstanceId>"
 
 
 <!-- book-chapter:p16 -->
+<!-- entry: p16|4|0 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.4. تحسين أداء SSD › الأسطر 2398–2420 -->
 #### 16.4. تحسين أداء SSD
 
 **ملاحظة بشأن SysMain وPrefetch:**
@@ -1082,6 +1136,7 @@ Device Manager → IDE ATA/ATAPI controllers
 
 > 📚 **مرجع:** [Microsoft - SSD Optimization](https://learn.microsoft.com/en-us/windows-hardware/drivers/storage/nvme-features-supported-by-storNVMe)
 
+<!-- entry: p16|8|0 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.8. تعطيل 8.3 Filename › الأسطر 2474–2501 -->
 #### 16.8. تعطيل 8.3 Filename
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -1111,6 +1166,7 @@ fsutil behavior set disable8dot3 D: 1
 
 > ✅ **آمن** - التراجع بتغيير 1 إلى 0.
 
+<!-- entry: p16|9|0 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.9. تعطيل Last Access Timestamp › الأسطر 2503–2514 -->
 #### 16.9. تعطيل Last Access Timestamp
 
 > 🟢 **مستوى الأمان:** آمن جداً.
@@ -1125,6 +1181,7 @@ fsutil behavior set disablelastaccess 1
 > ✅ **آمن جداً** - لا تأثير على الاستخدام اليومي.
 
 
+<!-- entry: p16|10|1 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2521–2542 -->
 ##### CHKDSK — فحص القرص أونلاين
 
 > **الفئة:** Disk & Storage Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -1148,6 +1205,7 @@ chkdsk C: /scan
 - **التراجع/الإزالة:** غير مطلوب (تجنّب /r على SSD دون حاجة)
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/chkdsk>
 
+<!-- entry: p16|10|2 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2544–2565 -->
 ##### fsutil volume diskfree
 
 > **الفئة:** Disk & Storage Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -1171,6 +1229,7 @@ fsutil volume diskfree C:
 - **التراجع/الإزالة:** غير مطلوب للاستعلام
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/fsutil-volume>
 
+<!-- entry: p16|10|4 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2589–2610 -->
 ##### vssadmin — نسخ Volume Shadow
 
 > **الفئة:** Disk & Storage Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -1194,6 +1253,7 @@ vssadmin list shadowstorage
 - **التراجع/الإزالة:** أعد maxsize السابق. delete shadows لا رجعة فيه
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/vssadmin>
 
+<!-- entry: p16|10|5 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2612–2632 -->
 ##### Win32_LogicalDisk — المساحة بالجيجابايت
 
 > **الفئة:** Disk & Storage Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -1216,6 +1276,7 @@ Get-CimInstance Win32_LogicalDisk -Filter "DriveType=3" | Select DeviceID,@{n='F
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows/win32/cimwin32prov/win32-logicaldisk>
 
+<!-- entry: p16|10|6 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2634–2652 -->
 ##### أكبر 20 ملفًا في مجلد
 
 > **الفئة:** Disk & Storage Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -1236,6 +1297,7 @@ Get-ChildItem $env:USERPROFILE -Recurse -File -ErrorAction SilentlyContinue | So
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-childitem>
 
+<!-- entry: p16|10|7 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2654–2672 -->
 ##### diskpart /s — سكربت للقراءة فقط
 
 > **الفئة:** Disk & Storage Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -1256,3 +1318,4 @@ Get-ChildItem $env:USERPROFILE -Recurse -File -ErrorAction SilentlyContinue | So
 - **التراجع/الإزالة:** غير مطلوب للقراءة
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/diskpart>
 
+<!-- entry: p16|10|8 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2674–2694 -->

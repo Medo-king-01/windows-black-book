@@ -30,3 +30,15 @@ Remaining steps, in order:
 
 5. **Prove, then delete.** Two builds must give the same md5; all tests green; then
    `git rm content/source/Windows_Black_Book.md` and note it in the merge message.
+
+## Progress
+
+- Split + token audit: done (`2843d3d`). 14 files, 11776 tokens both sides.
+- Entry metadata comments: done. Every entry block carries
+  `<!-- entry: chapter|section|entry origin: … › … › الأسطر A–B -->`, and the origin
+  strings match `tools/typed/cards.json` on spot checks (p5-2004 exact).
+  Comment lines are the only thing the audit drops.
+- Open: the source has 415 entry blocks but the converter produces 418 cards (419 with
+  the split timing card), so `typed_from_files.py` must reproduce whatever the converter
+  does for those blocks rather than assuming one card per block. Compare card ids and
+  fields against `tools/typed/cards.json` before switching the build over.

@@ -1,4 +1,5 @@
 <!-- typed-section: 11-repair -->
+<!-- entry: p2|2|0 origin: الجزء الثاني: أدوات Windows المدمجة › 2.2. PSR (Problem Steps Recorder) › الأسطر 469–480 -->
 #### 2.2. PSR (Problem Steps Recorder)
 
 > 🟢 **الوظيفة:** يسجل كل نقرة ونافذة وخطأ في ملف HTML واحد.
@@ -12,6 +13,7 @@
 
 > ⚠️ **ملاحظة:** تم إخفاء هذه الأداة في Windows 11 24H2 لكنها لا تزال موجودة.
 
+<!-- entry: p2|3|0 origin: الجزء الثاني: أدوات Windows المدمجة › 2.3. Reliability Monitor › الأسطر 482–491 -->
 #### 2.3. Reliability Monitor
 
 > 🟢 **الوظيفة:** رسم بياني يومي لاستقرار النظام (1-10).
@@ -23,6 +25,7 @@
 - متى تم تثبيت تعريف جديد؟
 - متى ظهرت شاشة زرقاء (BSOD)؟
 
+<!-- entry: p2|4|0 origin: الجزء الثاني: أدوات Windows المدمجة › 2.4. Resource Monitor (resmon) › الأسطر 493–503 -->
 #### 2.4. Resource Monitor (resmon)
 
 > 🟢 **الوظيفة:** كشف دقيق لاستهلاك الموارد.
@@ -35,6 +38,7 @@
 - **Disk:** الملفات التي يتم قراءتها/كتابتها الآن
 - **Network:** الاتصالات النشطة والمنافذ المفتوحة (مفيد لاكتشاف التروجانات)
 
+<!-- entry: p22|2|0 origin: الجزء الثاني والعشرون: دليل القياس والأداء (Benchmarking) › 22.2. قياس تأخير النظام (DPC Latency) › الأسطر 1496–1509 -->
 #### 22.2. قياس تأخير النظام (DPC Latency)
 
 ```
@@ -50,6 +54,7 @@
 - `ndis.sys` (الشبكة) → جرب تعطيل Network Adapter مؤقتاً للتشخيص
 - تعريف صوت Realtek → استخدم تعريف Generic بدلاً منه
 
+<!-- entry: p5|1|0 origin: الجزء الخامس: تحسين الأداء الشامل › 5.1. إدارة بدء التشغيل بأدوات Sysinternals (المستوى المتقدم) › الأسطر 1738–1763 -->
 #### 5.1. إدارة بدء التشغيل بأدوات Sysinternals (المستوى المتقدم)
 
 > 🟡 **لماذا Autoruns وليس Task Manager؟**
@@ -77,6 +82,7 @@
 
 > 💡 **تصفية التشخيص:** Options → Scan Options → Check VirusTotal.com للفحص الجماعي التلقائي.
 
+<!-- entry: p16|1|0 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.1. فحص الأقراص قبل أي تعديل › الأسطر 2350–2369 -->
 #### 16.1. فحص الأقراص قبل أي تعديل
 
 > 🔴 أوامر `clean` و`format` و`convert` في DiskPart قد تمحو بيانات أو تغيّر بنية القرص، ولا تطلب تأكيداً كافياً. لا تستخدمها من مثال عام؛ تأكد من رقم القرص والطراز والسعة، وافصل الأقراص غير المستهدفة واحتفظ بنسخة احتياطية قابلة للاستعادة.
@@ -98,6 +104,7 @@ mbr2gpt /validate /disk:0 /allowFullOS
 
 > 📚 **مراجع:** [Microsoft — MBR2GPT](https://learn.microsoft.com/en-us/windows/deployment/mbr-to-gpt) و[DiskPart](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskpart)
 
+<!-- entry: p31|5|0 origin: الجزء الحادي والثلاثون: إعداد الصوت وتشخيصه › 31.5. تشخيص مشاكل الصوت › الأسطر 2907–2919 -->
 #### 31.5. تشخيص مشاكل الصوت
 
 | العرض | فحوص أولية آمنة |
@@ -113,6 +120,7 @@ mbr2gpt /validate /disk:0 /allowFullOS
 > 📚 **مرجع:** تعليمات Microsoft ومصنّع جهاز الصوت/الكمبيوتر للطراز وإصدار Windows المستخدم.
 
 
+<!-- entry: p12|1|0 origin: الجزء الثاني عشر: حل المشكلات الشائعة › 12.1. فحص ملفات Windows وإصلاحها › الأسطر 4112–4123 -->
 #### 12.1. فحص ملفات Windows وإصلاحها
 
 ابدأ من Windows العامل وافتح Terminal/Command Prompt كمسؤول، وثبّت التحديثات المعلقة ثم نفّذ DISM قبل SFC:
@@ -126,6 +134,7 @@ sfc /scannow
 
 > 📚 **مرجع:** [Microsoft — Use the System File Checker tool](https://support.microsoft.com/en-us/windows/using-system-file-checker-in-windows-365e0031-36b1-6031-f804-8fd86e0ef4ca)
 
+<!-- entry: p12|2|0 origin: الجزء الثاني عشر: حل المشكلات الشائعة › 12.2. استرداد ملفات الإقلاع — حدّد نمط UEFI/BIOS أولاً › الأسطر 4125–4131 -->
 #### 12.2. استرداد ملفات الإقلاع — حدّد نمط UEFI/BIOS أولاً
 
 رسالة **No Boot Device Found** لا تعني دائماً أن Bootloader تالف. افحص ترتيب الإقلاع وUEFI/BIOS وصحة القرص والكابلات أولاً، ولا تهيّئ أقساماً أو تغيّر جدول الأقسام عشوائياً. احفظ مفتاح BitLocker وتعطيل/تعليق الحماية حسب دليل Microsoft قبل عمليات الاسترداد؛ وجود نسخة احتياطية حديثة مهم.
@@ -134,12 +143,14 @@ sfc /scannow
 
 > 📚 **مرجع:** [Microsoft — Windows startup issues troubleshooting](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/windows-boot-issues-troubleshooting)
 
+<!-- entry: p12|3|0 origin: الجزء الثاني عشر: حل المشكلات الشائعة › 12.3. تشخيص استخدام القرص المرتفع › الأسطر 4133–4137 -->
 #### 12.3. تشخيص استخدام القرص المرتفع
 
 ظهور 100% Active time لا يعني وحده عطلاً في AHCI أو ضرورة تفعيل MSI. افتح Task Manager وResource Monitor لتحديد العملية/القرص، وتحقق من صحة القرص وسجل النظام وعمليات التحديث/الفهرسة والذاكرة. لا تعدل `MSISupported` في Registry؛ إعداد MSI يعتمد على دعم الجهاز والتعريف.
 
 إذا كان البحث بطيئاً أو الفهرس تالفاً، استخدم **Settings → Privacy & security → Searching Windows → Advanced indexing options → Advanced → Rebuild**. لا تحذف ملفات قاعدة الفهرسة يدوياً؛ قد يستغرق إعادة بنائها وقتاً.
 
+<!-- entry: p12|4|0 origin: الجزء الثاني عشر: حل المشكلات الشائعة › 12.4. تحليل الشاشة الزرقاء (BSOD) › الأسطر 4139–4145 -->
 #### 12.4. تحليل الشاشة الزرقاء (BSOD)
 
 احفظ رمز Stop code ووقت الحادث وملف التفريغ من `C:\Windows\Minidump` (إذا كان إعداد حفظه مفعلاً). استخدم Windows Event Viewer أو WinDbg من Microsoft؛ اسم ملف driver الظاهر في التفريغ قرينة لا إثبات أن الملف وحده هو السبب.
@@ -149,6 +160,7 @@ sfc /scannow
 > 📚 **مرجع:** [Microsoft — Bug Check Code Reference](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2)
 
 
+<!-- entry: p20|1|0 origin: الجزء العشرون: إصلاح مشاكل Windows Update › 20.1. ابدأ بمستكشف أخطاء Windows Update › الأسطر 4251–4257 -->
 #### 20.1. ابدأ بمستكشف أخطاء Windows Update
 
 جرّب أولاً **Settings → System → Troubleshoot → Other troubleshooters → Windows Update → Run** (قد تختلف التسمية حسب إصدار Windows)، ثم أعد التشغيل وافحص التحديث مرة أخرى. تحقق من اتصال الشبكة والمساحة والوقت وأكواد الخطأ في Update history.
@@ -157,6 +169,7 @@ sfc /scannow
 
 > 📚 **مرجع:** [Microsoft — Troubleshoot problems updating Windows](https://support.microsoft.com/en-us/windows/experience/windows-update-troubleshooter)
 
+<!-- entry: p20|2|0 origin: الجزء العشرون: إصلاح مشاكل Windows Update › 20.2. DISM المتقدم › الأسطر 4259–4275 -->
 #### 20.2. DISM المتقدم
 
 ```cmd
@@ -175,6 +188,7 @@ DISM /Online /Cleanup-Image /RestoreHealth
 
 > 📚 **مرجع:** [Microsoft — Repair a Windows image](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/repair-a-windows-image)
 
+<!-- entry: p20|4|0 origin: الجزء العشرون: إصلاح مشاكل Windows Update › 20.4. تشخيص تفعيل Windows › الأسطر 4281–4290 -->
 #### 20.4. تشخيص تفعيل Windows
 
 **فحص حالة التفعيل:**
@@ -187,6 +201,7 @@ slmgr /xpr
 > 📚 **مرجع:** [Microsoft — Activate Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows)
 
 
+<!-- entry: m13|1|0 origin: الجزء الثالث عشر — ملحق: مشاكل WSL2 الشائعة وحلولها › م.13.1. مشاكل التثبيت والإقلاع › الأسطر 4491–4499 -->
 #### م.13.1. مشاكل التثبيت والإقلاع
 
 | المشكلة | السبب المحتمل | الحل |
@@ -197,6 +212,7 @@ slmgr /xpr
 | التوزيعة لا تظهر في القائمة | قد تكون غير مسجلة أو التثبيت غير مكتمل | افحص `wsl --list --all --verbose` وسجلات التثبيت. لا تستخدم `wsl --unregister` إلا بعد تصدير نسخة والتحقق منها؛ الأمر يحذف بيانات التوزيعة. |
 | WSL يفتح ثم يُغلق فوراً | ملف `.wslconfig` تالف | احذف `.wslconfig` مؤقتاً واختبر |
 
+<!-- entry: m13|2|0 origin: الجزء الثالث عشر — ملحق: مشاكل WSL2 الشائعة وحلولها › م.13.2. مشاكل الأداء › الأسطر 4501–4520 -->
 #### م.13.2. مشاكل الأداء
 
 **بطء القراءة/الكتابة مع ملفات Windows:**
@@ -218,6 +234,7 @@ cd /mnt/c/Users/username/projects  # بطيء للملفات الكثيرة
 wsl --shutdown
 ```
 
+<!-- entry: m13|3|0 origin: الجزء الثالث عشر — ملحق: مشاكل WSL2 الشائعة وحلولها › م.13.3. مشاكل الشبكة › الأسطر 4522–4532 -->
 #### م.13.3. مشاكل الشبكة
 
 **WSL لا يصل للإنترنت:**
@@ -230,6 +247,7 @@ wsl --shutdown
 
 **تعديل Windows Firewall:** لا تضف قاعدة inbound عامة أو تسمح لكل واجهة WSL. الوصول المحلي عبر localhost لا يحتاج عادةً قاعدة واسعة؛ إذا احتجت اتصالاً من LAN، حدّد التطبيق والمنفذ وعناوين المصادر الموثوقة وفق سياسة الجهاز، واختبر القاعدة ثم احذفها بعد انتهاء الحاجة.
 
+<!-- entry: m13|4|0 origin: الجزء الثالث عشر — ملحق: مشاكل WSL2 الشائعة وحلولها › م.13.4. مشاكل متنوعة › الأسطر 4534–4545 -->
 #### م.13.4. مشاكل متنوعة
 
 **ساعة النظام داخل WSL غير صحيحة:**
@@ -242,6 +260,7 @@ wsl --shutdown
 
 
 <!-- book-chapter:p14 -->
+<!-- entry: p14|5|0 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › م.14.1. مشاكل Hyper-V الشائعة وحلولها › الأسطر 4620–4632 -->
 #### م.14.1. مشاكل Hyper-V الشائعة وحلولها
 
 | المشكلة | السبب المحتمل | الحل |

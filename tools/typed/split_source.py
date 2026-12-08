@@ -153,6 +153,33 @@ def main(write=False):
         for idx in range(start, end):
             owner[idx] = start
 
+    # group / chapter / section titles, tracked across the document so each entry can
+    # carry the origin string the cards use today (metadata comment, not book text)
+    span_end = {a: b for a, b in spans}
+    origin_of = {}
+    group_title = section_title = ""
+    in_fence = False
+    for idx, line in enumerate(lines):
+        if FENCE_RE.match(line):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        m = re.match(r"^### (.+)$", line)
+        if m:
+            group_title = m.group(1).strip()   # the part/chapter title the cards quote
+            section_title = ""
+            continue
+        m = re.match(r"^#### (.+)$", line)
+        if m:
+            section_title = m.group(1).strip()
+        if idx in keys and idx in span_end:
+            chapter_key, si, ei = keys[idx]
+            last = span_end[idx]
+            while last > idx + 1 and not lines[last - 1].strip():
+                last -= 1
+            origin_of[idx] = f"{group_title} › {section_title} › الأسطر {idx + 1}–{last}"
+
     blocks = []  # (section_id or None, [lines])
     pending = []
     for idx, line in enumerate(lines):
@@ -160,7 +187,11 @@ def main(write=False):
             start = owner[idx]
             if idx == start:
                 target = target_for(keys.get(start))
-                blocks.append((target, [line]))
+                key = keys.get(start)
+                meta = ""
+                if key:
+                    meta = f"<!-- entry: {key[0]}|{key[1]}|{key[2]} origin: {origin_of.get(start, '')} -->\n"
+                blocks.append((target, [meta, line] if meta else [line]))
             else:
                 blocks[-1][1].append(line)
         else:
@@ -211,7 +242,8 @@ def main(write=False):
     # token audit: split files (minus their header comments) vs the single source
     def toks(chunks):
         body = "".join("".join(c) for c in chunks)
-        body = "\n".join(l for l in body.splitlines() if not l.startswith("<!-- typed-section:"))
+        body = "\n".join(l for l in body.splitlines()
+                         if not l.startswith(("<!-- typed-section:", "<!-- entry:")))  # our own metadata only
         return norm_tokens(body)
 
     src_tokens = norm_tokens(text)
