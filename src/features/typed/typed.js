@@ -1,5 +1,6 @@
 import { $, $$, esc, icon, fmt } from '../../utils/dom.js';
 import { bindCodeCopyButtons } from '../clipboard/clipboard.js';
+import { groupShortcuts } from './shortcut-groups.js';
 
 /* Type-based sections: a plain-language line ("ببساطة") plus the nine approved fields.
    "ببساطة" is written for this edition and is not the book's own words; the nine
@@ -17,6 +18,10 @@ const FIELD_NOTE = {
   'المصدر': 'المرجع أو مصدر المعلومة.',
 };
 const NINE = ['القسم', 'نسخة ويندوز', 'مستوى الخطر', 'المتطلبات', 'الخطوات', 'الأمر أو المسار', 'النتيجة المتوقعة', 'التراجع', 'المصدر'];
+/* The shortcuts section is read by key, not by card: every card there is a table of
+   shortcuts, so the section is grouped by the first key of each shortcut and each
+   row links back to the card it came from. */
+const GROUPED = 'shortcuts';
 
 export function createTyped({ typed, toast }) {
   const byId = Object.fromEntries((typed.sections || []).map((s) => [s.id, s]));
@@ -101,12 +106,42 @@ export function createTyped({ typed, toast }) {
     </details>`;
   }
 
-  function renderSection(id) {
+  function groupedCards(section, focus) {
+    const groups = groupShortcuts(section);
+    const total = groups.reduce((n, group) => n + group.items.length, 0);
+    const pills = `<nav class="typed-pills sc-jump" aria-label="مجموعات المفاتيح">
+      ${groups.map((group) => `<button type="button" class="tpill sc-pill" data-sc-jump="${esc(group.key)}">${esc(group.label)}<span class="mono">${group.items.length}</span></button>`).join('')}
+    </nav>`;
+    const blocks = groups.map((group) => `
+      <section class="sc-group" id="sc-${esc(group.key)}" aria-labelledby="sc-h-${esc(group.key)}">
+        <h2 class="sc-group-h" id="sc-h-${esc(group.key)}">${esc(group.label)}<span class="mono">${group.items.length}</span></h2>
+        <div class="tbl-scroll">
+          <table class="sc-table">
+            <thead><tr><th>الاختصار</th><th>الوظيفة</th><th>البطاقة</th></tr></thead>
+            <tbody>${group.items.map((item) => `<tr>
+              <td class="sc-key"><span class="mono">${esc(item.shortcut)}</span></td>
+              <td>${esc(item.action)}</td>
+              <td class="sc-src"><a href="#/t/${esc(section.id)}/${esc(item.cardId)}" title="${esc(item.cardId)}">${esc(item.cardTitle)}</a></td>
+            </tr>`).join('')}</tbody>
+          </table>
+        </div>
+      </section>`).join('');
+    const focused = focus ? `<div class="sc-focus">
+        ${cardHtml(focus, 0)}
+        <p class="sc-focus-note">هذه البطاقة كما وردت في الكتاب — <a href="#/t/${esc(section.id)}">كل مجموعات المفاتيح</a></p>
+      </div>` : '';
+    return { html: `${focused}${pills}${blocks}`, groups, total };
+  }
+
+  function renderSection(id, cardId) {
     const section = byId[id];
     if (!section) return renderIndex();
     document.title = `${section.title} — الكتاب الأسود لنظام Windows`;
     const filled = section.cards.reduce((n, c) => n + c.filled, 0);
     const markers = section.cards.reduce((n, c) => n + c.markers, 0);
+    const grouped = section.id === GROUPED;
+    const focus = grouped && cardId ? section.cards.find((card) => card.id === cardId) : null;
+    const groupedView = grouped ? groupedCards(section, focus) : null;
     return `
       <nav class="crumbs" aria-label="مسار التنقل"><a href="#/">الرئيسية</a><span class="sep">/</span><a href="#/t">الأقسام النوعية</a><span class="sep">/</span><span>${esc(section.title)}</span></nav>
       ${pills(id)}
@@ -114,7 +149,7 @@ export function createTyped({ typed, toast }) {
         <span class="tag">TYPE SECTION</span>
         <h1>${esc(section.title)}</h1>
         <p class="lead typed-simple-lead">${esc(section.simple)}</p>
-        <p class="typed-desc">${esc(section.desc)}</p>
+        <p class="typed-desc">${grouped ? `هذا القسم مقسّم على أول مفتاح في الاختصار: ${fmt(groupedView.total)} اختصاراً في ${fmt(groupedView.groups.length)} مجموعات، وكل صف رابط إلى بطاقته الأصلية.` : esc(section.desc)}</p>
         <div class="typed-chips">
           <span class="chip">${icon('grid')}<span class="mono">${fmt(section.cards.length)}</span> بطاقة</span>
           <span class="chip">${icon('code')}<span class="mono">${fmt(section.words)}</span> كلمة</span>
@@ -123,10 +158,10 @@ export function createTyped({ typed, toast }) {
         </div>
         <p class="typed-legend">«ببساطة» شرح مكتوب لإعداد النسخة النوعية. الحقول التسعة بعده منقولة من نص الكتاب: ${NINE.map((f) => `<span class="mono">${esc(f)}</span>`).join(' · ')}. الحقل بعلامة رمادية معناه أن المصدر لا يذكره أو أن الحقل لا ينطبق على هذا النوع، ولم تُخترع له قيمة.</p>
       </header>
-      ${toc(section)}
+      ${grouped ? groupedView.html : `${toc(section)}
       <div class="typed-list">
         ${section.cards.map(cardHtml).join('')}
-      </div>`;
+      </div>`}`;
   }
 
   function renderPage(id) {
@@ -145,6 +180,12 @@ export function createTyped({ typed, toast }) {
 
   function bind(root) {
     bindCodeCopyButtons(root, { toast });
+    $$('[data-sc-jump]', root).forEach((button) => button.addEventListener('click', () => {
+      const target = document.getElementById(`sc-${button.dataset.scJump}`);
+      if (!target) return;
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      $$('[data-sc-jump]', root).forEach((other) => other.classList.toggle('on', other === button));
+    }));
   }
 
   return { renderIndex, renderSection, renderPage, bind, byId, has: (id) => Boolean(byId[id]), hasPage: (id) => Boolean(pages[id]) };

@@ -133,3 +133,38 @@
 .typed-end-body { font-size: .98rem; line-height: 2; color: var(--text-main); }
 .typed-end-body blockquote { margin: .8rem 0; padding: .7rem .95rem; border-inline-start: 3px solid var(--brand-red); background: var(--bg-elevated); border-radius: .4rem; }
 @media (max-width: 720px) { .typed-toc ol { columns: 1; } }
+
+/* ===== section 6 (الاختصارات): the section is read by key ===== */
+.sc-pill { font: inherit; font-weight: 700; cursor: pointer; }
+.sc-group { max-width: 1110px; margin: 0 auto 1.15rem; scroll-margin-top: 5rem; }
+/* a deep link must land below the sticky header, not under it */
+.tcard, .sc-focus { scroll-margin-top: 5.5rem; }
+.sc-group-h {
+  display: flex; align-items: center; gap: .5rem; margin: 0 0 .5rem; padding-bottom: .4rem;
+  font-size: 1rem; border-bottom: 2px solid var(--border-color);
+}
+.sc-group-h .mono {
+  font-size: .72rem; font-weight: 800; color: var(--brand-canvas);
+  background: var(--brand-ink); border-radius: 99px; padding: .05rem .45rem;
+}
+.sc-table { width: 100%; border-collapse: collapse; font-size: .92em; line-height: 1.75; }
+.sc-table th, .sc-table td {
+  padding: .45rem .65rem; border-bottom: 1px solid var(--border-color);
+  text-align: start; vertical-align: top; overflow-wrap: break-word;
+}
+.sc-table th { font-weight: 800; border-bottom-width: 2px; }
+.sc-table tr:last-child td { border-bottom: 0; }
+.sc-key .mono { font-weight: 800; }
+.sc-src a {
+  font-size: .72rem; color: var(--text-muted); text-decoration: none;
+  border-bottom: 1px dotted var(--border-color);
+}
+.sc-src a:hover { color: var(--brand-red); border-bottom-color: var(--brand-red); }
+.sc-focus { max-width: 1110px; margin: 0 auto 1.2rem; }
+.sc-focus-note { font-size: .8rem; color: var(--text-muted); margin: .5rem 0 1.2rem; }
+.sc-focus-note a { color: var(--brand-red); }
+@media (max-width: 720px) {
+  .sc-table { font-size: .86em; }
+  .sc-table th, .sc-table td { padding: .4rem .45rem; }
+  .sc-src { display: none; }
+}
