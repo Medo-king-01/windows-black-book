@@ -18,6 +18,9 @@
   --brand-text-muted: #655B55;
   --fn-amber: #F1BC57;
   --fn-teal: #126B64;
+  /* teal read as text on a card: the light theme keeps the brand teal, the dark
+     theme lifts it one step so the "9/9" badge clears 4.5:1. */
+  --fn-teal-strong: #126B64;
   --bg-page: var(--brand-canvas);
   --bg-card: var(--brand-surface);
   --bg-elevated: #FAF7F0;
@@ -60,6 +63,8 @@ body.dark-theme {
      surface colour here, so the label colour is lifted until it clears 4.5:1 */
   --brand-red-text: #F0827E;
   --fn-teal-text: #6FD3CC;
+  /* the same teal for the small 9/9 badge, lifted only as far as 4.5:1 needs */
+  --fn-teal-strong: #1A998F;
 }
 
 body {

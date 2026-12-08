@@ -36,8 +36,8 @@
 .tcard-id { font-size: .7rem; color: var(--brand-mid-text); letter-spacing: .04em; }
 .tcard-head h3 { font-size: 1.12rem; margin: .15rem 0 .25rem; letter-spacing: -.01em; }
 .tcard-origin { font-size: .74rem; color: var(--text-muted); margin: 0; }
-.tcard-empty { display: inline-flex; align-items: center; gap: .3rem; font-size: .72rem; color: var(--brand-mid); border: 1px dashed var(--border-color); border-radius: 99px; padding: .2rem .55rem; white-space: nowrap; }
-.tcard-empty.full { color: var(--fn-teal); border-color: color-mix(in srgb, var(--fn-teal) 40%, var(--border-color)); }
+.tcard-empty { display: inline-flex; align-items: center; gap: .3rem; font-size: .72rem; color: var(--brand-mid-text); border: 1px dashed var(--border-color); border-radius: 99px; padding: .2rem .55rem; white-space: nowrap; }
+.tcard-empty.full { color: var(--fn-teal-strong); border-color: color-mix(in srgb, var(--fn-teal) 40%, var(--border-color)); }
 .tcard-empty .icon { width: 13px; height: 13px; }
 
 .tfields { display: grid; grid-template-columns: minmax(110px, 150px) minmax(0, 1fr); gap: 0; margin: .2rem 0 0; }
