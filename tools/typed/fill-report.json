@@ -1,19 +1,19 @@
 {
  "cards": 419,
  "buckets": {
-  "na": 461,
-  "unk": 533,
-  "text": 316,
+  "na": 653,
+  "unk": 314,
+  "text": 322,
+  "est": 349,
   "type": 296,
-  "doc": 95,
-  "est": 328
+  "doc": 95
  },
  "fields_total": 3771,
  "by_section": {
   "concepts": {
    "cards": 67,
-   "filled": 33,
-   "markers": 405,
+   "filled": 45,
+   "markers": 393,
    "empty": 0
   },
   "settings": {
@@ -48,8 +48,8 @@
   },
   "apps": {
    "cards": 48,
-   "filled": 5,
-   "markers": 329,
+   "filled": 20,
+   "markers": 314,
    "empty": 0
   },
   "oss": {

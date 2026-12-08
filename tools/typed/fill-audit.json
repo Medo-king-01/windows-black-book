@@ -4,6 +4,11 @@
   "id": "intro-373",
   "title": "د. جدول تسجيل Baseline (احفظه قبل أي تعديل)",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -29,11 +34,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -41,12 +41,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -61,6 +61,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/client-management/advanced-troubleshooting-boot-problems"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -85,20 +90,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -107,6 +107,11 @@
   "id": "p1-416",
   "title": "⚠️ متى تكون Fast Startup مشكلة؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -132,11 +137,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -144,12 +144,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -169,6 +169,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/access-control"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -188,19 +193,14 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش خطوات تنفيذ"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
-   "المتطلبات",
-   "نسخة ويندوز"
+   "المتطلبات"
   ],
   "empty": []
  },
@@ -220,33 +220,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/client-management/understanding-admx-backed-policies"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10/11 Pro وEnterprise — سياسات مُدارة عبر ADMX (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "النتيجة المتوقعة",
@@ -264,6 +263,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows-hardware/test/weg/"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -288,20 +292,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -310,6 +309,11 @@
   "id": "p22-1511",
   "title": "22.3. جدول القياس الموصى به",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -335,11 +339,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -347,12 +346,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -367,6 +366,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/enabling-message-signaled-interrupts-in-the-registry"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -391,20 +395,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -413,6 +412,11 @@
   "id": "p25-1699",
   "title": "25.2. قواعد التطبيق الآمن",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -438,11 +442,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -450,12 +449,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -465,6 +464,11 @@
   "id": "p25-1707",
   "title": "25.3. سيناريوهات شائعة",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -490,11 +494,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -502,12 +501,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -517,6 +516,11 @@
   "id": "p5-1812",
   "title": "5.5. فهم ذاكرة Standby وتشخيصها",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -542,11 +546,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -554,12 +553,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -575,33 +574,32 @@
     "value": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/hardware/power/power-performance-tuning"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "النتيجة المتوقعة",
@@ -629,6 +627,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/enabling-message-signaled-interrupts-in-the-registry"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -643,18 +646,13 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح، مفيش نتيجة تنفيذ"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
-   "النتيجة المتوقعة",
-   "نسخة ويندوز"
+   "النتيجة المتوقعة"
   ],
   "empty": []
  },
@@ -674,28 +672,27 @@
     "value": "https://learn.microsoft.com/en-us/shows/seth-juarez/memory-compression-in-windows-10-rtm"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
    "التراجع"
@@ -707,6 +704,11 @@
   "id": "p5-1941",
   "title": "5.11. Timer Resolution — لا تفرضه بأوامر الإقلاع",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -732,11 +734,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -744,12 +741,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -759,6 +756,11 @@
   "id": "p5-1947",
   "title": "5.12. HPET — اترك اختيار مؤقت المنصة لـWindows",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -784,11 +786,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -796,12 +793,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -812,29 +809,29 @@
   "title": "5.14. قيم GPU Priority القديمة (غير موصى بها كتعديل عام)",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المصدر": {
     "bucket": "unk",
@@ -843,7 +840,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "النتيجة المتوقعة",
@@ -862,6 +858,11 @@
     "rule": "requirement-mention",
     "value": "نسخة احتياطية أو نقطة استعادة قبل التنفيذ"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -882,11 +883,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -894,11 +890,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -908,6 +904,11 @@
   "id": "p5-1995",
   "title": "5.16. Interrupt Affinity - توجيه المقاطعات",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -928,11 +929,6 @@
     "rule": "structural",
     "value": "لا ينطبق — مفيش خطوات تنفيذ"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -940,11 +936,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1009,6 +1005,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/the-testsigning-boot-configuration-option"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1033,20 +1034,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -1055,6 +1051,11 @@
   "id": "p11-2212",
   "title": "11.2. لا تعدّل ملف INF يدوياً لتجاوز مطابقة الجهاز",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1080,11 +1081,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1092,12 +1088,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1112,6 +1108,11 @@
     "rule": "requirement-mention",
     "value": "نسخة احتياطية أو نقطة استعادة قبل التنفيذ"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1132,11 +1133,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1144,11 +1140,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1158,6 +1154,11 @@
   "id": "p28-2770",
   "title": "28.1. مراقبة الحرارة والأداء",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1183,11 +1184,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1195,12 +1191,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1210,6 +1206,11 @@
   "id": "p28-2782",
   "title": "28.2. تنظيف الجهاز والصيانة المادية",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1235,11 +1236,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1247,12 +1243,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1262,6 +1258,11 @@
   "id": "p28-2809",
   "title": "28.4. اللابتوب وBIOS/UEFI",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1287,11 +1288,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1299,12 +1295,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1314,6 +1310,11 @@
   "id": "p31-2901",
   "title": "31.4. Bluetooth وLE Audio",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1339,11 +1340,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1351,12 +1347,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1371,6 +1367,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/dns-security"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1395,20 +1396,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -1418,29 +1414,29 @@
   "title": "9.8. ذاكرة DNS المؤقتة",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المصدر": {
     "bucket": "unk",
@@ -1449,7 +1445,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "النتيجة المتوقعة",
@@ -1463,6 +1458,11 @@
   "id": "p27-3395",
   "title": "27.1. Nagle Algorithm — لا تطبّق تعديلاً عاماً على كل الواجهات",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1483,11 +1483,6 @@
     "rule": "structural",
     "value": "لا ينطبق — مفيش خطوات تنفيذ"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1495,11 +1490,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1510,29 +1505,29 @@
   "title": "27.3. DNS والألعاب — لا تغيّر كل المحولات تلقائياً",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المصدر": {
     "bucket": "unk",
@@ -1541,7 +1536,6 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "النتيجة المتوقعة",
@@ -1555,6 +1549,11 @@
   "id": "p27-3428",
   "title": "27.4. QoS على الراوتر — يفيد عند ازدحام الوصلة",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1575,11 +1574,6 @@
     "rule": "structural",
     "value": "لا ينطبق — مفيش خطوات تنفيذ"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1587,11 +1581,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1612,28 +1606,27 @@
     "value": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 — Wi-Fi 6/7 حسب العتاد والتعريف (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
    "التراجع"
@@ -1649,6 +1642,11 @@
     "bucket": "text",
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference"
+   },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
    },
    "الأمر أو المسار": {
     "bucket": "na",
@@ -1674,20 +1672,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -1706,6 +1699,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/applocker/applocker-overview"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1725,19 +1723,14 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -1751,6 +1744,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/credential-guard-how-it-works"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1775,20 +1773,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "مستوى الخطر",
-   "نسخة ويندوز"
+   "مستوى الخطر"
   ],
   "empty": []
  },
@@ -1802,6 +1795,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/security/hardware-security/"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1821,19 +1819,14 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش خطوات تنفيذ"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
-   "المتطلبات",
-   "نسخة ويندوز"
+   "المتطلبات"
   ],
   "empty": []
  },
@@ -1842,6 +1835,11 @@
   "id": "p18-3964",
   "title": "18.2. سياسة الاتصال الصادر — لا تطبق Whitelist جماعياً",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1867,11 +1865,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1879,12 +1872,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1894,6 +1887,11 @@
   "id": "p19-3995",
   "title": "19.1. أهم قنوات السجل",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1919,11 +1917,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -1931,12 +1924,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -1961,6 +1954,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/security-auditing-overview"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -1975,18 +1973,13 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح، مفيش نتيجة تنفيذ"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
-   "النتيجة المتوقعة",
-   "نسخة ويندوز"
+   "النتيجة المتوقعة"
   ],
   "empty": []
  },
@@ -1995,6 +1988,11 @@
   "id": "p20-4277",
   "title": "20.3. لا تُعد تسجيل DLLs القديمة كخطوة عامة",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2020,11 +2018,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2032,12 +2025,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2053,33 +2046,32 @@
     "value": "https://learn.microsoft.com/en-us/windows/wsl/basic-commands"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 مع WSL2 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "النتيجة المتوقعة",
@@ -2092,6 +2084,11 @@
   "id": "p15-4668",
   "title": "15.3. حالات الاستخدام المثالية",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2117,11 +2114,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2129,12 +2121,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2150,28 +2142,27 @@
     "value": "https://learn.microsoft.com/en-us/windows/security/hardware-security/enable-virtualization-based-protection-of-code-integrity"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 (1803 فأحدث) و11 — Memory Integrity/VBS (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
    "التراجع"
@@ -2194,33 +2185,32 @@
     "value": "https://support.microsoft.com/en-us/windows/install-mobile-apps-and-the-amazon-appstore-on-windows-f8d0abb5-44ad-47d8-b9fb-ad6b1459ff6c"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 11 فقط — Windows Subsystem for Android كان متاح على Win11 ودعمه متوقف (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "النتيجة المتوقعة",
@@ -2244,19 +2234,19 @@
     "value": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-24h2"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
@@ -2277,19 +2267,19 @@
     "value": "https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/system/overviews/directstorage/directstorage-overview"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
@@ -2309,6 +2299,11 @@
     "rule": "requirement-mention",
     "value": "نسخة احتياطية أو نقطة استعادة قبل التنفيذ"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2329,11 +2324,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2341,11 +2331,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2355,6 +2345,11 @@
   "id": "p21-4924",
   "title": "⚠️ تحذيرات قانونية وتقنية مهمة — اقرأها قبل المتابعة",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2380,11 +2375,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2392,12 +2382,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2407,6 +2397,11 @@
   "id": "p21-4943",
   "title": "21.2. مبادئ بناء وسيط نشر",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2432,11 +2427,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2444,12 +2434,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2460,34 +2450,34 @@
   "title": "17.2. أنواع المشغلات (Triggers) المفيدة",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "الخطوات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتشرح أنواع المشغلات (Triggers) نفسها، مفيش خطوات تنفيذ"
+   },
+   "مستوى الخطر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
+   },
+   "المتطلبات": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المصدر": {
     "bucket": "unk",
@@ -2496,10 +2486,9 @@
    }
   },
   "markers": [
-   "نسخة ويندوز",
+   "الخطوات",
    "مستوى الخطر",
    "المتطلبات",
-   "الخطوات",
    "النتيجة المتوقعة",
    "التراجع",
    "المصدر"
@@ -2522,28 +2511,27 @@
     "value": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
-   "نسخة ويندوز",
    "مستوى الخطر",
    "النتيجة المتوقعة",
    "التراجع"
@@ -2559,6 +2547,11 @@
     "bucket": "type",
     "rule": "requirement-mention",
     "value": "نسخة احتياطية أو نقطة استعادة قبل التنفيذ"
+   },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
    },
    "الأمر أو المسار": {
     "bucket": "na",
@@ -2580,11 +2573,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2592,11 +2580,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2606,6 +2594,11 @@
   "id": "p32-5801",
   "title": "⚠️ قبل تثبيت الأدوات التجارية أو أدوات الصيانة",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2631,11 +2624,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2643,12 +2631,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2674,24 +2662,24 @@
     "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح بلا تنفيذ"
    }
   },
   "markers": [
@@ -2712,6 +2700,11 @@
     "rule": "requirement-mention",
     "value": "نسخة احتياطية أو نقطة استعادة قبل التنفيذ"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2732,11 +2725,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2744,11 +2732,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2758,6 +2746,11 @@
   "id": "appC-7409",
   "title": "الملحق ج: التراجع — استعد الحالة التي وثّقتها",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2783,11 +2776,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2795,12 +2783,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2810,6 +2798,11 @@
   "id": "appD-7433",
   "title": "س1: هل يجب تطبيق كل أجزاء الدليل؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2835,11 +2828,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2847,12 +2835,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2867,6 +2855,11 @@
     "rule": "risk-marker",
     "value": "منخفض — قراءة فقط بلا تغيير"
    },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2887,11 +2880,6 @@
     "rule": "structural",
     "value": "لا ينطبق — مفيش خطوات تنفيذ"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2899,11 +2887,11 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2913,6 +2901,11 @@
   "id": "appD-7442",
   "title": "س3: كيف أعرف إذا كان تعديل ما قد أثر سلباً على جهازي؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2938,11 +2931,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -2950,12 +2938,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -2965,6 +2953,11 @@
   "id": "appD-7449",
   "title": "س4: هل يمكن تطبيق التعديلات على جهاز العمل/الشركة؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -2990,11 +2983,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -3002,12 +2990,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -3017,6 +3005,11 @@
   "id": "appD-7452",
   "title": "س5: ما الفرق بين WSL2 وHyper-V؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -3042,11 +3035,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -3054,12 +3042,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -3069,6 +3057,11 @@
   "id": "appD-7458",
   "title": "س6: هل تعطيل Telemetry يؤثر على Windows Update؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -3094,11 +3087,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -3106,12 +3094,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -3121,6 +3109,11 @@
   "id": "appD-7461",
   "title": "س7: كيف أختار بين Manual وDisabled للخدمات؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -3146,11 +3139,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -3158,12 +3146,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -3173,6 +3161,11 @@
   "id": "appD-7466",
   "title": "س8: هل يمكن استخدام هذا الدليل على Windows Server؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -3198,11 +3191,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -3210,12 +3198,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -3225,6 +3213,11 @@
   "id": "appD-7469",
   "title": "س9: ما هي أخطر التعديلات في الدليل؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -3250,11 +3243,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -3262,12 +3250,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -3277,6 +3265,11 @@
   "id": "appD-7476",
   "title": "س10: كيف أُبلّغ عن خطأ أو اقتراح تحسين؟",
   "fills": {
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — بطاقة شرح، مفيش إعداد أو إجراء مرتبط بإصدار معين"
+   },
    "الأمر أو المسار": {
     "bucket": "na",
     "rule": "structural",
@@ -3302,11 +3295,6 @@
     "rule": "structural",
     "value": "لا ينطبق — بطاقة شرح بلا تغيير"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -3314,12 +3302,12 @@
    }
   },
   "markers": [
+   "نسخة ويندوز",
    "الأمر أو المسار",
    "التراجع",
    "النتيجة المتوقعة",
    "المتطلبات",
    "مستوى الخطر",
-   "نسخة ويندوز",
    "المصدر"
   ],
   "empty": []
@@ -8457,44 +8445,37 @@
   "title": "2.5. أدوات Sysinternals",
   "fills": {
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — أدوات تشخيص متقدمة، بعضها بيشتغل بصلاحيات مسؤول (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "تنزيل الأدوات من موقع Sysinternals الرسمي على learn.microsoft.com/sysinternals"
    },
    "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "procexp.exe · autoruns.exe · tcpview.exe · procmon.exe (كل أداة ملف مستقل من حزمة Sysinternals) (تقدير)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "عرض شجرة العمليات والاتصالات ونقاط الإقلاع ومراقبة الملفات والريجستري في الوقت الحقيقي"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — الأدوات portable وبتشتغل من غير تثبيت؛ اقفلها وامسح المجلد (تقدير)"
    }
   },
-  "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
-  ],
+  "markers": [],
   "empty": []
  },
  {
@@ -8508,43 +8489,38 @@
     "value": "https://www.ntlite.com/"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 — إصدار Windows ADK بيتبع إصدار Windows المستهدف (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "🟡 متوسط — تخصيص صورة Windows وإنشاء فلاشة إقلاع (تقدير)"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "NTLite وWindows ADK وRufus + فلاشة USB + ملف ISO مرخّص"
    },
    "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة قائمة أدوات، مفيش أمر أو مسار واحد"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "أدوات جاهزة لتخصيص صورة Windows وإنشاء فلاشة إقلاع"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "لا ينطبق — تثبيت أدوات بس؛ إزالتها من Settings ← Apps ← Installed apps (تقدير)"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "المتطلبات",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
+   "الأمر أو المسار"
   ],
   "empty": []
  },
@@ -8564,37 +8540,33 @@
     "value": "https://github.com/ChrisTitusTech/winutil"
    },
    "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "🟡 متوسط إلى عالي — أداة طرف ثالث بتغيّر سياسات وخدمات وتطبيقات النظام"
    },
    "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تحذير وتوجيه، ومفيش أمر موصى به (والبطاقة بتحذّر من irm | iex)"
    },
    "النتيجة المتوقعة": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "إدارة إعدادات Windows من واجهة رسومية حسب الخيارات اللي تختارها"
    },
    "التراجع": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "من خيارات الأداة نفسها (Undo)، أو استعادة نقطة استعادة/نسخة احتياطية (تقدير)"
    }
   },
   "markers": [
-   "نسخة ويندوز",
-   "مستوى الخطر",
-   "الأمر أو المسار",
-   "النتيجة المتوقعة",
-   "التراجع"
+   "الأمر أو المسار"
   ],
   "empty": []
  },
@@ -8603,6 +8575,16 @@
   "id": "p32-5291",
   "title": "🧹 تنظيف النظام",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8618,11 +8600,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8632,21 +8609,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8655,6 +8627,16 @@
   "id": "p32-5301",
   "title": "⚙️ مراقبة أداء النظام",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8670,11 +8652,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8684,21 +8661,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8707,6 +8679,16 @@
   "id": "p32-5311",
   "title": "🔧 إدارة برامج بدء التشغيل والخدمات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8722,11 +8704,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8736,21 +8713,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8759,6 +8731,16 @@
   "id": "p32-5320",
   "title": "🔄 تحديث التعريفات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8774,11 +8756,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8788,21 +8765,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8811,6 +8783,16 @@
   "id": "p32-5330",
   "title": "🛡️ مكافحة الفيروسات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8826,11 +8808,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8840,21 +8817,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8863,6 +8835,16 @@
   "id": "p32-5339",
   "title": "🔒 جدار الحماية المتقدم",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8878,11 +8860,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8892,21 +8869,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8915,6 +8887,16 @@
   "id": "p32-5346",
   "title": "🔐 إدارة كلمات المرور",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8930,11 +8912,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8944,21 +8921,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8967,6 +8939,16 @@
   "id": "p32-5353",
   "title": "🔏 التشفير والخصوصية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8982,11 +8964,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8996,21 +8973,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9024,17 +8996,22 @@
     "rule": "version-mention",
     "value": "Windows 11"
    },
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "مستوى الخطر": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
@@ -9048,20 +9025,15 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9070,6 +9042,16 @@
   "id": "p32-5374",
   "title": "🔍 البحث السريع في الملفات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9085,11 +9067,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9099,21 +9076,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9122,6 +9094,16 @@
   "id": "p32-5384",
   "title": "📦 ضغط الملفات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9137,11 +9119,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9151,21 +9128,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9174,6 +9146,16 @@
   "id": "p32-5394",
   "title": "📋 إعادة تسمية دفعية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9189,11 +9171,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9203,21 +9180,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9226,6 +9198,16 @@
   "id": "p32-5401",
   "title": "🖼️ معاينة الملفات السريعة",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9241,11 +9223,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9255,21 +9232,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9278,6 +9250,16 @@
   "id": "p32-5410",
   "title": "✍️ معالجة النصوص والمستندات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9293,11 +9275,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9307,21 +9284,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9330,6 +9302,16 @@
   "id": "p32-5421",
   "title": "📋 إدارة الحافظة (Clipboard)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9345,11 +9327,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9359,21 +9336,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9382,6 +9354,16 @@
   "id": "p32-5430",
   "title": "⌨️ إدارة النوافذ وسطح المكتب",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9397,11 +9379,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9411,21 +9388,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9434,6 +9406,16 @@
   "id": "p32-5438",
   "title": "🤖 الأتمتة وتسريع المهام",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9449,11 +9431,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9463,21 +9440,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9486,6 +9458,16 @@
   "id": "p32-5448",
   "title": "⏰ إدارة الوقت والتركيز",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9501,11 +9483,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9515,21 +9492,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9538,6 +9510,16 @@
   "id": "p32-5459",
   "title": "🌐 المتصفحات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9553,11 +9535,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9567,21 +9544,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9590,6 +9562,16 @@
   "id": "p32-5470",
   "title": "🧩 إضافات المتصفح الأساسية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9605,11 +9587,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9619,21 +9596,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9642,6 +9614,16 @@
   "id": "p32-5482",
   "title": "⬇️ التحميل",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9657,11 +9639,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9671,21 +9648,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9694,6 +9666,16 @@
   "id": "p32-5494",
   "title": "🎬 مشغلات الفيديو",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9709,11 +9691,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9723,21 +9700,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9746,6 +9718,16 @@
   "id": "p32-5502",
   "title": "🎵 مشغلات الموسيقى",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9761,11 +9743,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9775,21 +9752,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9798,6 +9770,16 @@
   "id": "p32-5510",
   "title": "🖼️ عرض الصور",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9813,11 +9795,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9827,21 +9804,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9850,6 +9822,16 @@
   "id": "p32-5518",
   "title": "✂️ تحرير الصور",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9865,11 +9847,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9879,21 +9856,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9902,6 +9874,16 @@
   "id": "p32-5528",
   "title": "🎧 تحرير الصوت",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9917,11 +9899,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9931,21 +9908,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -9954,6 +9926,16 @@
   "id": "p32-5537",
   "title": "📹 تسجيل الشاشة والبث",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9969,11 +9951,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -9983,21 +9960,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10006,6 +9978,16 @@
   "id": "p32-5547",
   "title": "🎬 تحرير الفيديو",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10021,11 +10003,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10035,21 +10012,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10058,6 +10030,16 @@
   "id": "p32-5558",
   "title": "💻 محررات الأكواد",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10073,11 +10055,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10087,21 +10064,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10110,6 +10082,16 @@
   "id": "p32-5568",
   "title": "🐙 أدوات التطوير",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10125,11 +10107,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10139,21 +10116,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10167,17 +10139,22 @@
     "rule": "version-mention",
     "value": "Windows 11، Windows 10"
    },
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "مستوى الخطر": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
    "المتطلبات": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
@@ -10191,20 +10168,15 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10213,6 +10185,16 @@
   "id": "p32-5600",
   "title": "🔧 أدوات Microsoft Sysinternals",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10228,11 +10210,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10242,21 +10219,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10265,6 +10237,16 @@
   "id": "p32-5612",
   "title": "💾 النسخ الاحتياطي واستعادة البيانات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10280,11 +10262,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10294,21 +10271,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10317,6 +10289,16 @@
   "id": "p32-5622",
   "title": "🔌 إدارة البرامج والتثبيت",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10332,11 +10314,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10346,21 +10323,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10369,6 +10341,16 @@
   "id": "p32-5632",
   "title": "📀 أدوات أقراص USB",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10384,11 +10366,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10398,21 +10375,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10421,6 +10393,16 @@
   "id": "p32-5641",
   "title": "🔷 الفئة 11: الاتصالات والتواصل",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10436,11 +10418,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10450,21 +10427,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10473,6 +10445,16 @@
   "id": "p32-5650",
   "title": "🔷 الفئة 12: أدوات الشبكة و VPN",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10488,11 +10470,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10502,21 +10479,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10525,6 +10497,16 @@
   "id": "p32-5659",
   "title": "🔷 الفئة 13: أدوات PDF",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10540,11 +10522,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10554,21 +10531,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10577,6 +10549,16 @@
   "id": "p32-5671",
   "title": "🔷 الفئة 14: الـ Gaming",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10592,11 +10574,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10606,21 +10583,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10629,6 +10601,16 @@
   "id": "p32-5683",
   "title": "🔷 الفئة 15: أدوات ذكية إضافية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول مقارنة لعدة برامج، مفيش أمر أو مسار واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10644,11 +10626,6 @@
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
    },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "النتيجة المتوقعة": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10658,21 +10635,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
-   "الأمر أو المسار",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10681,6 +10653,11 @@
   "id": "p32-5697",
   "title": "🟢 المستخدم العادي (الأساسيات)",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10710,21 +10687,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "الخطوات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10733,6 +10705,11 @@
   "id": "p32-5714",
   "title": "🎓 الطالب",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10762,21 +10739,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "الخطوات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10785,6 +10757,11 @@
   "id": "p32-5728",
   "title": "🎥 صانع المحتوى",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10814,21 +10791,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "الخطوات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -10888,6 +10860,11 @@
   "id": "p32-5759",
   "title": "🎮 الـ Gamer",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة بتقارن عدة برامج، ومفيش مصدر خارجي واحد ليها"
+   },
    "نسخة ويندوز": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -10917,21 +10894,16 @@
     "bucket": "unk",
     "rule": "source-silent",
     "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "نسخة ويندوز",
    "مستوى الخطر",
    "المتطلبات",
    "الخطوات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
