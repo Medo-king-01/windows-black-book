@@ -168,3 +168,29 @@
   .sc-table th, .sc-table td { padding: .4rem .45rem; }
   .sc-src { display: none; }
 }
+
+/* ===== a reference table on a phone is a stack of blocks =====
+   Each row becomes its own block: the first cell is the row's heading, every
+   other cell reads "label: value" using the header row as the labels. The real
+   table is back at 481px and up. */
+@media (max-width: 480px) {
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; width: auto; }
+  table.stack thead { display: none; }
+  table.stack tr {
+    border: 1px solid var(--border-color); border-radius: .6rem;
+    margin: 0 0 .55rem; padding: .5rem .7rem; background: var(--bg-elevated);
+  }
+  table.stack tr:last-child { margin-bottom: .2rem; }
+  table.stack td { border: 0; padding: .1rem 0; text-align: start; }
+  table.stack td + td { border-top: 1px dashed var(--border-color); padding-top: .3rem; margin-top: .3rem; }
+  /* the label is Arabic: it stays on the right on its own line, while the value
+     below it takes its own language's direction and alignment */
+  table.stack td::before {
+    content: attr(data-label); display: block; direction: rtl; text-align: right;
+    font-weight: 800; font-size: .72em; color: var(--text-muted); margin-bottom: .1rem;
+  }
+  table.stack td:first-child { font-weight: 800; padding-bottom: .15rem; }
+  table.stack td:first-child::before { content: none; }
+  table.stack td.is-ltr { direction: ltr; text-align: left; }
+  table.stack td.sc-src { display: none; }
+}

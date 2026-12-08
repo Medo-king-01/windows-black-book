@@ -258,10 +258,32 @@ function wrapWideTables(root) {
   }
 }
 
+/* A reference table on a phone becomes a stack of blocks: the first cell is the
+   row's heading and every other cell reads "label: value" from the header row.
+   The real table comes back at 481px and up (see the media query in typed.css). */
+function stackTables(root) {
+  const tables = [];
+  if (root.matches && root.matches('table')) tables.push(root);
+  if (root.querySelectorAll) tables.push(...root.querySelectorAll('table'));
+  for (const table of tables) {
+    if (table.classList.contains('stack')) continue;
+    const headRow = table.querySelector('tr');
+    const head = headRow ? [...headRow.cells].filter((cell) => cell.tagName === 'TH') : [];
+    if (head.length < 2) continue;
+    const labels = head.map((cell) => (cell.textContent || '').trim());
+    for (const row of table.rows) {
+      if (row.parentElement && row.parentElement.tagName === 'THEAD') continue;
+      [...row.cells].forEach((cell, i) => { if (labels[i]) cell.setAttribute('data-label', labels[i]); });
+    }
+    table.classList.add('stack');
+  }
+}
+
 /** Isolate every Latin run under `root` and mark whole-value LTR fields. */
 export function applyBidi(root) {
   if (!root) return root;
   wrapWideTables(root);
+  stackTables(root);
   /* pure-Latin values first: each one becomes a single unsplittable isolate */
   wrapWholeLtrNodes(root);
   liftLongLatin(root);
