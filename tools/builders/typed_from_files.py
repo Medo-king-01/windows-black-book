@@ -36,13 +36,29 @@ def parse_file(path: Path):
     sid = section_id(header.group(1))
     entries = []
     current = None
+    in_fence = False
     for line in lines[1:]:
         m = ENTRY_RE.match(line)
         if m:
             current = {"chapter": m.group(1), "first": int(m.group(4)), "last": int(m.group(5)),
                        "origin": m.group(6), "lines": []}
             entries.append(current)
+            in_fence = False
         elif current is not None:
+            if line.strip().startswith("```"):
+                in_fence = not in_fence
+                current["lines"].append(line)
+                continue
+            # structure that travels between entries is not part of the entry text
+            hm = re.match(r"^(#{1,6}) ", line)
+            level = next((len(l) - len(l.lstrip("#")) for l in current["lines"]
+                          if re.match(r"^#{1,6} ", l)), None)
+            if not in_fence and (
+                re.match(r"^\s*<!-- book-chapter:", line)
+                or (hm and level is not None and len(hm.group(1)) <= level)
+            ):
+                current = None
+                continue
             current["lines"].append(line)
     for entry in entries:
         body = entry["lines"]
@@ -79,7 +95,7 @@ def build():
                 "chapter": entry["chapter"],
                 "line": entry["first"],
                 "fields": fields,
-                "langs": [],
+                "langs": sorted(set(re.findall(r"^```([A-Za-z0-9_+-]+)", entry["text"], re.M))),
                 "source_text": entry["text"],
                 "section": sid,
                 "section_title": title,

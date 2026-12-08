@@ -138,6 +138,7 @@ def main(write=False):
     assign = json.loads(ASSIGN.read_text(encoding="utf-8"))
     rows = json.loads((ROOT / "tools" / "typed" / "map.json").read_text(encoding="utf-8"))
     targets = {r["line"]: r["target"] for r in rows}
+    target_by_key = {(r["chapter"], r["section_index"], r["entry_index"]): r["target"] for r in rows}
     chapter_rows = {r["line"]: r for r in rows if r.get("source") == "chapter"}
 
     def target_for_line(line_no):
@@ -162,7 +163,8 @@ def main(write=False):
         start = line_no - 1
         if any(a == start for a, _ in spans):
             continue
-        end = next((i for i in range(start + 1, len(lines)) if re.match(r"^#{2,3} ", lines[i])), len(lines))
+        end = next((i for i in range(start + 1, len(lines))
+                    if CHAPTER_MARK_RE.match(lines[i]) or re.match(r"^#{2,3} ", lines[i])), len(lines))
         spans.append((start, end))
         keys[start] = (chapter_rows[line_no]["chapter"], 0, 0)
     spans.sort()
@@ -195,42 +197,39 @@ def main(write=False):
         if m:
             group_title = m.group(1).strip()   # the part/chapter title the cards quote
             section_title = ""
-            continue
         m = re.match(r"^#### (.+)$", line)
         if m:
             section_title = m.group(1).strip()
         if idx in keys and idx in span_end:
             chapter_key, si, ei = keys[idx]
-            last = span_end[idx]
-            while last > idx + 1 and not lines[last - 1].strip():
-                last -= 1
-            origin_of[idx] = f"{group_title} › {section_title} › الأسطر {idx + 1}–{last}"
+            last = max(idx + 1, span_end[idx] - 1)
+            title = section_title or re.sub(r"^#+\s*", "", lines[idx]).strip()
+            origin_of[idx] = f"{group_title} › {title} › الأسطر {idx + 1}–{last}"
             span_of[idx] = (idx + 1, last)
 
-    blocks = []  # (section_id or None, [lines])
-    pending = []
-    for idx, line in enumerate(lines):
-        if idx in owner:
-            start = owner[idx]
-            if idx == start:
-                target = target_for_line(start + 1) if (start + 1) in targets else target_for(keys.get(start))
-                key = keys.get(start)
-                meta = ""
-                if key:
-                    first, last = start + 1, trimmed_end(start, span_end.get(start, start + 1))
-                    meta = (f"<!-- entry: {key[0]}|{key[1]}|{key[2]} lines: {first}-{last} "
-                            f"origin: {origin_of.get(start, '')} -->\n")
-                blocks.append((target, [meta, line] if meta else [line]))
-            else:
-                blocks[-1][1].append(line)
-        else:
-            pending.append(line)
-            # structure travels with the next entry
-            nxt = next((s for s, _ in spans if s > idx), None)
-            if nxt is None:
-                blocks.append((None, pending)); pending = []
-    if pending:
-        blocks.append((None, pending))
+    blocks = []  # (section_id or None, [lines]) — built span by span, so every entry keeps
+    # its metadata line and the structure between entries travels with the next entry
+    prev_end = 0
+    for start, end in spans:
+        stop = trimmed_end(start, end)
+        key = keys.get(start)
+        target = target_for_line(start + 1)
+        if target is None and key in target_by_key:
+            raw = target_by_key[key]
+            target = None if raw in (None, "nowhere") else raw
+        if target is None and key:
+            target = target_for(key)
+        meta = ""
+        if key and key[0] != "outro":
+            first = start + 1
+            last = max(first, end - 1)
+            meta = (f"<!-- entry: {key[0]}|{key[1]}|{key[2]} lines: {first}-{last} "
+                    f"origin: {origin_of.get(start, '')} -->\n")
+        chunk = lines[prev_end:start] + ([meta] if meta else []) + lines[start:end]
+        blocks.append((target, chunk))
+        prev_end = end
+    if prev_end < len(lines):
+        blocks.append((None, lines[prev_end:]))
 
     # fold structure runs into the next real block
     folded = []
@@ -263,6 +262,9 @@ def main(write=False):
             # split at an entry boundary near the middle so no file gets unwieldy
             mid = len(chunks) // 2
             cut = next((i for i in range(mid, len(chunks)) if re.match(r"^#{4,6} ", chunks[i])), mid)
+            # never separate an entry's metadata line from its heading
+            while cut > 0 and chunks[cut - 1].startswith("<!-- entry:"):
+                cut -= 1
             out_text[f"{name}-1"] = chunks[:cut]
             out_text[f"{name}-2"] = chunks[cut:]
         else:

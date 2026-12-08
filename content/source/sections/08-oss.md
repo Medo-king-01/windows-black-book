@@ -1,4 +1,8 @@
 <!-- typed-section: 08-oss -->
+#### أوامر CLI إضافية مُدمجة من الموسوعة
+
+
+
 <!-- entry: p2|6|1 lines: 524-544 origin: الجزء الثاني: أدوات Windows المدمجة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 524–544 -->
 ##### fastfetch — معلومات النظام
 
@@ -21,6 +25,7 @@ fastfetch --structure OS:Host:CPU:GPU:Memory:Disk
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall Fastfetch-cli.Fastfetch
 - **المرجع:** <https://github.com/fastfetch-cli/fastfetch>
+
 <!-- entry: p2|6|4 lines: 590-608 origin: الجزء الثاني: أدوات Windows المدمجة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 590–608 -->
 ##### handle — من يقفل هذا الملف؟ (Sysinternals)
 
@@ -41,6 +46,7 @@ handle64 -nobanner C:\Path\file.txt
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/sysinternals/downloads/handle>
+
 <!-- entry: p3|4|3 lines: 936-957 origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 936–957 -->
 ##### gsudo — sudo لـ Windows
 
@@ -64,6 +70,7 @@ gsudo sfc /scannow
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall gerardog.gsudo
 - **المرجع:** <https://github.com/gerardog/gsudo>
+
 <!-- entry: p16|10|3 lines: 2567-2587 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2567–2587 -->
 ##### dust — تحليل استخدام المساحة
 
@@ -86,7 +93,8 @@ dust -d 2 C:\Users
 - **التوافق:** Windows 10+
 - **التراجع/الإزالة:** winget uninstall bootandy.dust
 - **المرجع:** <https://github.com/bootandy/dust>
-<!-- entry: p16|10|11 lines: 2738-2758 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2738–2758 -->
+
+<!-- entry: p16|10|11 lines: 2738-2759 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2738–2759 -->
 ##### du — حجم كل مجلد (Sysinternals)
 
 > **الفئة:** Disk & Storage Management · **البيئة:** CMD · **المصدر:** أداة خارجية · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -108,6 +116,8 @@ du64 -nobanner -l 1 C:\Users
 - **المرجع:** <https://learn.microsoft.com/sysinternals/downloads/du>
 
 ---
+
+
 <!-- entry: p9|9|8 lines: 3273-3293 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3273–3293 -->
 ##### gping — ping برسم بياني
 
@@ -130,6 +140,7 @@ gping 8.8.8.8 1.1.1.1
 - **التوافق:** Windows 10+
 - **التراجع/الإزالة:** winget uninstall orf.gping
 - **المرجع:** <https://github.com/orf/gping>
+
 <!-- entry: p9|9|10 lines: 3317-3337 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3317–3337 -->
 ##### nmap — فحص منافذ جهازك
 
@@ -152,6 +163,7 @@ nmap -sT -p 1-1024 127.0.0.1
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall Insecure.Nmap
 - **المرجع:** <https://nmap.org/book/man.html>
+
 <!-- entry: p10|7|10 lines: 3729-3749 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3729–3749 -->
 ##### sigcheck — توقيعات وفحص VirusTotal (Sysinternals)
 
@@ -174,6 +186,7 @@ sigcheck64 -u -e C:\Windows\System32
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/sysinternals/downloads/sigcheck>
+
 <!-- entry: p10|7|13 lines: 3793-3813 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3793–3813 -->
 ##### exiftool — إزالة بيانات الصور الوصفية
 
@@ -196,7 +209,8 @@ exiftool -all= photo.jpg
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** استعد من photo.jpg_original
 - **المرجع:** <https://exiftool.org/>
-<!-- entry: p10|7|18 lines: 3902-3922 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3902–3922 -->
+
+<!-- entry: p10|7|18 lines: 3902-3923 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3902–3923 -->
 ##### accesschk — من يكتب في هذا المجلد؟ (Sysinternals)
 
 > **الفئة:** User & Permission Management · **البيئة:** CMD · **المصدر:** أداة خارجية · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -218,6 +232,12 @@ accesschk64 -nobanner -w -u -s Users "C:\Program Files"
 - **المرجع:** <https://learn.microsoft.com/sysinternals/downloads/accesschk>
 
 ---
+
+
+#### أوامر CLI إضافية مُدمجة من الموسوعة
+
+> نُقلت هذه البطاقات من الملف المرفق. تاريخ التحقق المذكور في المصدر: 2026-12-07، مراجعة توثيقية فقط؛ لم تُنفّذ الأوامر على جهاز. راجع درجة الخطورة والتراجع والتوافق قبل الاستخدام. الأوامر التي تكرر شرحها مع أبواب الكتاب لم تُكرر هنا.
+
 <!-- entry: p32|19|1 lines: 5816-5837 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5816–5837 -->
 ##### ripgrep (rg) — بحث سريع في النصوص
 
@@ -241,6 +261,7 @@ rg -n "TODO" -g "*.py" .
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall BurntSushi.ripgrep.MSVC
 - **المرجع:** <https://github.com/BurntSushi/ripgrep>
+
 <!-- entry: p32|19|2 lines: 5839-5860 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5839–5860 -->
 ##### fd — بحث أسماء الملفات
 
@@ -264,6 +285,7 @@ fd -e log -S +10m
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall sharkdp.fd
 - **المرجع:** <https://github.com/sharkdp/fd>
+
 <!-- entry: p32|19|3 lines: 5862-5883 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5862–5883 -->
 ##### restic — نسخ احتياطي مشفّر
 
@@ -287,6 +309,7 @@ restic -r D:\repo init
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** احذف المستودع يدويًا. احفظ كلمة المرور!
 - **المرجع:** <https://github.com/restic/restic>
+
 <!-- entry: p32|19|4 lines: 5885-5906 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5885–5906 -->
 ##### rclone — مزامنة التخزين السحابي
 
@@ -310,6 +333,7 @@ rclone sync D:\Photos remote:Photos --dry-run -P
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** لا رجوع بعد sync الفعلي — جرّب --dry-run
 - **المرجع:** <https://github.com/rclone/rclone>
+
 <!-- entry: p32|19|5 lines: 5908-5928 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5908–5928 -->
 ##### gitleaks — كشف الأسرار في الكود
 
@@ -332,6 +356,7 @@ gitleaks detect --no-git --source . -v
 - **التوافق:** Windows 10+
 - **التراجع/الإزالة:** winget uninstall Gitleaks.Gitleaks
 - **المرجع:** <https://github.com/gitleaks/gitleaks>
+
 <!-- entry: p32|19|6 lines: 5930-5950 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5930–5950 -->
 ##### age — تشفير ملفات بسيط
 
@@ -354,6 +379,7 @@ age -p -o secret.txt.age secret.txt
 - **التوافق:** Windows 10+
 - **التراجع/الإزالة:** فكّ التشفير. فقدان كلمة السر = فقدان الملف
 - **المرجع:** <https://github.com/FiloSottile/age>
+
 <!-- entry: p32|19|7 lines: 5952-5972 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5952–5972 -->
 ##### 7z — أرشيف مشفّر
 
@@ -376,6 +402,7 @@ age -p -o secret.txt.age secret.txt
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** 7z x لفك الأرشيف
 - **المرجع:** <https://www.7-zip.org/>
+
 <!-- entry: p32|19|8 lines: 5974-5992 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5974–5992 -->
 ##### hyperfine — قياس أداء الأوامر
 
@@ -396,6 +423,7 @@ hyperfine "dir C:\Windows /s" --warmup 1
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall sharkdp.hyperfine
 - **المرجع:** <https://github.com/sharkdp/hyperfine>
+
 <!-- entry: p32|19|9 lines: 5994-6014 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5994–6014 -->
 ##### jq — معالجة JSON
 
@@ -418,6 +446,7 @@ jq ".items[].name" file.json
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall jqlang.jq
 - **المرجع:** <https://github.com/jqlang/jq>
+
 <!-- entry: p32|19|10 lines: 6016-6037 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 6016–6037 -->
 ##### scoop — مدير حزم بلا صلاحيات إدارية
 
@@ -441,6 +470,7 @@ scoop install ripgrep fd jq
 - **التوافق:** PowerShell 5.1+
 - **التراجع/الإزالة:** scoop uninstall <app>
 - **المرجع:** <https://github.com/ScoopInstaller/Scoop>
+
 <!-- entry: p32|19|11 lines: 6039-6057 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 6039–6057 -->
 ##### fzf — بحث تفاعلي ضبابي
 
@@ -461,6 +491,7 @@ dir /b /s | fzf
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** winget uninstall junegunn.fzf
 - **المرجع:** <https://github.com/junegunn/fzf>
+
 <!-- entry: p32|19|12 lines: 6059-6077 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 6059–6077 -->
 ##### croc — نقل ملفات بين جهازين
 
@@ -481,6 +512,7 @@ croc send file.zip
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** أوقف العملية بـ Ctrl+C
 - **المرجع:** <https://github.com/schollz/croc>
+
 <!-- entry: p32|19|13 lines: 6079-6099 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 6079–6099 -->
 ##### ffmpeg — قص وتحويل الوسائط
 
@@ -503,7 +535,8 @@ ffmpeg -ss 00:01:00 -i in.mp4 -t 30 -c copy clip.mp4
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** احذف الناتج
 - **المرجع:** <https://ffmpeg.org/ffmpeg.html>
-<!-- entry: p32|19|14 lines: 6101-6123 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 6101–6123 -->
+
+<!-- entry: p32|19|14 lines: 6101-6124 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 6101–6124 -->
 ##### bat — عرض ملفات بألوان وأرقام أسطر
 
 > **الفئة:** Open-Source CLI Utilities · **البيئة:** CMD · **المصدر:** أداة خارجية · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -527,3 +560,5 @@ bat -n --line-range 1:50 app.log
 - **المرجع:** <https://github.com/sharkdp/bat>
 
 ---
+
+

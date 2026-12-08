@@ -1,4 +1,6 @@
 <!-- typed-section: 04-services -->
+#### ت.5. إدارة خدمات النظام (System Services)
+
 <!-- entry: intro|5|1 lines: 265-280 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.5. إدارة خدمات النظام (System Services) › الأسطر 265–280 -->
 ##### أ. تعديل خدمة SysMain (SuperFetch سابقاً)
 
@@ -16,6 +18,14 @@
 > 💡 **للتراجع:** اجعل Startup type = **Automatic** واضغط **Start**.
 > 📚 **مرجع:** [Microsoft - SysMain Service](https://learn.microsoft.com/en-us/windows/application-management/svchost-service-refactoring)
 > 📚 **للمقارنة:** راجع جدول الخدمات في [الفصل 8](#/c/p8) وملاحظات SSD في [الفصل 16](#/c/p16)؛ هذه الإحالة توضّح موضع التفاصيل ولا تعني أن تعطيل الخدمة توصية عامة.
+
+<!-- book-chapter:p8 -->
+### الجزء الثامن: إدارة الخدمات
+
+> 🟡 **المستوى:** متوسط → متقدم
+> **متطلب سابق:** الجزء السابع
+> **تحذير ما قبل التنفيذ:** [ ] فهمت وظيفة كل خدمة قبل التعطيل | [ ] غيّرت إلى Manual بدلاً من Disabled كإجراء أولي
+
 <!-- entry: p8|1|0 lines: 1329-1340 origin: الجزء الثامن: إدارة الخدمات › 8.1. تقييم الخدمات قبل تغييرها › الأسطر 1329–1340 -->
 #### 8.1. تقييم الخدمات قبل تغييرها
 
@@ -29,6 +39,7 @@
 | Touch Keyboard / خرائط / Xbox | تعتمد الحاجة على الجهاز والميزات والتطبيقات المستخدمة. |
 | Diagnostic Policy Service | قد تعتمد عليها أدوات تشخيص واستكشاف الأخطاء. |
 | Remote Registry / Remote Desktop | افحص سياسة المؤسسة والوصول الإداري؛ لا تغيّر الخدمات عن بعد دون خطة وصول بديلة. |
+
 <!-- entry: p8|3|4 lines: 1421-1441 origin: الجزء الثامن: إدارة الخدمات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1421–1441 -->
 ##### خدمات تلقائية متوقفة
 
@@ -51,7 +62,8 @@ Get-Service | Where {$_.StartType -eq 'Automatic' -and $_.Status -ne 'Running'} 
 - **التوافق:** PowerShell 3+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-service>
-<!-- entry: p8|3|5 lines: 1443-1465 origin: الجزء الثامن: إدارة الخدمات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1443–1465 -->
+
+<!-- entry: p8|3|5 lines: 1443-1466 origin: الجزء الثامن: إدارة الخدمات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 1443–1466 -->
 ##### sc.exe failure — إعادة تشغيل خدمة تلقائيًا
 
 > **الفئة:** Task Automation & Scripting · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -75,3 +87,5 @@ sc.exe failure MyService reset= 86400 actions= restart/60000/restart/60000/resta
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands>
 
 ---
+
+
