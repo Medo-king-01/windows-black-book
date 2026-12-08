@@ -1,7 +1,7 @@
 import { $ } from '../../utils/dom.js';
 
-export function updateReadingProgress({ state, order }) {
-  const count = order.filter((key) => state.read.has(key)).length;
+export function updateReadingProgress({ state, order, read = state.read }) {
+  const count = order.filter((key) => read.has(key)).length;
   $('#read-count').textContent = `${count}/${order.length}`;
   $('#read-bar').style.width = `${order.length ? (count / order.length) * 100 : 0}%`;
 }

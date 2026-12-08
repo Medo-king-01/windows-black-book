@@ -1,0 +1,68 @@
+{
+ "cipher": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cipher"
+ },
+ "driverquery": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/driverquery"
+ },
+ "fsutil": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil",
+  "windows": "Windows 10، Windows Server 2012–2022، Windows 8.1، Windows 8، Windows Server 2008 R2، Windows 7 (Applies to في المرجع)"
+ },
+ "icacls": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/icacls"
+ },
+ "netsh": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh"
+ },
+ "shutdown": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/shutdown"
+ },
+ "takeown": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/takeown"
+ },
+ "wmic": {
+  "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wmic",
+  "note": "المرجع الرسمي يذكر أن WMIC أُهمل (deprecated) بدءاً من Windows 10 إصدار 21H1."
+ },
+ "checkpoint-vm": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/hyper-v/checkpoint-vm"
+ },
+ "enable-windowsoptionalfeature": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/dism/enable-windowsoptionalfeature"
+ },
+ "get-netfirewallrule": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/netsecurity/get-netfirewallrule"
+ },
+ "get-process": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process"
+ },
+ "get-scheduledtask": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/get-scheduledtask"
+ },
+ "get-service": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-service"
+ },
+ "get-winevent": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent"
+ },
+ "invoke-webrequest": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest"
+ },
+ "new-netfirewallrule": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/netsecurity/new-netfirewallrule"
+ },
+ "set-mppreference": {
+  "source": "https://learn.microsoft.com/en-us/powershell/module/defender/set-mppreference"
+ },
+ "wsl": {
+  "source": "https://learn.microsoft.com/en-us/windows/wsl/basic-commands"
+ },
+ "winget": {
+  "source": "https://learn.microsoft.com/en-us/windows/package-manager/winget/"
+ },
+ "keyboard": {
+  "source": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "windows": "Windows 10 / 11"
+ }
+}
