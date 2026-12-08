@@ -32,6 +32,21 @@ const TRAILING = /[/\\_\-+=#>%:~^]/;
 /* A separator inside a run is a legal place to wrap. */
 const BREAK_AFTER = /([/\\|←→])/;
 
+/* Blocks whose mixed Arabic text can have a long Latin piece lifted out of it. */
+const LIFT_BLOCKS = '.tf dd, .tsimple-body, .tf dd li, .tcard li, td';
+const LATIN_WORD = /[A-Za-z0-9]/;
+
+/** A path, a command, a url or an English clause: too long to sit inside an Arabic
+    sentence without dragging its direction around it. */
+export function isLongLatin(segment) {
+  const s = String(segment || '').trim();
+  if (!s) return false;
+  if (/^https?:\/\//i.test(s)) return true;
+  if (/[\\/]/.test(s) && /[A-Za-z0-9]/.test(s)) return true;
+  if (/[A-Za-z0-9]:[A-Za-z0-9]/.test(s)) return true;
+  return s.split(/\s+/).filter((word) => LATIN_WORD.test(word)).length >= 3;
+}
+
 /* Elements whose text is a single left-to-right unit: never walked into. */
 const ATOMIC = new Set(['PRE', 'CODE', 'KBD', 'SAMP', 'TEXTAREA', 'SCRIPT', 'STYLE', 'BDI', 'SVG']);
 /* Of those, the ones that sit inline in a sentence and get isolated in place. */
@@ -40,8 +55,12 @@ const INLINE_ATOMIC = new Set(['CODE', 'KBD', 'SAMP']);
    search snippet must not split the Latin word it sits in). */
 const TRANSPARENT = new Set(['A', 'ABBR', 'B', 'BR', 'CITE', 'DEL', 'EM', 'I', 'INS', 'MARK',
   'Q', 'S', 'SMALL', 'SPAN', 'STRONG', 'SUB', 'SUP', 'U', 'WBR']);
-/* Fields whose whole value can be laid out left-to-right. */
-const VALUE_BLOCKS = '.tf dd, .tsimple-body';
+/* Values whose whole content can be laid out left-to-right: field values, table
+   cells, the shortcut key cells and pills, a pill's own key, a breadcrumb segment.
+   A cell that holds Arabic is left alone. */
+const VALUE_BLOCKS = '.tf dd, .tsimple-body, .tf dd td, .tf dd th, .sc-table td, .sc-table th,'
+  + ' .tpill, .tcard-head, .crumb, .crumbs, .breadcrumbs, .crumbs a, .crumbs span,'
+  + ' .toc-item, .nav-item, .typed-card';
 const SENTINEL = '\u05D0';
 
 /** Ranges [start, end) of Latin runs inside a single string. */
@@ -87,7 +106,10 @@ function collectText(root) {
       if (atomic) {
         /* inline <code>/<kbd> is one Latin unit: isolate it so it cannot swap
            with the Arabic word beside it or with another code span */
-        if (INLINE_ATOMIC.has(tag) && isPureLtr(node.textContent || '')) node.classList.add('lat-atomic');
+        if (INLINE_ATOMIC.has(tag) && isPureLtr(node.textContent || '')) {
+          node.classList.add('lat-atomic');
+          node.setAttribute('lang', 'en');
+        }
         brk = true;
         continue;
       }
@@ -99,6 +121,74 @@ function collectText(root) {
   };
   visit(root);
   return items;
+}
+
+/* A text node that is left-to-right from end to end (a shortcut, a command, a
+   path, a registry key, a version) is one value: isolating it token by token
+   leaves its "+", "." and "-" outside the isolate, where the Arabic around it
+   flips them. So the whole node becomes a single isolate and is never split. */
+function wrapWholeLtrNodes(root) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  let wrapped = 0;
+  for (const node of nodes) {
+    const parent = node.parentNode;
+    if (!parent || !node.nodeValue || !isPureLtr(node.nodeValue)) continue;
+    const tag = parent.tagName ? parent.tagName.toUpperCase() : '';
+    if (ATOMIC.has(tag) || (parent.closest && parent.closest('.lat, [data-bidi="off"]'))) continue;
+    const bdi = document.createElement('bdi');
+    bdi.className = 'lat lat-whole';
+    bdi.setAttribute('dir', 'ltr');
+    bdi.setAttribute('lang', 'en');
+    parent.insertBefore(bdi, node);
+    bdi.appendChild(node);
+    addBreakPoints(bdi);
+    wrapped += 1;
+  }
+  return wrapped;
+}
+
+/* "ملف C:\drivers_report.txt يحتوي قائمة التعريفات" reads better with the path on
+   its own line: the Arabic sentence stays as it was and the Latin piece is moved
+   below it as one left-to-right block. Short tokens (C:, Win + R, CMD, Windows 11)
+   stay inline where they already read fine. */
+function liftLongLatin(root) {
+  const blocks = [];
+  if (root.matches && root.matches(LIFT_BLOCKS)) blocks.push(root);
+  if (root.querySelectorAll) blocks.push(...root.querySelectorAll(LIFT_BLOCKS));
+  for (const block of blocks) {
+    if (!STRONG_RTL.test(block.textContent || '')) continue;
+    if (block.querySelector('.lat-block')) continue;
+    const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    const lifted = [];
+    for (const node of nodes) {
+      const text = node.nodeValue || '';
+      if (!STRONG_LTR.test(text) || !STRONG_RTL.test(text)) continue;
+      const parent = node.parentNode;
+      if (!parent || (parent.closest && parent.closest('pre, code, kbd, bdi, .lat'))) continue;
+      const runs = ltrRuns(text);
+      let out = text;
+      for (let i = runs.length - 1; i >= 0; i -= 1) {
+        const [start, end] = runs[i];
+        const segment = text.slice(start, end).trim();
+        if (!isLongLatin(segment)) continue;
+        out = out.slice(0, start) + out.slice(end);
+        lifted.unshift(segment);
+      }
+      if (lifted.length) node.nodeValue = out.replace(/[ \t]{2,}/g, ' ').replace(/ +$/gm, '');
+    }
+    for (const segment of lifted) {
+      const line = document.createElement('span');
+      line.className = 'lat-block' + (/[\\/:]/.test(segment) || /^https?:/i.test(segment) ? ' is-mono' : '');
+      line.setAttribute('dir', 'ltr');
+      line.setAttribute('lang', 'en');
+      line.textContent = segment;
+      block.appendChild(line);
+    }
+  }
 }
 
 function addBreakPoints(bdi) {
@@ -124,6 +214,7 @@ function wrapRun(startNode, startOffset, endNode, endOffset, text) {
   const bdi = document.createElement('bdi');
   bdi.className = 'lat';
   bdi.setAttribute('dir', 'ltr');
+  bdi.setAttribute('lang', 'en');
   /* A short value with no spaces (a range, a version, a file name) is one piece:
      it must not be broken at a dash or a colon in the middle. */
   if (text.length <= 20 && !/\s/.test(text)) bdi.classList.add('lat-nb');
@@ -139,10 +230,13 @@ function markValueBlocks(root) {
   for (const el of blocks) {
     if (isPureLtr(el.textContent || '')) {
       el.setAttribute('dir', 'ltr');
+      el.setAttribute('lang', 'en');
       el.classList.add('is-ltr');
     } else {
       el.removeAttribute('dir');
+      el.removeAttribute('lang');
       el.classList.remove('is-ltr');
+      if (STRONG_RTL.test(el.textContent || '')) el.setAttribute('lang', 'ar');
     }
   }
 }
@@ -168,6 +262,9 @@ function wrapWideTables(root) {
 export function applyBidi(root) {
   if (!root) return root;
   wrapWideTables(root);
+  /* pure-Latin values first: each one becomes a single unsplittable isolate */
+  wrapWholeLtrNodes(root);
+  liftLongLatin(root);
   const items = collectText(root);
   if (!items.length) { markValueBlocks(root); return root; }
 

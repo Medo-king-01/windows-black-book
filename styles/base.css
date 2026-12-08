@@ -48,4 +48,19 @@ bdi.lat.lat-nb { white-space: nowrap; }
 /* A field whose whole value is Latin (a command, path, URL, key sequence): laid
    out left-to-right and flush left, the way the code blocks above it read, while
    its Arabic label stays on the right. */
-.tf dd.is-ltr, .tsimple-body.is-ltr { direction: ltr; text-align: left; }
+.is-ltr { direction: ltr; text-align: left; }
+/* a code block is a left-to-right block, not an isolated word */
+.code pre, .code pre code { direction: ltr; unicode-bidi: isolate; }
+/* Each language keeps its own style. Arabic keeps its joins: no tracking, ever.
+   Latin runs and blocks take Latin metrics, never the Arabic line-height. */
+[lang="ar"] { letter-spacing: normal; }
+[lang="en"], bdi.lat, .lat-block, .is-ltr, .lat-atomic { letter-spacing: normal; font-variant-numeric: lining-nums; }
+.lat-block, .is-ltr, .code pre, .code code { line-height: 1.65; }
+/* a long Latin piece lifted out of an Arabic sentence: its own line, left to right */
+.lat-block {
+  display: block; direction: ltr; text-align: left; unicode-bidi: isolate;
+  margin: .3rem 0 0; overflow-wrap: break-word;
+}
+.lat-block.is-mono { font-family: var(--font-mono); font-size: .9em; }
+/* a whole-value isolate keeps its own order and its own punctuation */
+bdi.lat-whole { white-space: normal; }

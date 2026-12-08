@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ltrRuns, isPureLtr } from '../../src/utils/bidi.js';
+import { ltrRuns, isPureLtr, isLongLatin } from '../../src/utils/bidi.js';
 
 const runs = (text) => ltrRuns(text).map(([start, end]) => text.slice(start, end));
 
@@ -35,4 +35,32 @@ test('recognises a whole-value Latin field', () => {
   assert.equal(isPureLtr('https://learn.microsoft.com/en-us/windows-commands/driverquery'), true);
   assert.equal(isPureLtr('Windows 10 و11 (تقدير)'), false);
   assert.equal(isPureLtr('—'), false);
+});
+
+/* A value that is left-to-right from end to end must be isolated whole: splitting
+   it leaves "+", "." and "-" outside the isolate and the RTL cell flips them. */
+test('a whole-Latin value is a single value, punctuation included', () => {
+  for (const value of ['Win + .', 'Ctrl + + / -', 'Ctrl + 1-8', 'Ctrl + Shift + Home/End',
+    'Alt + PrtScn', 'Shift + Delete', 'HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows',
+    'Win + Shift + S', 'driverquery /v /fo list']) {
+    assert.equal(isPureLtr(value), true, value);
+  }
+});
+
+test('a value with Arabic in it is not treated as a Latin value', () => {
+  assert.equal(isPureLtr('Windows 10 و11 (تقدير)'), false);
+  assert.equal(isPureLtr('نافذة + Win'), false);
+  assert.equal(isPureLtr('— / +'), false);
+  assert.equal(isPureLtr(''), false);
+});
+
+/* A long Latin piece inside an Arabic sentence is lifted onto its own line;
+   short tokens stay inline. */
+test('a path, url, command or English clause counts as long', () => {
+  for (const s of ['C:\\drivers_report.txt', 'https://example.com/a/b', 'winget install --id Foo.Bar',
+    'type perfmon /report', 'the report is saved on the desktop']) assert.equal(isLongLatin(s), true, s);
+});
+
+test('a short token stays inline', () => {
+  for (const s of ['C:', 'Win + R', 'CMD', 'Windows 11', 'driverquery', 'report.txt']) assert.equal(isLongLatin(s), false, s);
 });
