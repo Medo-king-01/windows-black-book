@@ -130,17 +130,8 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
   }
 
   function renderNav() {
-    const favoriteChapters = [...state.fav].filter((key) => book.chapters[key]);
-    const favoriteSections = [...state.favSections].filter((key) => {
-      const splitAt = key.indexOf(':');
-      return book.chapters[key.slice(0, splitAt)]?.sections.some((section) => section.id === key.slice(splitAt + 1));
-    });
-    const favoriteItems = [...favoriteChapters.map(navItem), ...favoriteSections.map(favoriteSectionItem)].join('');
-    $('#nav-favs').innerHTML = favoriteItems ? `
-      <div class="nav-group open" data-group="fav">
-        <button type="button" aria-expanded="true">${icon('star')}<span>المفضلة</span><span class="count">${favoriteChapters.length + favoriteSections.length}</span></button>
-        <ul class="nav-list">${favoriteItems}</ul>
-      </div>` : '';
+    // Favourites were chapter-based; the site serves typed sections only now.
+    $('#nav-favs').innerHTML = '';
     // Navigation surfaces the typed sections only. The topic chapters stay reachable
     // by direct route (#/c/<chapter>), they just get no nav entry.
     $('#nav-groups').innerHTML = typedNav();
@@ -161,7 +152,7 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
       const open = item.classList.toggle('sections-open');
       button.setAttribute('aria-expanded', String(open));
     }));
-    updateReadingProgress({ state, order });
+    updateReadingProgress({ state, order: book.typed.sections.map((section) => section.id), read: state.typedRead });
     markActiveNav();
     applyFilter();
   }

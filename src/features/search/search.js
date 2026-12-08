@@ -12,31 +12,19 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
   const modal = createModal($('#search-modal'));
 
   function buildIndex() {
+    // Only the typed sections are searchable: the topic chapters are no longer served.
     index = [];
-    const container = document.createElement('div');
-    order.forEach((key) => {
-      const chapter = book.chapters[key];
-      container.innerHTML = chapter.html;
-      let current = { c: key, id: '', t: chapter.short, x: '' };
-      const flush = () => {
-        if (current.x.trim() || current.id) {
-          index.push({ ...current, n: normalize(current.t + ' ' + current.x), nt: normalize(current.t) });
-        }
-      };
-      Array.from(container.children).forEach((element) => {
-        if (/^H[3-6]$/.test(element.tagName)) {
-          flush();
-          current = { c: key, id: element.id, t: element.textContent.trim(), x: '' };
-        } else {
-          current.x += ' ' + element.textContent.replace(/\s+/g, ' ');
-        }
+    (book.typed?.sections || []).forEach((section) => {
+      section.cards.forEach((card) => {
+        const body = (card.fields || []).filter((field) => !field.empty).map((field) => field.text || field.html || '').join(' ');
+        const plain = body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        index.push({ c: section.id, card: card.id, t: card.title, x: plain, n: normalize(card.title + ' ' + plain), nt: normalize(card.title) });
       });
-      flush();
     });
   }
 
   function renderScopes() {
-    const scopes = [['all', 'الكل'], ...book.groups.map((group) => [group.id, group.title])];
+    const scopes = [['all', 'الكل'], ...(book.typed?.sections || []).map((section) => [section.id, section.title])];
     $('#search-scopes').innerHTML = scopes.map(([id, title]) =>
       `<button type="button" data-scope="${id}" aria-pressed="${scope === id}">${esc(title)}</button>`).join('');
     $$('#search-scopes button').forEach((button) => button.addEventListener('click', () => {
@@ -87,8 +75,7 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
       return;
     }
 
-    const activeGroup = book.groups.find((group) => group.id === scope);
-    const allowed = scope === 'all' || !activeGroup ? null : new Set(activeGroup.chapters);
+    const allowed = scope === 'all' ? null : new Set([scope]);
     hits = [];
     for (const entry of index) {
       if (allowed && !allowed.has(entry.c)) continue;
@@ -111,9 +98,9 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
       return;
     }
     results.innerHTML = shown.map(({ entry }, i) => {
-      const chapter = book.chapters[entry.c];
-      return `<a class="r" role="option" aria-selected="${i === 0}" href="#/c/${entry.c}${entry.id ? '/' + entry.id : ''}">
-        <div class="rc"><span class="n">${esc(chapter.num)}</span><span>${esc(chapter.short)}</span></div>
+      const section = book.typed.sections.find((item) => item.id === entry.c) || { title: '' };
+      return `<a class="r" role="option" aria-selected="${i === 0}" href="#/t/${entry.c}/${entry.card}">
+        <div class="rc"><span>${esc(section.title)}</span></div>
         <div class="rt">${highlightText(entry.t, terms, esc)}</div>
         <div class="rx">${snippet(entry.x.trim(), terms)}</div></a>`;
     }).join('');
