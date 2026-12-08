@@ -1,0 +1,27 @@
+{
+ "p23-5080": {
+  "نسخة ويندوز": ["Windows 10 1809+ و11 مع winget (تقدير)", "est"],
+  "مستوى الخطر": ["متوسط — تثبيت عدة برامج بعد موافقة صريحة لكل حزمة (تقدير)", "est"],
+  "النتيجة المتوقعة": ["لكل حزمة: تفاصيلها من winget show، ثم تثبيتها فقط إذا كتبت Y؛ وتظهر المثبتة في winget list (تقدير)", "est"],
+  "التراجع": ["winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها (تقدير)", "est"]
+ },
+ "p23-5108": {
+  "نسخة ويندوز": ["Windows 10 و11 (PowerShell وrobocopy) (تقدير)", "est"],
+  "مستوى الخطر": ["منخفض — نسخ دون حذف؛ المهم أن الوجهة ليست داخل المصدر (تقدير)", "est"],
+  "النتيجة المتوقعة": ["مجلد نسخة بتاريخ ووقت داخل D:\\Backup، وسجل backup_log.txt، ورمز خروج robocopy أقل من 8 (تقدير)", "est"],
+  "التراجع": ["لا ينطبق — لا يعدّل المصدر؛ احذف مجلد النسخة إن لم تحتجه", "na"],
+  "المصدر": ["https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy", "doc"]
+ },
+ "p30-5211": {
+  "نسخة ويندوز": ["Windows 10 و11 (تقدير)", "est"],
+  "النتيجة المتوقعة": ["جدول بمعلومات Windows والمعالج والأقراص والمحولات والخدمات المعطّلة، يُسجَّل كخط أساس (تقدير)", "est"],
+  "التراجع": ["لا ينطبق — قراءة فقط", "na"]
+ },
+ "p30-5242": {
+  "نسخة ويندوز": ["Windows 10 و11 (وحدة ScheduledTasks) (تقدير)", "est"],
+  "المتطلبات": ["PowerShell؛ إنشاء مهمة في مجلد المهام الجذر يحتاج مسؤول، وتسجيلها لحساب المستخدم الحالي يكفي لمهمة بسيطة (تقدير)", "est"],
+  "النتيجة المتوقعة": ["مهمة باسم UserScheduledTaskCheck تظهر في Task Scheduler وتكتب سطراً بالتاريخ في scheduled-task-check.txt كل أحد 3:00 صباحاً (تقدير)", "est"],
+  "التراجع": ["Unregister-ScheduledTask -TaskName \"UserScheduledTaskCheck\" لحذف المهمة (تقدير)", "est"],
+  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask", "doc"]
+ }
+}

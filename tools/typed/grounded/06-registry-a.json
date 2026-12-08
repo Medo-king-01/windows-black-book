@@ -1,0 +1,48 @@
+{
+ "p5-2004": {
+  "نسخة ويندوز": ["Windows 10 و11 (تقدير)", "est"],
+  "المتطلبات": ["لا مفتاح ريجستري مدعوم موحّد؛ البديل المدعوم هو إعدادات Windows/التطبيق. أي تعديل ريجستري يحتاج مسؤول ونسخة احتياطية (تقدير)", "est"],
+  "الأمر أو المسار": ["لا أمر مدعوم هنا؛ البديل الموثق هو خيار الكفاءة (Efficiency mode) من Task Manager → Details → النقر الأيمن على العملية، أو إعداد التطبيق نفسه (تقدير)", "est"],
+  "النتيجة المتوقعة": ["لا نتيجة مضمونة من مفتاح عام؛ القياس المطلوب هو مقارنة التطبيق نفسه قبل/بعد بنفس الشروط (تقدير)", "est"],
+  "التراجع": ["إن جرّبت مفتاحاً، احذفه أو أعد قيمته السابقة من نسخة احتياطية للريجستري (تقدير)", "est"],
+  "المصدر": ["https://learn.microsoft.com/en-us/windows/win32/procthread/quality-of-service", "doc"]
+ },
+ "p6-2104": {
+  "نسخة ويندوز": ["Windows 11 (القائمة الجديدة بدأت مع 11) (تقدير)", "est"],
+  "مستوى الخطر": ["منخفض — تغيير واجهة فقط ويُلغى بحذف المفتاح (تقدير)", "est"],
+  "المتطلبات": ["لا يحتاج مسؤول (المفتاح في HKCU)، ثم إعادة تشغيل explorer.exe (تقدير)", "est"],
+  "النتيجة المتوقعة": ["تظهر قائمة النقر الأيمن الكلاسيكية الكاملة بعد إعادة تشغيل Explorer (تقدير)", "est"],
+  "التراجع": ["reg delete \"HKCU\\Software\\Classes\\CLSID\\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\" /f", "src"]
+ },
+ "p6-2118": {
+  "نسخة ويندوز": ["Windows 10 و11 (القيمة موجودة في الإصدارات الأقدم أيضاً) (تقدير)", "est"],
+  "مستوى الخطر": ["منخفض — تفضيل واجهة، والتراجع بإعادة القيمة (تقدير)", "est"],
+  "المتطلبات": ["regedit أو reg add؛ لا يحتاج مسؤول لأن المفتاح في HKCU (تقدير)", "est"],
+  "النتيجة المتوقعة": ["تصبح القوائم تفتح بعد 100ms بدل 400ms بعد إعادة تسجيل الدخول أو إعادة تشغيل Explorer (تقدير)", "est"],
+  "التراجع": ["reg add \"HKCU\\Control Panel\\Desktop\" /v MenuShowDelay /t REG_SZ /d 400 /f (القيمة الافتراضية 400) (تقدير)", "est"],
+  "المصدر": ["https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-2000-server/cc978617(v=technet.10)", "doc"]
+ },
+ "p6-2129": {
+  "نسخة ويندوز": ["Windows 10 و11 (تقدير)", "est"],
+  "مستوى الخطر": ["منخفض — عرض رسائل إضافية فقط (تقدير)", "est"],
+  "المتطلبات": ["صلاحيات مسؤول (المفتاح في HKLM) (تقدير)", "est"],
+  "النتيجة المتوقعة": ["تظهر رسائل تفصيلية أثناء بدء التشغيل والإغلاق وتسجيل الدخول والخروج (تقدير)", "est"],
+  "التراجع": ["اجعل VerboseStatus = 0 أو احذف القيمة من نفس المسار (تقدير)", "est"],
+  "المصدر": ["https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/enable-verbose-startup-shutdown-logon-logoff-status-messages", "doc"]
+ },
+ "p6-2147": {
+  "نسخة ويندوز": ["Windows 10 إصدار 2004+ و11 — Pro وEnterprise وEducation (السياسة غير مدعومة في Home)", "doc", "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay"],
+  "مستوى الخطر": ["متوسط — تعطيل شاشة القفل قد يخالف سياسة المؤسسة، ولا يمنع قفل الحساب (تقدير)", "est"],
+  "المتطلبات": ["صلاحيات مسؤول (المفتاح تحت Policies في HKLM) (تقدير)", "est"],
+  "الخطوات": ["الطريق المدعوم: Group Policy → Computer Configuration → Control Panel → Personalization → «Do not display the lock screen» = Enabled.\n\nأو يدوياً: أنشئ HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\Personalization → NoLockScreen (DWORD) = 1، ثم سجّل الخروج والدخول.", "doc", "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay"],
+  "النتيجة المتوقعة": ["لا تظهر شاشة القفل؛ ينتقل المستخدم مباشرة إلى شاشة تسجيل الدخول عند القفل أو الاستئناف (تقدير)", "est"],
+  "التراجع": ["اجعل NoLockScreen = 0 أو احذف القيمة/المسار، ثم سجّل الخروج والدخول (تقدير)", "est"],
+  "المصدر": ["https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay", "doc"]
+ },
+ "p6-2155": {
+  "نسخة ويندوز": ["Windows 10 و11 (تقدير)", "est"],
+  "المتطلبات": ["صلاحيات مسؤول (المفتاح في HKLM\\SYSTEM) (تقدير)", "est"],
+  "النتيجة المتوقعة": ["تقل المهلة التي ينتظرها النظام قبل إنهاء الخدمات قسرياً عند الإغلاق (تقدير)", "est"],
+  "التراجع": ["أعد القيمة التي سجّلتها قبل التعديل (الشائعة 5000) (تقدير)", "est"]
+ }
+}

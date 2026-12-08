@@ -26,6 +26,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 OUT = ROOT / "content" / "typed"
+GROUNDED = HERE / "grounded"
 
 SIMPLE = "ببساطة"
 NINE = ["القسم", "نسخة ويندوز", "مستوى الخطر", "المتطلبات", "الخطوات",
@@ -191,7 +192,27 @@ def na_rules(section: str, card) -> dict[str, str]:
     return out
 
 
-def fill(cards, simple, verified):
+def load_grounded() -> dict:
+    """Authored fills: tools/typed/grounded/*.json, keyed by card id then field.
+
+    Each value is [text, basis, url?]:
+      doc  the text is stated by the official page at url (the url goes to المصدر)
+      src  the text comes from the card's own source lines
+      est  the text is reasoned from general Windows knowledge: marked (تقدير)
+      na   the field cannot exist for this card
+    """
+    data: dict[str, dict] = {}
+    if GROUNDED.is_dir():
+        for path in sorted(GROUNDED.glob("*.json")):
+            for card_id, fields in json.loads(path.read_text(encoding="utf-8")).items():
+                data.setdefault(card_id, {}).update(fields)
+    return data
+
+
+BUCKET = {"doc": "doc", "src": "text", "est": "est", "na": "na"}
+
+
+def fill(cards, simple, verified, grounded=None):
     audit = []
     counts = Counter()
     for card in cards:
@@ -246,6 +267,16 @@ def fill(cards, simple, verified):
                 card.setdefault("doc_notes", []).append(rec["note"])
             break
 
+        # 2b) authored fills, each one grounded in a checked page, the card's own
+        #     lines, or marked as an estimate the reader can review.
+        for field, spec in (grounded or {}).get(card["id"], {}).items():
+            value, basis = spec[0], spec[1]
+            url = spec[2] if len(spec) > 2 else None
+            if basis == "est" and not value.rstrip().endswith("(تقدير)"):
+                value = f"{value} (تقدير)"
+            rule = f"grounded:{basis}" + (f":{url}" if url else "")
+            put(field, value, BUCKET.get(basis, "text"), rule)
+
         # 3) structural markers, 4) explicit "source is silent" markers
         for field, value in na_rules(sid, card).items():
             put(field, value, "na", "structural")
@@ -298,8 +329,9 @@ def main():
     vpath = HERE / "verified.json"
     verified = json.loads(vpath.read_text(encoding="utf-8")) if vpath.exists() else {}
 
+    grounded = load_grounded()
     refs_split(cards)
-    audit, counts = fill(cards, simple, verified)
+    audit, counts = fill(cards, simple, verified, grounded)
 
     by_section = defaultdict(list)
     for c in cards:
@@ -308,12 +340,17 @@ def main():
         title = taxonomy.SECTION_TITLE[sid]
         render(items, OUT / prefix[sid], title, simple["sections"][sid])
 
-    render_page(outro_text(), OUT / "end.md", "خاتمة الكتاب")
+    # The outro lives in the split source files now; keep the committed page when the
+    # single original file is absent instead of failing the whole render.
+    try:
+        render_page(outro_text(), OUT / "end.md", "خاتمة الكتاب")
+    except FileNotFoundError:
+        pass
 
     report = {"cards": len(cards), "buckets": dict(counts),
               "fields_total": len(cards) * len(NINE),
               "by_section": {sid: {"cards": len(v),
-                                   "filled": sum(1 for c in v for k in NINE if c["fills"].get(k, {}).get("bucket") in ("text", "doc")),
+                                   "filled": sum(1 for c in v for k in NINE if c["fills"].get(k, {}).get("bucket") in ("text", "doc", "est")),
                                    "markers": sum(1 for c in v for k in NINE if c["fills"].get(k, {}).get("bucket") in ("na", "unk")),
                                    "empty": sum(1 for c in v for k in NINE if not c["fields"][k].strip())}
                              for sid, v in by_section.items()},

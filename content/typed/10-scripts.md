@@ -11,7 +11,7 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (PowerShell 5.1) (تقدير)
 ::: field مستوى الخطر
 🟡 متقدم.
 ::: field المتطلبات
@@ -29,9 +29,9 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field الأمر أو المسار
 Settings → Apps → Installed apps → اختر التطبيق → Uninstall إذا كان ال
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تُزال الحزم المحددة من حساب المستخدم الحالي وتختفي من قائمة ابدأ والبحث (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+أعد تثبيت التطبيق من Microsoft Store أو من مصدر الشركة الرسمي؛ لا يوجد أمر يعيد الحزمة كما كانت (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/appx/remove-appxpackage
 ::: end
@@ -46,11 +46,11 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 1809+ و11 مع App Installer (winget) (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — عرض التحديثات قراءة فقط؛ التحديث نفسه يغيّر إصدار البرنامج (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+winget مثبت واتصال بالإنترنت (تقدير)
 ::: field الخطوات
 اعرض التحديثات أولاً، وراجع اسم الناشر والإصدار والمصدر قبل تثبيت أي تحديث. لا تستخدم `--include-unknown` أو `--silent` كخيار جماعي؛ بعض التطبيقات خارج winget أو تستخدم قنوات تحديث خاصة.
 ::: field الأمر أو المسار
@@ -60,9 +60,9 @@ winget upgrade
 # winget upgrade --id <Package.Id> --exact
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+جدول بالحزم المتوفرة لتحديث (الاسم، المعرّف، الإصدار الحالي والمتاح) (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+التحديث ليس تراجعاً بسيطاً: أعد تثبيت الإصدار السابق يدوياً أو استخدم نقطة استعادة (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/package-manager/winget/
 ::: end
@@ -77,11 +77,11 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — حذف ملفات مؤقتة فقط؛ راجع الفئات قبل التأكيد (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+Settings أو Storage Sense؛ تنظيف ملفات النظام يحتاج مسؤول (تقدير)
 ::: field الخطوات
 لا تشغّل سكربتاً جماعياً يحذف `%TEMP%` أو `C:\Windows\Temp` أو Prefetch. الملفات المؤقتة قد تكون قيد الاستخدام، وحذف Prefetch لا يحسن الأداء، و`wsreset` و`ipconfig /flushdns` لا يحرران مساحة قرص بصورة عامة.
 
@@ -89,11 +89,11 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field الأمر أو المسار
 C:\Windows\Temp
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تحرير مساحة من الفئات المحددة فقط، دون المساس بالملفات الشخصية (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — الملفات المحذوفة من هذه الفئات لا تُستعاد
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cleanmgr
 ::: end
 
 ::: card
@@ -106,11 +106,11 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — تصدير للقراءة يكتب ملفات في مجلد الوجهة (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+السكربت يطلب RunAsAdministrator، ومجلد الوجهة على قرص به مساحة كافية (تقدير)
 ::: field الخطوات
 💡 **ملاحظة:** هذا السكربت يوحد الأوامر من الجزء 4.2 والجزء 11.3 في مكان واحد.
 ::: field الأمر أو المسار
@@ -122,11 +122,11 @@ Export-WindowsDriver -Online -Destination $Destination
 Write-Host "تم النسخ إلى: $Destination" -ForegroundColor Green
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مجلد D:\DriversBackup_<التاريخ> يحتوي مجلدات التعريفات، ورسالة بالمسار (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — لا يغيّر تعريفات النظام؛ احذف مجلد النسخة إن أردت
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver
 ::: end
 
 ::: card
@@ -139,11 +139,11 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — قراءة وتقارير فقط (sfc /verifyonly لا يصلح شيئاً) (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell كمسؤول لـ sfc /verifyonly وتقرير البطارية (تقدير)
 ::: field الخطوات
 ملاحظة: `sfc /verifyonly` يفحص ولا يصلح. بعض مؤشرات الأقراص أو الحرارة قد لا يدعمها الجهاز؛ النتائج الفارغة ليست وحدها دليلاً على العطل.
 
@@ -165,11 +165,11 @@ powercfg /batteryreport /output $report
 Write-Host "Battery report: $report"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مخرجات على الشاشة بإصدار Windows وحالة الأقراص والذاكرة والمساحات، وملف battery_report.html في مجلد المستخدم (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط؛ احذف ملف التقرير إن لم تحتجه
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sfc
 ::: end
 
 ::: card
@@ -182,9 +182,9 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 1809+ و11 مع winget (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — تثبيت عدة برامج بعد موافقة صريحة لكل حزمة (تقدير)
 ::: field المتطلبات
 صلاحيات المسؤول (Administrator)
 ::: field الخطوات
@@ -214,9 +214,9 @@ foreach ($App in $Apps) {
 }
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+لكل حزمة: تفاصيلها من winget show، ثم تثبيتها فقط إذا كتبت Y؛ وتظهر المثبتة في winget list (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/package-manager/winget/
 ::: end
@@ -231,9 +231,9 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (PowerShell وrobocopy) (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — نسخ دون حذف؛ المهم أن الوجهة ليست داخل المصدر (تقدير)
 ::: field المتطلبات
 نسخة احتياطية أو نقطة استعادة قبل التنفيذ
 ::: field الخطوات
@@ -257,11 +257,11 @@ if ($code -ge 8) { throw "Robocopy reported failure code $code; inspect $LogFile
 Write-Host "Robocopy completed with status $code. Verify the log and restore a sample before relying on this backup."
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مجلد نسخة بتاريخ ووقت داخل D:\Backup، وسجل backup_log.txt، ورمز خروج robocopy أقل من 8 (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — لا يعدّل المصدر؛ احذف مجلد النسخة إن لم تحتجه
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy
 ::: end
 
 ::: card
@@ -274,7 +274,7 @@ origin: الجزء الثلاثون: أتمتة مهام Windows بحذر (Autom
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفض — قراءة فقط بلا تغيير
 ::: field المتطلبات
@@ -295,9 +295,9 @@ Get-NetAdapter | Select-Object Name, Status, LinkSpeed, InterfaceDescription
 Get-Service | Where-Object {$_.StartType -eq 'Disabled'} | Select-Object Name, Status
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+جدول بمعلومات Windows والمعالج والأقراص والمحولات والخدمات المعطّلة، يُسجَّل كخط أساس (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-service
 ::: end
@@ -312,11 +312,11 @@ origin: الجزء الثلاثون: أتمتة مهام Windows بحذر (Autom
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (وحدة ScheduledTasks) (تقدير)
 ::: field مستوى الخطر
 منخفض — قراءة فقط بلا تغيير
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell؛ إنشاء مهمة في مجلد المهام الجذر يحتاج مسؤول، وتسجيلها لحساب المستخدم الحالي يكفي لمهمة بسيطة (تقدير)
 ::: field الخطوات
 الجدولة لا تجعل التنظيف أوامر آمنة تلقائياً. اختبر المهمة يدوياً بحساب مستخدم محدود، وتجنب التشغيل المخفي بصلاحيات مرتفعة أو حذف ملفات بصورة عمياء. للنسخ الاحتياطي، تحقق من النتيجة ورمز خروج Robocopy وسجل الأخطاء قبل أي سياسة احتفاظ/حذف.
 
@@ -332,10 +332,10 @@ Register-ScheduledTask -TaskName "UserScheduledTaskCheck" `
     -Action $action -Trigger $trigger -Description "اختبار جدولة غير مدمّر للمستخدم الحالي"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مهمة باسم UserScheduledTaskCheck تظهر في Task Scheduler وتكتب سطراً بالتاريخ في scheduled-task-check.txt كل أحد 3:00 صباحاً (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+Unregister-ScheduledTask -TaskName "UserScheduledTaskCheck" لحذف المهمة (تقدير)
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask
 ::: end
 
