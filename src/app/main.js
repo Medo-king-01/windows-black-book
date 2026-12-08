@@ -59,7 +59,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     const parts = h.split('/').filter(Boolean);
     // Old topic chapters are no longer served: every #/c/<chapter> link redirects to the
     // typed section that now holds that chapter's content.
-    if (parts[0] === 'c' && B.chapters[parts[1]]) return { redirect: typedHref(parts[1]) };
+    if (parts[0] === 'c' && B.typed.chapterMap?.[parts[1]]) return { redirect: typedHref(parts[1]) };
     if (parts[0] === 't') return { c: '', s: '', t: parts[1] || '', card: parts[2] || '' };
     if (parts[0] === 'end') return { c: '', s: '', page: 'end' };
     return { c: '', s: parts[0] === 'home' ? parts[1] || '' : '' };
@@ -233,14 +233,14 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
   // turn "الجزء 25" / "الملحق ج" inside home strings into links
   function linkify(html) {
     return html
-      .replace(/الجزء (\d{1,2})(?!\d)/g, (m0, n) => (B.chapters['p' + n] ? `<a href="${typedHref('p' + n)}" style="text-decoration:underline;text-decoration-color:#E52729;text-underline-offset:4px">${m0}</a>` : m0))
+      .replace(/الجزء (\d{1,2})(?!\d)/g, (m0, n) => (B.typed.chapterMap?.['p' + n] ? `<a href="${typedHref('p' + n)}" style="text-decoration:underline;text-decoration-color:#E52729;text-underline-offset:4px">${m0}</a>` : m0))
       .replace(/الملحق ج/g, '<a href="#/c/appC" style="text-decoration:underline;text-decoration-color:#E52729;text-underline-offset:4px">الملحق ج</a>');
   }
 
   /* ---------------- boot ---------------- */
   progressUI = initScrollProgress({
     getCurrentChapter: () => currentChapter,
-    getSections: (key) => B.chapters[key]?.sections || [],
+    getSections: () => [],
     state, save, reduceMotion,
   });
   renderNav();

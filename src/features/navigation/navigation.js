@@ -7,33 +7,6 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
   let indexHidden = store.get('indexHidden', false);
   document.body.classList.toggle('index-hidden', indexHidden);
 
-  function navItem(key) {
-    const chapter = book.chapters[key];
-    const done = state.read.has(key);
-    const searchText = normalize(chapter.title + ' ' + chapter.sections.map((section) => section.title).join(' '));
-    const nested = chapter.sections.length ? `
-      <button class="nav-sections-toggle" type="button" data-sections-toggle="${key}" aria-expanded="false" aria-label="إظهار أقسام ${esc(chapter.short)}">${icon('chev')}</button>` : '';
-    const sections = chapter.sections.length ? `
-      <ul class="nav-sections" aria-label="أقسام ${esc(chapter.short)}">
-        ${chapter.sections.map((section) => `<li data-search="${esc(normalize(section.title))}"><a class="nav-section-link" data-k="${key}" data-s="${section.id}" href="#/c/${key}/${section.id}">${esc(section.title)}</a></li>`).join('')}
-      </ul>` : '';
-    return `<li class="nav-chapter" data-k="${key}" data-search="${esc(searchText)}">
-      <div class="nav-chapter-row">
-        <a class="nav-chapter-link" href="#/c/${key}" data-k="${key}"><span class="n">${esc(chapter.num)}</span><span>${esc(chapter.short)}</span>
-        <span class="done ${done ? 'on' : ''}" aria-label="${done ? 'مقروء' : ''}">${done ? icon('check') : ''}</span></a>${nested}
-      </div>${sections}</li>`;
-  }
-
-  function favoriteSectionItem(favoriteKey) {
-    const splitAt = favoriteKey.indexOf(':');
-    const chapterKey = favoriteKey.slice(0, splitAt);
-    const sectionId = favoriteKey.slice(splitAt + 1);
-    const chapter = book.chapters[chapterKey];
-    const section = chapter?.sections.find((item) => item.id === sectionId);
-    if (!chapter || !section) return '';
-    return `<li data-search="${esc(normalize(section.title + ' ' + chapter.short))}"><a class="nav-section-link favorite-section-link" data-k="${chapterKey}" data-s="${sectionId}" href="#/c/${chapterKey}/${sectionId}"><span class="n">${esc(chapter.num)}</span><span>${esc(section.title)}</span></a></li>`;
-  }
-
   function typedNav() {
     const typed = book.typed;
     if (!typed?.sections?.length) return '';
@@ -50,31 +23,12 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
 
   function markActiveNav() {
     const route = parseRoute();
-    $$('.nav-list a[data-k]').forEach((link) => {
-      const sameChapter = link.dataset.k === route.c;
-      const sameSection = link.dataset.s ? link.dataset.s === route.s : !route.s;
-      link.classList.toggle('active', sameChapter && sameSection);
-    });
     $('#nav-home').classList.toggle('active', !route.c && !route.t);
     $$('.nav-typed-link').forEach((link) => {
       const href = link.getAttribute('href');
       const onIndex = href === '#/t' && !route.c && !route.page && (route.t || '') === '';
       link.classList.toggle('active', onIndex || (Boolean(route.t) && href === '#/t/' + route.t));
     });
-    if (route.c) {
-      const group = groupOf[route.c];
-      const element = group && $(`.nav-group[data-group="${group.id}"]`);
-      if (element && !element.classList.contains('open')) {
-        element.classList.add('open');
-        state.openGroups.add(group.id);
-        save();
-      }
-      const sectionLink = route.s ? $(`.nav-section-link[data-k="${route.c}"][data-s="${route.s}"]`) : null;
-      const chapterItem = sectionLink?.closest('.nav-chapter');
-      if (chapterItem) chapterItem.classList.add('sections-open');
-      const sectionToggle = chapterItem?.querySelector('[data-sections-toggle]');
-      if (sectionToggle) sectionToggle.setAttribute('aria-expanded', 'true');
-    }
   }
 
   function applyFilter() {

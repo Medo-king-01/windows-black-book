@@ -1,10 +1,9 @@
 const book = window.BOOK;
-if (!book?.chapters || !book?.groups) throw new Error('لم تُحمّل بيانات الكتاب.');
+if (!book?.typed?.sections) throw new Error('لم تُحمّل بيانات الكتاب.');
 
 export const BOOK = book;
-export const typed = book.typed || { sections: [], stats: { cards: 0, emptyFields: 0 } };
-export const order = BOOK.groups.flatMap((group) => group.chapters);
-export const groupOf = Object.fromEntries(
-  BOOK.groups.flatMap((group) => group.chapters.map((key) => [key, group])),
-);
+export const typed = book.typed;
+// The site serves typed sections only; the topic chapters live on as redirects.
+export const order = typed.sections.map((section) => section.id);
+export const groupOf = {};
 export const total = order.length;

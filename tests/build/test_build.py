@@ -1,12 +1,30 @@
+"""Integrity tests for the split source files and the generated reader data.
+
+The single Markdown source is gone. content/source/sections/*.md hold the book text,
+one file per typed section and one metadata comment per entry, and the build turns them
+into cards, checks them against tools/typed/cards.json, and writes
+data/generated/book.js with the typed payload only (no topic chapters).
+"""
 import json
 import re
+import sys
 import unittest
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "generated" / "book.js"
-SOURCE = ROOT / "content" / "source" / "Windows_Black_Book.md"
+SECTIONS = ROOT / "content" / "source" / "sections"
+CARDS = ROOT / "tools" / "typed" / "cards.json"
+CHAPTER_MAP = ROOT / "tools" / "typed" / "chapter-map.json"
+MAX_LINES = 1500
+
+sys.path.insert(0, str(ROOT / "tools" / "builders"))
+sys.path.insert(0, str(ROOT / "tools" / "typed"))
+from convert_section import norm_tokens  # noqa: E402
+from typed_from_files import build as build_cards  # noqa: E402
+
+ENTRY_RE = re.compile(r"^<!-- entry: ([^|]+)\|(\d+)\|(\d+) lines: (\d+)-(\d+) origin: (.*) -->$")
 
 
 def load_book():
@@ -14,178 +32,121 @@ def load_book():
     return json.loads(text[text.index("{"):text.rindex(";")])
 
 
+def section_files():
+    return sorted(SECTIONS.glob("*.md"))
+
+
+def source_entries():
+    return {card["id"]: card for card in build_cards()}
+
+
+class SplitSourceTests(unittest.TestCase):
+    def test_every_section_file_is_small_and_headed(self):
+        files = section_files()
+        self.assertGreaterEqual(len(files), 12)
+        for path in files:
+            lines = path.read_text(encoding="utf-8").splitlines()
+            self.assertTrue(lines[0].startswith("<!-- typed-section: "), path.name)
+            self.assertLessEqual(len(lines), MAX_LINES, f"{path.name} has {len(lines)} lines")
+
+    def test_one_metadata_comment_per_entry_and_none_orphaned(self):
+        metas = []
+        for path in section_files():
+            lines = path.read_text(encoding="utf-8").splitlines()
+            for index, line in enumerate(lines):
+                if line.startswith("<!-- entry: "):
+                    metas.append(line)
+                    following = next((l for l in lines[index + 1:] if l.strip()), "")
+                    self.assertTrue(following.startswith("#"), f"{path.name}: metadata without a heading")
+        self.assertEqual(len(metas), 418)
+        self.assertEqual(len(set(metas)), 418)
+
+    def test_entry_metadata_matches_the_card_table(self):
+        reviewed = {card["id"]: card for card in json.loads(CARDS.read_text(encoding="utf-8"))}
+        entries = source_entries()
+        self.assertEqual(set(entries), set(reviewed))
+        for card_id, card in reviewed.items():
+            mine = entries[card_id]
+            self.assertEqual(mine["title"], card["title"], card_id)
+            self.assertEqual(mine["origin"], card["origin"], card_id)
+            self.assertEqual(mine["fields"], card["fields"], card_id)
+
+    def test_split_text_holds_the_same_tokens_as_the_card_table(self):
+        entries = source_entries()
+        reviewed = json.loads(CARDS.read_text(encoding="utf-8"))
+        split_tokens = Counter()
+        for card in entries.values():
+            split_tokens += norm_tokens(card["source_text"])
+        card_tokens = Counter()
+        for card in reviewed:
+            card_tokens += norm_tokens(card["source_text"])
+        self.assertEqual(split_tokens, card_tokens)
+        self.assertGreater(sum(split_tokens.values()), 10000)
+
+
 class GeneratedBookTests(unittest.TestCase):
-    def test_source_and_generated_data_exist(self):
-        self.assertTrue(SOURCE.is_file())
+    def test_generated_data_exists(self):
         self.assertTrue(DATA.is_file())
 
-    def test_groups_cover_every_chapter_once(self):
+    def test_payload_carries_typed_sections_only(self):
         book = load_book()
-        grouped = [key for group in book["groups"] for key in group["chapters"]]
-        self.assertEqual(len(grouped), len(set(grouped)))
-        self.assertEqual(set(grouped), set(book["chapters"]))
+        self.assertEqual(set(book), {"meta", "decisions", "typed"})
+        self.assertEqual(len(book["typed"]["sections"]), 12)
 
-    def test_chapters_and_sections_are_valid(self):
+    def test_chapter_routes_all_resolve_to_a_typed_section(self):
         book = load_book()
-        for key, chapter in book["chapters"].items():
-            self.assertTrue(chapter["title"].strip(), key)
-            self.assertTrue(chapter["html"].strip(), key)
-            ids = re.findall(r'\bid="([^"]+)"', chapter["html"])
-            self.assertEqual(len(ids), len(set(ids)), f"duplicate heading id in {key}")
-            for section in chapter["sections"]:
-                self.assertIn(section["id"], ids, f"missing section anchor {section['id']}")
+        chapter_map = book["typed"]["chapterMap"]
+        self.assertEqual(len(chapter_map), 42)
+        self.assertEqual(chapter_map, json.loads(CHAPTER_MAP.read_text(encoding="utf-8")))
+        section_ids = {section["id"] for section in book["typed"]["sections"]}
+        for key, section_id in chapter_map.items():
+            if key == "outro":
+                self.assertEqual(section_id, "", "the closing note maps to the typed index")
+                continue
+            self.assertIn(section_id, section_ids, key)
+
+    def test_decision_routes_exist(self):
+        book = load_book()
+        chapter_map = book["typed"]["chapterMap"]
+        for decision in book["decisions"]:
+            self.assertTrue(decision["to"])
+            for target in decision["to"]:
+                self.assertIn(target["c"], chapter_map)
 
     def test_cli_additions_are_present_and_searchable(self):
         book = load_book()
-        corpus = "\n".join(chapter["html"] for chapter in book["chapters"].values())
-        for command in ["Get-NetTCPConnection", "Get-LocalUser", "CHKDSK", "ripgrep (rg)", "WMI Event Subscriptions"]:
-            self.assertIn(command, corpus)
+        corpus = "\n".join(
+            card["title"] + " " + card.get("simple", "") + " " + " ".join(field["text"] for field in card["fields"])
+            for section in book["typed"]["sections"]
+            for card in section["cards"]
+        ).lower()
+        for command in ["Get-NetTCPConnection", "Get-LocalUser", "CHKDSK", "ripgrep", "WMI Event Subscriptions"]:
+            self.assertIn(command.lower(), corpus)
         self.assertEqual(book["meta"]["version"], "5.1")
         self.assertEqual(book["meta"]["cliCards"], 109)
-        self.assertEqual(book["stats"]["chapters"], 42)
 
     def test_intro_duplicate_summary_table_is_removed(self):
-        book = load_book()
-        source = SOURCE.read_text(encoding="utf-8")
+        source = "\n".join(path.read_text(encoding="utf-8") for path in section_files())
         self.assertNotIn("جدول ملخص — الإعدادات المتوازنة الآمنة", source)
-        self.assertNotIn("جدول ملخص — الإعدادات المتوازنة الآمنة", book["chapters"]["intro"]["html"])
-        self.assertIn("intro-s7", [section["id"] for section in book["chapters"]["intro"]["sections"]])
-        route = next(d for d in book["decisions"] if d["goal"] == "قياس الأداء")["to"][0]
-        self.assertEqual(route["s"], "intro-s7")
+        refs = next(section for section in load_book()["typed"]["sections"] if section["id"] == "refs")
+        self.assertTrue(refs["cards"])
 
     def test_home_safety_checklist_is_conditional_not_a_blanket_gate(self):
-        book = load_book()
-        checklist = " ".join(book["meta"]["checklist"])
+        checklist = " ".join(load_book()["meta"]["checklist"])
         self.assertIn("نسخة احتياطية", checklist)
         self.assertIn("صلاحيات المسؤول فقط", checklist)
         self.assertNotIn("إنشاء نقطة استعادة نظام", checklist)
         self.assertNotIn("إغلاق جميع البرامج المفتوحة", checklist)
         self.assertNotIn("الحصول على صلاحيات المسؤول", checklist)
-        source = SOURCE.read_text(encoding="utf-8")
+        source = "\n".join(path.read_text(encoding="utf-8") for path in section_files())
         self.assertIn("هذه قائمة تحقق وليست شرطاً لكل قراءة أو تشخيص", source)
 
-    def test_decision_routes_exist(self):
-        book = load_book()
-        for decision in book["decisions"]:
-            for target in decision["to"]:
-                self.assertIn(target["c"], book["chapters"])
-                if target["s"]:
-                    self.assertRegex(book["chapters"][target["c"]]["html"],
-                                     rf'\bid="{re.escape(target["s"])}"')
-
-    def test_group_and_chapter_order_comes_from_marked_source(self):
-        source = SOURCE.read_text(encoding="utf-8").splitlines()
-        book = load_book()
-        current_group = None
-        source_groups = []
-        for line in source:
-            group = re.fullmatch(r"## .* <!-- book-group:([\w-]+) -->", line.strip())
-            if group:
-                current_group = {"id": group.group(1), "chapters": []}
-                source_groups.append(current_group)
-            chapter = re.fullmatch(r"\s*<!-- book-chapter:([\w+-]+) -->\s*", line)
-            if chapter:
-                self.assertIsNotNone(current_group, "chapter marker must be inside a marked group")
-                current_group["chapters"].append(chapter.group(1))
-        self.assertEqual(
-            [(g["id"], g["chapters"]) for g in book["groups"]],
-            [(g["id"], g["chapters"]) for g in source_groups],
-        )
-        self.assertEqual(sum(len(g["chapters"]) for g in source_groups), 42)
-
-    def test_unedited_chapter_code_and_tables_remain_unchanged(self):
-        baseline = ROOT / "tests" / "fixtures" / "pre-edit-baseline.md"
-        self.assertTrue(baseline.is_file(), "pre-reorganization source archive is required")
-        old_lines = baseline.read_text(encoding="utf-8").splitlines()
-        new_lines = SOURCE.read_text(encoding="utf-8").splitlines()
-        book = load_book()
-        edited = {"intro", "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10", "p11", "p12", "p13", "m13", "p14", "p15", "p16", "p17", "p18", "p19", "p20", "p21", "p22", "p23", "p24", "p25", "p26", "p27", "p28", "p29", "p30", "p31", "p32", "p33", "p34", "appA", "appB", "appC", "appD", "appE", "outro"}
-
-        def extract_old_chapters(lines):
-            starts = []
-            for key, chapter in book["chapters"].items():
-                title = "خاتمة الكتاب" if key == "outro" else chapter["title"]
-                matches = [i for i, line in enumerate(lines) if line.strip() == "### " + title]
-                self.assertEqual(len(matches), 1, f"baseline title mismatch: {key}")
-                starts.append((matches[0], key))
-            starts.sort()
-            return {key: lines[pos + 1:(starts[i + 1][0] if i + 1 < len(starts) else len(lines))]
-                    for i, (pos, key) in enumerate(starts)}
-
-        def extract_new_chapters(lines):
-            starts = []
-            for i, line in enumerate(lines):
-                match = re.fullmatch(r"\s*<!-- book-chapter:([\w+-]+) -->\s*", line)
-                if match:
-                    starts.append((i, match.group(1)))
-            result = {}
-            for i, (pos, key) in enumerate(starts):
-                end = starts[i + 1][0] if i + 1 < len(starts) else len(lines)
-                heading = next(j for j in range(pos + 1, end) if lines[j].startswith("### "))
-                result[key] = lines[heading + 1:end]
-            return result
-
-        def blocks(lines):
-            found, active, block = [], None, []
-            for line in lines:
-                normalized = re.sub(r"^\s*(?:>\s*)+", "", line)
-                match = re.match(r"^\s*(```+|~~~+)(.*)$", normalized)
-                if active is None and match:
-                    active, block = match.group(1)[0], [normalized]
-                elif active is not None:
-                    block.append(normalized)
-                    if re.match(r"^\s*" + re.escape(active) + r"{3,}\s*$", normalized):
-                        found.append("\n".join(block))
-                        active, block = None, []
-            return Counter(found)
-
-        def tables(lines):
-            found, i = [], 0
-            while i < len(lines) - 1:
-                if "|" in lines[i] and re.match(r"^\s*\|?\s*:?-{3,}", lines[i + 1]):
-                    j = i + 2
-                    while j < len(lines) and "|" in lines[j] and lines[j].strip():
-                        j += 1
-                    found.append("\n".join(lines[i:j]))
-                    i = j
-                else:
-                    i += 1
-            return Counter(found)
-
-        old_chapters = extract_old_chapters(old_lines)
-        new_chapters = extract_new_chapters(new_lines)
-        self.assertEqual(set(old_chapters), set(new_chapters))
-        for key in set(book["chapters"]) - edited:
-            self.assertEqual(blocks(old_chapters[key]), blocks(new_chapters[key]),
-                             f"fenced code changed without editorial review in {key}")
-            self.assertEqual(tables(old_chapters[key]), tables(new_chapters[key]),
-                             f"table changed without editorial review in {key}")
-
-        # The conflict matrix was deliberately fact-checked, but every topic row remains.
-        def topics(lines):
-            matrix = next(table for table in tables(lines) if table.startswith("| التعديل الأول |"))
-            return Counter(row.split("|", 2)[1].strip() for row in matrix.splitlines()[2:]
-                           if row.strip().startswith("|"))
-        old_topics, new_topics = topics(old_chapters["p25"]), topics(new_chapters["p25"])
-        old_topics["**تعطيل SysMain** (ت.5 / 8.1)"] -= 2
-        old_topics["**SysMain** (ت.5 / 8.1)"] += 2
-        old_topics["**Spectre/Meltdown** (10.5)"] -= 1
-        old_topics["**Spectre/Meltdown** (10.6)"] += 1
-        self.assertEqual(+old_topics, +new_topics, "each pre-existing conflict topic must remain represented")
-
-        # Counts expose intentional removals of stale procedures/claims for review.
-        self.assertEqual(sum(len(blocks(lines)) for lines in new_chapters.values()), 276)  # fenced blocks; builder also counts two indented code blocks
-
-    def test_reorganized_parts_render_no_source_markers(self):
-        book = load_book()
-        self.assertEqual(len(book["groups"]), 10)
-        for chapter in book["chapters"].values():
-            self.assertNotIn("book-group:", chapter["html"])
-            self.assertNotIn("book-chapter:", chapter["html"])
-        self.assertEqual(book["stats"]["chapters"], 42)
-        self.assertEqual(book["stats"]["code"], 278)
-        # The duplicate intro summary table and one categorical software blacklist table were removed.
-        self.assertEqual(book["stats"]["tables"], 148)
+    def test_build_is_idempotent(self):
+        import subprocess
+        before = DATA.read_bytes()
+        subprocess.run([sys.executable, str(ROOT / "tools" / "build.py")], check=True,
+                       cwd=str(ROOT), stdout=subprocess.DEVNULL)
+        self.assertEqual(before, DATA.read_bytes())
 
 
 if __name__ == "__main__":

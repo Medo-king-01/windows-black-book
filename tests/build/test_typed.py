@@ -26,8 +26,9 @@ MARKER_SILENT = "غير مذكور في المصدر"
 SPLIT_PARENT = {"p24-762b": "p24-762"}
 
 sys.path.insert(0, str(TYPED))
-import outline  # noqa: E402
+sys.path.insert(0, str(ROOT / "tools" / "builders"))
 from convert_section import LABEL_FIELD, norm_tokens  # noqa: E402
+from typed_from_files import build as build_cards  # noqa: E402
 from fill import LEGEND  # noqa: E402
 
 NINE = ["القسم", "نسخة ويندوز", "مستوى الخطر", "المتطلبات", "الخطوات",
@@ -47,16 +48,8 @@ def load_fill_audit():
 
 
 def source_entries():
-    _, chapters = outline.parse()
-    found = {}
-    for chapter in chapters:
-        if not chapter["sections"]:
-            found[f"{chapter['key']}-{chapter['line']}"] = chapter
-            continue
-        for section in chapter["sections"]:
-            for entry in (section["entries"] or [section]):
-                found[f"{chapter['key']}-{entry['line']}"] = entry
-    return found
+    """The book's own text, read from the split source files (not from the card table)."""
+    return {card["id"]: {"text": card["source_text"]} for card in build_cards()}
 
 
 def flat(text):
@@ -204,22 +197,21 @@ class TypedSectionTests(unittest.TestCase):
             self.assertNotEqual(card["title"].strip(), "خاتمة الكتاب")
 
     def test_navigation_surfaces_typed_sections_only(self):
-        """Sidebar and home show the typed sections; topic chapters keep working by direct URL."""
+        """Sidebar, search and home serve the typed sections; old chapter links redirect."""
         nav = (ROOT / "src" / "features" / "navigation" / "navigation.js").read_text(encoding="utf-8")
         home = (ROOT / "src" / "app" / "main.js").read_text(encoding="utf-8")
-        self.assertNotIn("book.groups.map", nav)
-        self.assertNotIn("الفهرس الموضوعي", nav)
-        self.assertNotIn("TOPIC INDEX", home)
-        self.assertNotIn("الفهرس الموضوعي", home)
-        # the chapter data is untouched, so #/c/<chapter> still resolves to real content
-        self.assertEqual(len(self.book["groups"]), 10)
-        self.assertTrue(all(c["html"].strip() for c in self.book["chapters"].values()))
+        data = (ROOT / "src" / "services" / "book-data.js").read_text(encoding="utf-8")
+        for source in (nav, home, data):
+            self.assertNotIn("book.chapters", source)
+            self.assertNotIn("BOOK.chapters", source)
+            self.assertNotIn("BOOK.groups", source)
         self.assertIn("#/c/", home)
+        self.assertIn("chapterMap", home)
 
-    def test_topic_chapters_still_present_beside_typed_sections(self):
-        self.assertEqual(len(self.book["chapters"]), 42)
-        self.assertEqual(len(self.book["groups"]), 10)
-        self.assertTrue(all(chapter["html"].strip() for chapter in self.book["chapters"].values()))
+    def test_payload_has_no_topic_chapters(self):
+        for key in ("chapters", "groups", "stats"):
+            self.assertNotIn(key, self.book)
+        self.assertEqual(len(self.book["typed"]["chapterMap"]), 42)
 
 
 if __name__ == "__main__":
