@@ -46,7 +46,7 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-Windows 10 1809+ و11 مع App Installer (winget) (تقدير)
+Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)
 ::: field مستوى الخطر
 منخفض — عرض التحديثات قراءة فقط؛ التحديث نفسه يغيّر إصدار البرنامج (تقدير)
 ::: field المتطلبات
@@ -182,7 +182,7 @@ origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batc
 ::: field القسم
 10. السكربتات الجاهزة
 ::: field نسخة ويندوز
-Windows 10 1809+ و11 مع winget (تقدير)
+Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)
 ::: field مستوى الخطر
 متوسط — تثبيت عدة برامج بعد موافقة صريحة لكل حزمة (تقدير)
 ::: field المتطلبات
@@ -216,7 +216,7 @@ foreach ($App in $Apps) {
 ::: field النتيجة المتوقعة
 لكل حزمة: تفاصيلها من winget show، ثم تثبيتها فقط إذا كتبت Y؛ وتظهر المثبتة في winget list (تقدير)
 ::: field التراجع
-winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها (تقدير)
+winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/package-manager/winget/
 ::: end
@@ -334,7 +334,7 @@ Register-ScheduledTask -TaskName "UserScheduledTaskCheck" `
 ::: field النتيجة المتوقعة
 مهمة باسم UserScheduledTaskCheck تظهر في Task Scheduler وتكتب سطراً بالتاريخ في scheduled-task-check.txt كل أحد 3:00 صباحاً (تقدير)
 ::: field التراجع
-Unregister-ScheduledTask -TaskName "UserScheduledTaskCheck" لحذف المهمة (تقدير)
+Unregister-ScheduledTask -TaskName "UserScheduledTaskCheck" لحذف المهمة
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask
 ::: end

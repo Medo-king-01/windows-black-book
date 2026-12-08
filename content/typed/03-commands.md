@@ -11,7 +11,7 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-Windows 10 و11 (تقدير)
+Windows Vista و7 و8 حسب نطاق صفحة الأمر الرسمية، ويعمل أيضاً في Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفض — أمر قياس للقراءة، لا يغيّر إعدادات (تقدير)
 ::: field المتطلبات
@@ -1861,7 +1861,7 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.13. 
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-Windows 10 و11 (تقدير)
+Windows 10 و11 (الإصدارات المكتبية: Home وPro وEnterprise وEducation)
 ::: field مستوى الخطر
 🟡 متقدم.
 ::: field المتطلبات
@@ -2416,7 +2416,7 @@ fsutil behavior set disablelastaccess 1
 ::: field النتيجة المتوقعة
 يصبح disablelastaccess = 1، أي لا يُحدَّث وقت آخر وصول للملفات (تقدير)
 ::: field التراجع
-أعد القيمة التي ظهرت في fsutil behavior query disablelastaccess قبل التغيير؛ لا تفترض أن 0 هو الافتراضي (تقدير)
+الأمر يعكس نفسه: fsutil behavior set disablelastaccess 0 يعيد تفعيل التحديث ويحتاج إعادة تشغيل. سجّل القيمة السابقة أولاً لأن الافتراضي يختلف بين الأجهزة.
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil
 ::: end
@@ -4992,7 +4992,7 @@ origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-Windows 10/11 Pro وEnterprise (Hyper-V) (تقدير)
+Windows 10 و11 مع Hyper-V
 ::: field مستوى الخطر
 متوسط — الاسترجاع يعيد حالة القرص الافتراضي ويفقد ما بعده (تقدير)
 ::: field المتطلبات
@@ -5055,7 +5055,7 @@ Get-ScheduledTaskInfo -TaskName "WeeklyCleanup"
 ::: field النتيجة المتوقعة
 جداول بالمهام غير المعطّلة وتفاصيلها، وتشغيل يدوي للمهمة، وسجل آخر تنفيذ (تقدير)
 ::: field التراجع
-صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName "UserTaskCheck" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName "UserTaskCheck" (تقدير)
+صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName "UserTaskCheck" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName "UserTaskCheck"
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/get-scheduledtask
 ::: end
@@ -5205,7 +5205,7 @@ origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل ا�
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-Windows 10 1809+ و11 مع App Installer (winget) (تقدير)
+Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)
 ::: field مستوى الخطر
 متوسط — تثبيت برامج يغيّر النظام؛ راجع المعرّف والناشر قبل كل تثبيت (تقدير)
 ::: field المتطلبات
@@ -5239,7 +5239,7 @@ winget install -e HandBrake.HandBrake
 ::: field النتيجة المتوقعة
 تنزيل الحزمة وتثبيتها وظهورها في winget list؛ بعض الحزم تطلب إعادة تشغيل (تقدير)
 ::: field التراجع
-winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة (تقدير)
+winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/package-manager/winget/
 ::: end

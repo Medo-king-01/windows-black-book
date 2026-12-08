@@ -5038,9 +5038,9 @@
     "value": "صلاحيات المسؤول (Administrator)"
    },
    "نسخة ويندوز": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "Windows 10 و11 (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc770542(v=ws.11)",
+    "value": "Windows Vista و7 و8 حسب نطاق صفحة الأمر الرسمية، ويعمل أيضاً في Windows 10 و11 (تقدير)"
    },
    "مستوى الخطر": {
     "bucket": "est",
@@ -5920,9 +5920,9 @@
     "value": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores"
    },
    "نسخة ويندوز": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "Windows 10 و11 (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores",
+    "value": "Windows 10 و11 (الإصدارات المكتبية: Home وPro وEnterprise وEducation)"
    },
    "المتطلبات": {
     "bucket": "est",
@@ -6147,9 +6147,9 @@
     "value": "يصبح disablelastaccess = 1، أي لا يُحدَّث وقت آخر وصول للملفات (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "أعد القيمة التي ظهرت في fsutil behavior query disablelastaccess قبل التغيير؛ لا تفترض أن 0 هو الافتراضي (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior",
+    "value": "الأمر يعكس نفسه: fsutil behavior set disablelastaccess 0 يعيد تفعيل التحديث ويحتاج إعادة تشغيل. سجّل القيمة السابقة أولاً لأن الافتراضي يختلف بين الأجهزة."
    }
   },
   "markers": [],
@@ -7034,9 +7034,9 @@
     "value": "https://learn.microsoft.com/en-us/powershell/module/hyper-v/checkpoint-vm"
    },
    "نسخة ويندوز": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "Windows 10/11 Pro وEnterprise (Hyper-V) (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints",
+    "value": "Windows 10 و11 مع Hyper-V"
    },
    "مستوى الخطر": {
     "bucket": "est",
@@ -7088,9 +7088,9 @@
     "value": "جداول بالمهام غير المعطّلة وتفاصيلها، وتشغيل يدوي للمهمة، وسجل آخر تنفيذ (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName \"UserTaskCheck\" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName \"UserTaskCheck\" (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask",
+    "value": "صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName \"UserTaskCheck\" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName \"UserTaskCheck\""
    }
   },
   "markers": [],
@@ -7131,9 +7131,9 @@
     "value": "https://learn.microsoft.com/en-us/windows/package-manager/winget/"
    },
    "نسخة ويندوز": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "Windows 10 1809+ و11 مع App Installer (winget) (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "value": "Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)"
    },
    "مستوى الخطر": {
     "bucket": "est",
@@ -7151,9 +7151,9 @@
     "value": "تنزيل الحزمة وتثبيتها وظهورها في winget list؛ بعض الحزم تطلب إعادة تشغيل (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "value": "winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة"
    }
   },
   "markers": [],
@@ -7447,9 +7447,9 @@
     "value": "لا تظهر شاشة القفل؛ ينتقل المستخدم مباشرة إلى شاشة تسجيل الدخول عند القفل أو الاستئناف (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "اجعل NoLockScreen = 0 أو احذف القيمة/المسار، ثم سجّل الخروج والدخول (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay",
+    "value": "اجعل السياسة Not Configured أو عطّلها، أو اجعل NoLockScreen = 0، ثم سجّل الخروج والدخول"
    },
    "المصدر": {
     "bucket": "doc",
@@ -7666,9 +7666,9 @@
     "value": "لا تحسّن أداءً عاماً: ClearPageFileAtShutdown يطيل الإغلاق، وDisablePagingExecutive يقيّد ترحيل نواة النظام (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "أعد كل قيمة إلى ما كانت عليه، أو احذفها إن لم تكن موجودة أصلاً (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/shutdown-clear-virtual-memory-pagefile",
+    "value": "أعد السياسة إلى Disabled (القيمة الافتراضية) أو احذف قيمة ClearPageFileAtShutdown"
    },
    "المصدر": {
     "bucket": "doc",
@@ -7780,9 +7780,9 @@
     "value": "قد يتغير زمن الإقرار/التجميع على الواجهة المحددة فقط، ويجب قياسه بتطبيق يستخدم TCP (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "احذف TcpAckFrequency وTCPNoDelay من مفتاح الواجهة، أو أعد القيم السابقة (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/registry-entry-control-tcp-acknowledgment-behavior",
+    "value": "احذف TcpAckFrequency من مفتاح الواجهة ليعود السلوك الافتراضي (القيمة الافتراضية 2)"
    },
    "المصدر": {
     "bucket": "doc",
@@ -13612,9 +13612,9 @@
     "value": "https://learn.microsoft.com/en-us/windows/package-manager/winget/"
    },
    "نسخة ويندوز": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "Windows 10 1809+ و11 مع App Installer (winget) (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "value": "Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)"
    },
    "مستوى الخطر": {
     "bucket": "est",
@@ -13784,9 +13784,9 @@
     "value": "https://learn.microsoft.com/en-us/windows/package-manager/winget/"
    },
    "نسخة ويندوز": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "Windows 10 1809+ و11 مع winget (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "value": "Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)"
    },
    "مستوى الخطر": {
     "bucket": "est",
@@ -13799,9 +13799,9 @@
     "value": "لكل حزمة: تفاصيلها من winget show، ثم تثبيتها فقط إذا كتبت Y؛ وتظهر المثبتة في winget list (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "value": "winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها"
    }
   },
   "markers": [],
@@ -13915,9 +13915,9 @@
     "value": "مهمة باسم UserScheduledTaskCheck تظهر في Task Scheduler وتكتب سطراً بالتاريخ في scheduled-task-check.txt كل أحد 3:00 صباحاً (تقدير)"
    },
    "التراجع": {
-    "bucket": "est",
-    "rule": "grounded:est",
-    "value": "Unregister-ScheduledTask -TaskName \"UserScheduledTaskCheck\" لحذف المهمة (تقدير)"
+    "bucket": "doc",
+    "rule": "grounded:doc:https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask",
+    "value": "Unregister-ScheduledTask -TaskName \"UserScheduledTaskCheck\" لحذف المهمة"
    },
    "المصدر": {
     "bucket": "doc",

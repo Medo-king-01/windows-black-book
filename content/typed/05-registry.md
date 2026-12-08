@@ -160,7 +160,7 @@ Windows 10 إصدار 2004+ و11 — Pro وEnterprise وEducation (السياس�
 ::: field النتيجة المتوقعة
 لا تظهر شاشة القفل؛ ينتقل المستخدم مباشرة إلى شاشة تسجيل الدخول عند القفل أو الاستئناف (تقدير)
 ::: field التراجع
-اجعل NoLockScreen = 0 أو احذف القيمة/المسار، ثم سجّل الخروج والدخول (تقدير)
+اجعل السياسة Not Configured أو عطّلها، أو اجعل NoLockScreen = 0، ثم سجّل الخروج والدخول
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay
 ::: end
@@ -310,7 +310,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Manag
 ::: field النتيجة المتوقعة
 لا تحسّن أداءً عاماً: ClearPageFileAtShutdown يطيل الإغلاق، وDisablePagingExecutive يقيّد ترحيل نواة النظام (تقدير)
 ::: field التراجع
-أعد كل قيمة إلى ما كانت عليه، أو احذفها إن لم تكن موجودة أصلاً (تقدير)
+أعد السياسة إلى Disabled (القيمة الافتراضية) أو احذف قيمة ClearPageFileAtShutdown
 ::: field المصدر
 https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/shutdown-clear-virtual-memory-pagefile
 ::: end
@@ -427,7 +427,7 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces
 ::: field النتيجة المتوقعة
 قد يتغير زمن الإقرار/التجميع على الواجهة المحددة فقط، ويجب قياسه بتطبيق يستخدم TCP (تقدير)
 ::: field التراجع
-احذف TcpAckFrequency وTCPNoDelay من مفتاح الواجهة، أو أعد القيم السابقة (تقدير)
+احذف TcpAckFrequency من مفتاح الواجهة ليعود السلوك الافتراضي (القيمة الافتراضية 2)
 ::: field المصدر
 https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/registry-entry-control-tcp-acknowledgment-behavior
 ::: end

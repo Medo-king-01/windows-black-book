@@ -1,75 +1,236 @@
 {
  "p4-1160": {
-  "نسخة ويندوز": ["Windows 10 و11 (PowerShell 5.1+) (تقدير)", "est"],
-  "مستوى الخطر": ["منخفض إلى متوسط — أوامر قراءة وتنزيل؛ لا تنفّذ الملف المنزّل (تقدير)", "est"],
-  "المتطلبات": ["PowerShell؛ Export-WindowsDriver يحتاج مسؤول (تقدير)", "est"],
-  "النتيجة المتوقعة": ["ملف في مجلد Downloads، أو قائمة أكبر 10 ملفات بالحجم، أو نسخ التعريفات إلى مجلد الوجهة (تقدير)", "est"],
-  "التراجع": ["لا ينطبق — لا تغيير على إعدادات النظام؛ احذف الملف المنزّل أو مجلد النسخ إن لم تحتجه", "na"],
-  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest", "doc"]
+  "نسخة ويندوز": [
+   "Windows 10 و11 (PowerShell 5.1+) (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "منخفض إلى متوسط — أوامر قراءة وتنزيل؛ لا تنفّذ الملف المنزّل (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "PowerShell؛ Export-WindowsDriver يحتاج مسؤول (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "ملف في مجلد Downloads، أو قائمة أكبر 10 ملفات بالحجم، أو نسخ التعريفات إلى مجلد الوجهة (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "لا ينطبق — لا تغيير على إعدادات النظام؛ احذف الملف المنزّل أو مجلد النسخ إن لم تحتجه",
+   "na"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/invoke-webrequest",
+   "doc"
+  ]
  },
  "p4-1183": {
-  "نسخة ويندوز": ["Windows 10 و11", "est"],
-  "المتطلبات": ["PowerShell عادي؛ قراءة بعض خصائص الخدمات قد تحتاج مسؤول (تقدير)", "est"],
-  "النتيجة المتوقعة": ["جدول بعمليات Edge (الاسم، المعرّف، CPU، الذاكرة) وجدول بالخدمات التي حالتها Running (تقدير)", "est"],
-  "التراجع": ["لا ينطبق — قراءة فقط، لا تغيير على النظام", "na"],
-  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process", "doc"]
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "est"
+  ],
+  "المتطلبات": [
+   "PowerShell عادي؛ قراءة بعض خصائص الخدمات قد تحتاج مسؤول (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "جدول بعمليات Edge (الاسم، المعرّف، CPU، الذاكرة) وجدول بالخدمات التي حالتها Running (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "لا ينطبق — قراءة فقط، لا تغيير على النظام",
+   "na"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process",
+   "doc"
+  ]
  },
  "p4-1196": {
-  "نسخة ويندوز": ["Windows 10 و11 (وحدة Defender) (تقدير)", "est"],
-  "مستوى الخطر": ["متوسط — قراءة الحالة آمنة، لكن إضافة استثناء أو تعطيل حماية يقلل الأمان (تقدير)", "est"],
-  "المتطلبات": ["PowerShell كمسؤول لأوامر Set-MpPreference وAdd-MpPreference (تقدير)", "est"],
-  "الأمر أو المسار": ["Get-MpComputerStatus | Select-Object AMServiceEnabled, RealTimeProtectionEnabled, AntivirusSignatureVersion (تقدير)", "est"],
-  "النتيجة المتوقعة": ["حالة خدمة مكافحة الفيروسات والحماية اللحظية وإصدار التعريفات (تقدير)", "est"],
-  "التراجع": ["لا ينطبق على أوامر القراءة؛ أي استثناء تضيفه يُزال بـ Remove-MpPreference (تقدير)", "est"],
-  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/defender/get-mpcomputerstatus", "doc"]
+  "نسخة ويندوز": [
+   "Windows 10 و11 (وحدة Defender) (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "متوسط — قراءة الحالة آمنة، لكن إضافة استثناء أو تعطيل حماية يقلل الأمان (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "PowerShell كمسؤول لأوامر Set-MpPreference وAdd-MpPreference (تقدير)",
+   "est"
+  ],
+  "الأمر أو المسار": [
+   "Get-MpComputerStatus | Select-Object AMServiceEnabled, RealTimeProtectionEnabled, AntivirusSignatureVersion (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "حالة خدمة مكافحة الفيروسات والحماية اللحظية وإصدار التعريفات (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "لا ينطبق على أوامر القراءة؛ أي استثناء تضيفه يُزال بـ Remove-MpPreference (تقدير)",
+   "est"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/powershell/module/defender/get-mpcomputerstatus",
+   "doc"
+  ]
  },
  "p22-1523": {
-  "نسخة ويندوز": ["Windows 10 و11", "est"],
-  "المتطلبات": ["PowerShell؛ وحدة SpeculationControl تحتاج تثبيتاً من PowerShell Gallery (تقدير)", "est"],
-  "الأمر أو المسار": ["```powershell\nGet-SpeculationControlSettings\nwinsat mem\nGet-MpComputerStatus | Select-Object AMServiceEnabled, RealTimeProtectionEnabled\n```", "src"],
-  "النتيجة المتوقعة": ["تقرير حالة التخفيفات ونتيجة اختبار الذاكرة وحالة Defender، لتسجيلها كخط أساس قبل أي مقارنة (تقدير)", "est"],
-  "التراجع": ["لا ينطبق — قياسات للقراءة فقط", "na"]
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "est"
+  ],
+  "المتطلبات": [
+   "PowerShell؛ وحدة SpeculationControl تحتاج تثبيتاً من PowerShell Gallery (تقدير)",
+   "est"
+  ],
+  "الأمر أو المسار": [
+   "```powershell\nGet-SpeculationControlSettings\nwinsat mem\nGet-MpComputerStatus | Select-Object AMServiceEnabled, RealTimeProtectionEnabled\n```",
+   "src"
+  ],
+  "النتيجة المتوقعة": [
+   "تقرير حالة التخفيفات ونتيجة اختبار الذاكرة وحالة Defender، لتسجيلها كخط أساس قبل أي مقارنة (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "لا ينطبق — قياسات للقراءة فقط",
+   "na"
+  ]
  },
  "p5-1793": {
-  "نسخة ويندوز": ["Windows 10 و11", "est"],
-  "مستوى الخطر": ["منخفض — إنشاء خطة لا يغيّر الخطة النشطة؛ التبديل إليها يرفع الاستهلاك والحرارة (تقدير)", "est"],
-  "المتطلبات": ["CMD كمسؤول لإنشاء خطة طاقة أو تغييرها (تقدير)", "est"],
-  "النتيجة المتوقعة": ["تظهر خطة Ultimate Performance في powercfg /list، ويعرض powercfg /a أوضاع النوم المدعومة (تقدير)", "est"],
-  "التراجع": ["سجّل GUID الخطة الحالية من powercfg /list، ثم powercfg /setactive <GUID> للعودة وpowercfg /delete <GUID> لحذف الخطة المنشأة (تقدير)", "est"],
-  "المصدر": ["https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options", "doc"]
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "منخفض — إنشاء خطة لا يغيّر الخطة النشطة؛ التبديل إليها يرفع الاستهلاك والحرارة (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "CMD كمسؤول لإنشاء خطة طاقة أو تغييرها (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "تظهر خطة Ultimate Performance في powercfg /list، ويعرض powercfg /a أوضاع النوم المدعومة (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "سجّل GUID الخطة الحالية من powercfg /list، ثم powercfg /setactive <GUID> للعودة وpowercfg /delete <GUID> لحذف الخطة المنشأة (تقدير)",
+   "est"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "doc"
+  ]
  },
  "p5-1953": {
-  "نسخة ويندوز": ["Windows 10 و11", "est"],
-  "المتطلبات": ["CMD كمسؤول لتغيير قيم powercfg (تقدير)", "est"],
-  "النتيجة المتوقعة": ["يصبح CPMINCORES = 100 للخطة الحالية، أي لا يُوقف Windows أي نواة (تقدير)", "est"],
-  "التراجع": ["أعد القيمة الأصلية: powercfg -setacvalueindex scheme_current sub_processor CPMINCORES <القيمة السابقة> ثم powercfg -setactive scheme_current (تقدير)", "est"],
-  "المصدر": ["https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options", "doc"]
+  "نسخة ويندوز": [
+   "Windows 10 و11 (الإصدارات المكتبية: Home وPro وEnterprise وEducation)",
+   "doc",
+   "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores"
+  ],
+  "المتطلبات": [
+   "CMD كمسؤول لتغيير قيم powercfg (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "يصبح CPMINCORES = 100 للخطة الحالية، أي لا يُوقف Windows أي نواة (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد القيمة الأصلية: powercfg -setacvalueindex scheme_current sub_processor CPMINCORES <القيمة السابقة> ثم powercfg -setactive scheme_current (تقدير)",
+   "est"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "doc"
+  ]
  },
  "p11-2216": {
-  "نسخة ويندوز": ["Windows 10 و11", "est"],
-  "مستوى الخطر": ["منخفض — تصدير فقط؛ يكتب ملفات في مجلد الوجهة (تقدير)", "est"],
-  "المتطلبات": ["CMD كمسؤول، ومجلد وجهة على قرص به مساحة كافية (تقدير)", "est"],
-  "النتيجة المتوقعة": ["مجلد لكل تعريف داخل D:\\MyDriversBackup يحتوي ملفات .inf والملفات المرتبطة بها (تقدير)", "est"],
-  "التراجع": ["لا ينطبق — لا يغيّر تعريفات النظام؛ احذف مجلد النسخة إن أردت", "na"],
-  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver", "doc"]
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "منخفض — تصدير فقط؛ يكتب ملفات في مجلد الوجهة (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "CMD كمسؤول، ومجلد وجهة على قرص به مساحة كافية (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "مجلد لكل تعريف داخل D:\\MyDriversBackup يحتوي ملفات .inf والملفات المرتبطة بها (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "لا ينطبق — لا يغيّر تعريفات النظام؛ احذف مجلد النسخة إن أردت",
+   "na"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver",
+   "doc"
+  ]
  },
  "p16-2398": {
-  "مستوى الخطر": ["متوسط — يعتمد على الخيار المستخدم (تقدير)", "est"],
-  "المتطلبات": ["CMD كمسؤول لأوامر fsutil وتغيير حالة الخدمة (تقدير)", "est"],
-  "النتيجة المتوقعة": ["يعرض fsutil حالة Trim (0 = مفعّل)، ويظهر في Device Manager وحدة تحكم AHCI بدل IDE (تقدير)", "est"],
-  "التراجع": ["أعد كل تغيير لقيمته السابقة: fsutil behavior set DisableDeleteNotify 0، وStartup type = Automatic لخدمة SysMain (تقدير)", "est"],
-  "المصدر": ["https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior", "doc"]
+  "مستوى الخطر": [
+   "متوسط — يعتمد على الخيار المستخدم (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "CMD كمسؤول لأوامر fsutil وتغيير حالة الخدمة (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "يعرض fsutil حالة Trim (0 = مفعّل)، ويظهر في Device Manager وحدة تحكم AHCI بدل IDE (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد كل تغيير لقيمته السابقة: fsutil behavior set DisableDeleteNotify 0، وStartup type = Automatic لخدمة SysMain (تقدير)",
+   "est"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior",
+   "doc"
+  ]
  },
  "p16-2474": {
-  "المتطلبات": ["CMD كمسؤول (تقدير)", "est"],
-  "النتيجة المتوقعة": ["يصبح disable8dot3 = 1 (معطّل)؛ والأمر على قرص محدد يغيّر إعداد ذلك القرص فقط (تقدير)", "est"],
-  "التراجع": ["أعد القيمة 0: fsutil behavior set disable8dot3 0 (وعلى القرص: fsutil behavior set disable8dot3 C: 0)", "src"],
-  "المصدر": ["https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior", "doc"]
+  "المتطلبات": [
+   "CMD كمسؤول (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "يصبح disable8dot3 = 1 (معطّل)؛ والأمر على قرص محدد يغيّر إعداد ذلك القرص فقط (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد القيمة 0: fsutil behavior set disable8dot3 0 (وعلى القرص: fsutil behavior set disable8dot3 C: 0)",
+   "src"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior",
+   "doc"
+  ]
  },
  "p16-2503": {
-  "المتطلبات": ["CMD كمسؤول (تقدير)", "est"],
-  "النتيجة المتوقعة": ["يصبح disablelastaccess = 1، أي لا يُحدَّث وقت آخر وصول للملفات (تقدير)", "est"],
-  "التراجع": ["أعد القيمة التي ظهرت في fsutil behavior query disablelastaccess قبل التغيير؛ لا تفترض أن 0 هو الافتراضي (تقدير)", "est"],
-  "المصدر": ["https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior", "doc"]
+  "المتطلبات": [
+   "CMD كمسؤول (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "يصبح disablelastaccess = 1، أي لا يُحدَّث وقت آخر وصول للملفات (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "الأمر يعكس نفسه: fsutil behavior set disablelastaccess 0 يعيد تفعيل التحديث ويحتاج إعادة تشغيل. سجّل القيمة السابقة أولاً لأن الافتراضي يختلف بين الأجهزة.",
+   "doc",
+   "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior",
+   "doc"
+  ]
  }
 }

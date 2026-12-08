@@ -5,8 +5,8 @@
 ## الخلاصة
 
 - حقول مملوءة في هذه الموجة: **301**
-- من مصدر رسمي (Microsoft Learn / support) أو من نص البطاقة: **39**
-- مملوءة كتقدير معلَّم بـ (تقدير): **242**
+- من مصدر رسمي (Microsoft Learn / support) أو من نص البطاقة: **53**
+- مملوءة كتقدير معلَّم بـ (تقدير): **228**
 - حقول «لا ينطبق» أُضيفت بجملة تشرح السبب: **20**
 - حقول تُركت فارغة لعدم وجود مصدر يمكن الدفاع عنه: **5** (كلها في خانة «المصدر»)
 
@@ -16,7 +16,7 @@
 
 | البطاقة | الحقل | القيمة المضافة | الأساس |
 | --- | --- | --- | --- |
-| `intro-328` أ. قياس الأداء العام بـ WinSAT (مدمج في  | نسخة ويندوز | Windows 10 و11 (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `intro-328` أ. قياس الأداء العام بـ WinSAT (مدمج في  | نسخة ويندوز | Windows Vista و7 و8 حسب نطاق صفحة الأمر الرسمية، ويعمل أيضاً في Windows 10 و11 (تقدير) | مصدر رسمي: https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc770542(v=ws.11) |
 | `intro-328` أ. قياس الأداء العام بـ WinSAT (مدمج في  | مستوى الخطر | منخفض — أمر قياس للقراءة، لا يغيّر إعدادات (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `intro-328` أ. قياس الأداء العام بـ WinSAT (مدمج في  | النتيجة المتوقعة | تقرير XML لكل اختبار داخل C:\Windows\Performance\WinSAT\DataStore، وwinsat results يعرض ملخص النتائج | من نص البطاقة نفسها |
 | `intro-328` أ. قياس الأداء العام بـ WinSAT (مدمج في  | التراجع | لا ينطبق — قياس للقراءة فقط، لا تغيير على النظام | لا ينطبق |
@@ -94,7 +94,7 @@
 | `p5-1793` 5.4. إعدادات الطاقة المتقدمة | المتطلبات | CMD كمسؤول لإنشاء خطة طاقة أو تغييرها (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p5-1793` 5.4. إعدادات الطاقة المتقدمة | النتيجة المتوقعة | تظهر خطة Ultimate Performance في powercfg /list، ويعرض powercfg /a أوضاع النوم المدعومة (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p5-1793` 5.4. إعدادات الطاقة المتقدمة | التراجع | سجّل GUID الخطة الحالية من powercfg /list، ثم powercfg /setactive <GUID> للعودة وpowercfg /delete <GUID> لحذف الخطة المنشأة (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p5-1953` 5.13. اختبار Core Parking (للتشخيص المتق | نسخة ويندوز | Windows 10 و11 (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p5-1953` 5.13. اختبار Core Parking (للتشخيص المتق | نسخة ويندوز | Windows 10 و11 (الإصدارات المكتبية: Home وPro وEnterprise وEducation) | مصدر رسمي: https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores |
 | `p5-1953` 5.13. اختبار Core Parking (للتشخيص المتق | المتطلبات | CMD كمسؤول لتغيير قيم powercfg (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p5-1953` 5.13. اختبار Core Parking (للتشخيص المتق | النتيجة المتوقعة | يصبح CPMINCORES = 100 للخطة الحالية، أي لا يُوقف Windows أي نواة (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p5-1953` 5.13. اختبار Core Parking (للتشخيص المتق | التراجع | أعد القيمة الأصلية: powercfg -setacvalueindex scheme_current sub_processor CPMINCORES <القيمة السابقة> ثم powercfg -setactive scheme_current (تقدير) | تقدير (معرفة عامة عن Windows) |
@@ -112,7 +112,7 @@
 | `p16-2474` 16.8. تعطيل 8.3 Filename | التراجع | أعد القيمة 0: fsutil behavior set disable8dot3 0 (وعلى القرص: fsutil behavior set disable8dot3 C: 0) | من نص البطاقة نفسها |
 | `p16-2503` 16.9. تعطيل Last Access Timestamp | المتطلبات | CMD كمسؤول (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p16-2503` 16.9. تعطيل Last Access Timestamp | النتيجة المتوقعة | يصبح disablelastaccess = 1، أي لا يُحدَّث وقت آخر وصول للملفات (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p16-2503` 16.9. تعطيل Last Access Timestamp | التراجع | أعد القيمة التي ظهرت في fsutil behavior query disablelastaccess قبل التغيير؛ لا تفترض أن 0 هو الافتراضي (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p16-2503` 16.9. تعطيل Last Access Timestamp | التراجع | الأمر يعكس نفسه: fsutil behavior set disablelastaccess 0 يعيد تفعيل التحديث ويحتاج إعادة تشغيل. سجّل القيمة السابقة أولاً لأن الافتراضي يختلف بين الأجهزة. | مصدر رسمي: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior |
 | `p28-2816` 28.5. أوامر تشخيص الطاقة — قراءة أولاً | نسخة ويندوز | Windows 10 و11 (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p28-2816` 28.5. أوامر تشخيص الطاقة — قراءة أولاً | مستوى الخطر | منخفض — قراءة فقط (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p28-2816` 28.5. أوامر تشخيص الطاقة — قراءة أولاً | المتطلبات | CMD عادي؛ بعض أوامر powercfg تحتاج مسؤول (تقدير) | تقدير (معرفة عامة عن Windows) |
@@ -177,7 +177,7 @@
 | `p14-4554` 14.1. تفعيل Hyper-V | المتطلبات | صلاحيات مسؤول، وتفعيل Virtualization (VT-x/AMD-V) في BIOS/UEFI، وإعادة تشغيل (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p14-4554` 14.1. تفعيل Hyper-V | النتيجة المتوقعة | تصبح ميزة Microsoft-Hyper-V مفعّلة بعد إعادة التشغيل، ويظهر Hyper-V Manager وأدوات PowerShell (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p14-4554` 14.1. تفعيل Hyper-V | التراجع | Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All ثم إعادة تشغيل (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p14-4594` 14.3. Checkpoint (نقطة استعادة للـ VM) | نسخة ويندوز | Windows 10/11 Pro وEnterprise (Hyper-V) (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p14-4594` 14.3. Checkpoint (نقطة استعادة للـ VM) | نسخة ويندوز | Windows 10 و11 مع Hyper-V | مصدر رسمي: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints |
 | `p14-4594` 14.3. Checkpoint (نقطة استعادة للـ VM) | مستوى الخطر | متوسط — الاسترجاع يعيد حالة القرص الافتراضي ويفقد ما بعده (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p14-4594` 14.3. Checkpoint (نقطة استعادة للـ VM) | النتيجة المتوقعة | تظهر نقطة استرجاع باسم محدد في Hyper-V Manager، ويعيد Restore-VMCheckpoint الجهاز إلى تلك الحالة (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p14-4594` 14.3. Checkpoint (نقطة استعادة للـ VM) | التراجع | Remove-VMCheckpoint -VMName "TestVM" -Name "قبل_التجربة" لحذف النقطة، والرجوع لحالة سابقة يتم بـ Restore-VMCheckpoint (تقدير) | تقدير (معرفة عامة عن Windows) |
@@ -185,12 +185,12 @@
 | `p17-5002` 17.3. إدارة المهام الموجودة | مستوى الخطر | متوسط — Unregister-ScheduledTask يحذف المهمة نهائياً (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p17-5002` 17.3. إدارة المهام الموجودة | المتطلبات | PowerShell؛ مهام النظام أو التغيير على مستوى الجهاز يحتاج مسؤول (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p17-5002` 17.3. إدارة المهام الموجودة | النتيجة المتوقعة | جداول بالمهام غير المعطّلة وتفاصيلها، وتشغيل يدوي للمهمة، وسجل آخر تنفيذ (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p17-5002` 17.3. إدارة المهام الموجودة | التراجع | صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName "UserTaskCheck" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName "UserTaskCheck" (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p32-5773` ⚡ أمثلة تثبيت عبر winget — راجع الحزمة ق | نسخة ويندوز | Windows 10 1809+ و11 مع App Installer (winget) (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p17-5002` 17.3. إدارة المهام الموجودة | التراجع | صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName "UserTaskCheck" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName "UserTaskCheck" | مصدر رسمي: https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask |
+| `p32-5773` ⚡ أمثلة تثبيت عبر winget — راجع الحزمة ق | نسخة ويندوز | Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer) | مصدر رسمي: https://learn.microsoft.com/en-us/windows/package-manager/winget/ |
 | `p32-5773` ⚡ أمثلة تثبيت عبر winget — راجع الحزمة ق | مستوى الخطر | متوسط — تثبيت برامج يغيّر النظام؛ راجع المعرّف والناشر قبل كل تثبيت (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p32-5773` ⚡ أمثلة تثبيت عبر winget — راجع الحزمة ق | المتطلبات | winget مثبت، واتصال بالإنترنت، وقبول اتفاقية الحزمة (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p32-5773` ⚡ أمثلة تثبيت عبر winget — راجع الحزمة ق | النتيجة المتوقعة | تنزيل الحزمة وتثبيتها وظهورها في winget list؛ بعض الحزم تطلب إعادة تشغيل (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p32-5773` ⚡ أمثلة تثبيت عبر winget — راجع الحزمة ق | التراجع | winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p32-5773` ⚡ أمثلة تثبيت عبر winget — راجع الحزمة ق | التراجع | winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة | مصدر رسمي: https://learn.microsoft.com/en-us/windows/package-manager/winget/ |
 
 ## 5. الريجستري: 72 حقل
 
@@ -224,7 +224,7 @@
 | `p6-2147` 6.5. تعطيل شاشة القفل نهائيًا | المتطلبات | صلاحيات مسؤول (المفتاح تحت Policies في HKLM) (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p6-2147` 6.5. تعطيل شاشة القفل نهائيًا | الخطوات | الطريق المدعوم: Group Policy → Computer Configuration → Control Panel → Personalization → «Do not display the lock screen» = Enabled. أو يدوياً: أنشئ HKEY_LOCAL_MACHINE\S | مصدر رسمي: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay |
 | `p6-2147` 6.5. تعطيل شاشة القفل نهائيًا | النتيجة المتوقعة | لا تظهر شاشة القفل؛ ينتقل المستخدم مباشرة إلى شاشة تسجيل الدخول عند القفل أو الاستئناف (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p6-2147` 6.5. تعطيل شاشة القفل نهائيًا | التراجع | اجعل NoLockScreen = 0 أو احذف القيمة/المسار، ثم سجّل الخروج والدخول (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p6-2147` 6.5. تعطيل شاشة القفل نهائيًا | التراجع | اجعل السياسة Not Configured أو عطّلها، أو اجعل NoLockScreen = 0، ثم سجّل الخروج والدخول | مصدر رسمي: https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay |
 | `p6-2147` 6.5. تعطيل شاشة القفل نهائيًا | المصدر | https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpaneldisplay | مصدر رسمي: Microsoft Learn |
 | `p6-2155` 6.6. تسريع إغلاق الخدمات | نسخة ويندوز | Windows 10 و11 (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p6-2155` 6.6. تسريع إغلاق الخدمات | المتطلبات | صلاحيات مسؤول (المفتاح في HKLM\SYSTEM) (تقدير) | تقدير (معرفة عامة عن Windows) |
@@ -251,7 +251,7 @@
 | `p6-2180` 6.10. مفاتيح الذاكرة وملف الترحيل — اترك | مستوى الخطر | متوسط إلى عالٍ — تغيير سلوك إدارة الذاكرة وملف الترحيل (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p6-2180` 6.10. مفاتيح الذاكرة وملف الترحيل — اترك | الأمر أو المسار | HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management → ClearPageFileAtShutdown / DisablePagingExecutive / LargeSystemCache (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p6-2180` 6.10. مفاتيح الذاكرة وملف الترحيل — اترك | النتيجة المتوقعة | لا تحسّن أداءً عاماً: ClearPageFileAtShutdown يطيل الإغلاق، وDisablePagingExecutive يقيّد ترحيل نواة النظام (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p6-2180` 6.10. مفاتيح الذاكرة وملف الترحيل — اترك | التراجع | أعد كل قيمة إلى ما كانت عليه، أو احذفها إن لم تكن موجودة أصلاً (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p6-2180` 6.10. مفاتيح الذاكرة وملف الترحيل — اترك | التراجع | أعد السياسة إلى Disabled (القيمة الافتراضية) أو احذف قيمة ClearPageFileAtShutdown | مصدر رسمي: https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/shutdown-clear-virtual-memory-pagefile |
 | `p6-2180` 6.10. مفاتيح الذاكرة وملف الترحيل — اترك | المصدر | https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/shutdown-clear-virtual-memory-pagefile | مصدر رسمي: Microsoft Learn |
 | `p6-2190` 6.11. إغلاق التطبيقات وبيانات العمل | نسخة ويندوز | Windows 10 و11 (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p6-2190` 6.11. إغلاق التطبيقات وبيانات العمل | مستوى الخطر | متوسط — الإنهاء القسري قد يفقد بيانات غير محفوظة (تقدير) | تقدير (معرفة عامة عن Windows) |
@@ -266,7 +266,7 @@
 | `p16-2422` 16.5. NTFSMemoryUsage الخفي | التراجع | أعد القيمة السابقة أو احذف NtfsMemoryUsage (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p9-3033` 9.6. إعدادات Nagle/Delayed ACK (اختبار م | نسخة ويندوز | Windows 10 و11 (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p9-3033` 9.6. إعدادات Nagle/Delayed ACK (اختبار م | النتيجة المتوقعة | قد يتغير زمن الإقرار/التجميع على الواجهة المحددة فقط، ويجب قياسه بتطبيق يستخدم TCP (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p9-3033` 9.6. إعدادات Nagle/Delayed ACK (اختبار م | التراجع | احذف TcpAckFrequency وTCPNoDelay من مفتاح الواجهة، أو أعد القيم السابقة (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p9-3033` 9.6. إعدادات Nagle/Delayed ACK (اختبار م | التراجع | احذف TcpAckFrequency من مفتاح الواجهة ليعود السلوك الافتراضي (القيمة الافتراضية 2) | مصدر رسمي: https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/registry-entry-control-tcp-acknowledgment-behavior |
 | `p9-3033` 9.6. إعدادات Nagle/Delayed ACK (اختبار م | المصدر | https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/registry-entry-control-tcp-acknowledgment-behavior | مصدر رسمي: Microsoft Learn |
 
 ## 4. الخدمات: 11 حقل
@@ -292,7 +292,7 @@
 | `intro-309` ب. إزالة برامج التضخم المدمجة (Debloat)  | نسخة ويندوز | Windows 10 و11 (PowerShell 5.1) (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `intro-309` ب. إزالة برامج التضخم المدمجة (Debloat)  | النتيجة المتوقعة | تُزال الحزم المحددة من حساب المستخدم الحالي وتختفي من قائمة ابدأ والبحث (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `intro-309` ب. إزالة برامج التضخم المدمجة (Debloat)  | التراجع | أعد تثبيت التطبيق من Microsoft Store أو من مصدر الشركة الرسمي؛ لا يوجد أمر يعيد الحزمة كما كانت (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p23-5031` 23.1. مراجعة تحديثات البرامج عبر winget | نسخة ويندوز | Windows 10 1809+ و11 مع App Installer (winget) (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p23-5031` 23.1. مراجعة تحديثات البرامج عبر winget | نسخة ويندوز | Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer) | مصدر رسمي: https://learn.microsoft.com/en-us/windows/package-manager/winget/ |
 | `p23-5031` 23.1. مراجعة تحديثات البرامج عبر winget | مستوى الخطر | منخفض — عرض التحديثات قراءة فقط؛ التحديث نفسه يغيّر إصدار البرنامج (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p23-5031` 23.1. مراجعة تحديثات البرامج عبر winget | المتطلبات | winget مثبت واتصال بالإنترنت (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p23-5031` 23.1. مراجعة تحديثات البرامج عبر winget | النتيجة المتوقعة | جدول بالحزم المتوفرة لتحديث (الاسم، المعرّف، الإصدار الحالي والمتاح) (تقدير) | تقدير (معرفة عامة عن Windows) |
@@ -315,10 +315,10 @@
 | `p23-5058` 23.4. جمع مؤشرات تشخيصية للقراءة فقط | النتيجة المتوقعة | مخرجات على الشاشة بإصدار Windows وحالة الأقراص والذاكرة والمساحات، وملف battery_report.html في مجلد المستخدم (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p23-5058` 23.4. جمع مؤشرات تشخيصية للقراءة فقط | التراجع | لا ينطبق — قراءة فقط؛ احذف ملف التقرير إن لم تحتجه | لا ينطبق |
 | `p23-5058` 23.4. جمع مؤشرات تشخيصية للقراءة فقط | المصدر | https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sfc | مصدر رسمي: Microsoft Learn |
-| `p23-5080` 23.5. تثبيت البرامج بموافقة صريحة | نسخة ويندوز | Windows 10 1809+ و11 مع winget (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p23-5080` 23.5. تثبيت البرامج بموافقة صريحة | نسخة ويندوز | Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer) | مصدر رسمي: https://learn.microsoft.com/en-us/windows/package-manager/winget/ |
 | `p23-5080` 23.5. تثبيت البرامج بموافقة صريحة | مستوى الخطر | متوسط — تثبيت عدة برامج بعد موافقة صريحة لكل حزمة (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p23-5080` 23.5. تثبيت البرامج بموافقة صريحة | النتيجة المتوقعة | لكل حزمة: تفاصيلها من winget show، ثم تثبيتها فقط إذا كتبت Y؛ وتظهر المثبتة في winget list (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p23-5080` 23.5. تثبيت البرامج بموافقة صريحة | التراجع | winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p23-5080` 23.5. تثبيت البرامج بموافقة صريحة | التراجع | winget uninstall --id <Package.Id> --exact لكل حزمة أزلتها | مصدر رسمي: https://learn.microsoft.com/en-us/windows/package-manager/winget/ |
 | `p23-5108` 23.6. مثال نسخ احتياطي قابل للتحقق (راجع | نسخة ويندوز | Windows 10 و11 (PowerShell وrobocopy) (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p23-5108` 23.6. مثال نسخ احتياطي قابل للتحقق (راجع | مستوى الخطر | منخفض — نسخ دون حذف؛ المهم أن الوجهة ليست داخل المصدر (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p23-5108` 23.6. مثال نسخ احتياطي قابل للتحقق (راجع | النتيجة المتوقعة | مجلد نسخة بتاريخ ووقت داخل D:\Backup، وسجل backup_log.txt، ورمز خروج robocopy أقل من 8 (تقدير) | تقدير (معرفة عامة عن Windows) |
@@ -330,7 +330,7 @@
 | `p30-5242` 30.3. جدولة مهمة موثوقة بعد مراجعتها | نسخة ويندوز | Windows 10 و11 (وحدة ScheduledTasks) (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p30-5242` 30.3. جدولة مهمة موثوقة بعد مراجعتها | المتطلبات | PowerShell؛ إنشاء مهمة في مجلد المهام الجذر يحتاج مسؤول، وتسجيلها لحساب المستخدم الحالي يكفي لمهمة بسيطة (تقدير) | تقدير (معرفة عامة عن Windows) |
 | `p30-5242` 30.3. جدولة مهمة موثوقة بعد مراجعتها | النتيجة المتوقعة | مهمة باسم UserScheduledTaskCheck تظهر في Task Scheduler وتكتب سطراً بالتاريخ في scheduled-task-check.txt كل أحد 3:00 صباحاً (تقدير) | تقدير (معرفة عامة عن Windows) |
-| `p30-5242` 30.3. جدولة مهمة موثوقة بعد مراجعتها | التراجع | Unregister-ScheduledTask -TaskName "UserScheduledTaskCheck" لحذف المهمة (تقدير) | تقدير (معرفة عامة عن Windows) |
+| `p30-5242` 30.3. جدولة مهمة موثوقة بعد مراجعتها | التراجع | Unregister-ScheduledTask -TaskName "UserScheduledTaskCheck" لحذف المهمة | مصدر رسمي: https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask |
 | `p30-5242` 30.3. جدولة مهمة موثوقة بعد مراجعتها | المصدر | https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask | مصدر رسمي: Microsoft Learn |
 
 ## حقول تُركت فارغة

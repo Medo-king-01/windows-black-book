@@ -1,8 +1,9 @@
 {
  "intro-328": {
   "نسخة ويندوز": [
-   "Windows 10 و11",
-   "est"
+   "Windows Vista و7 و8 حسب نطاق صفحة الأمر الرسمية، ويعمل أيضاً في Windows 10 و11 (تقدير)",
+   "doc",
+   "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc770542(v=ws.11)"
   ],
   "مستوى الخطر": [
    "منخفض — أمر قياس للقراءة، لا يغيّر إعدادات (تقدير)",
