@@ -1,0 +1,168 @@
+{
+ "p6-2168": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "متوسط — القيمة تخص جدولة الوسائط وليست إعداد TCP عام (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "صلاحيات مسؤول (المفتاح تحت HKLM\\SOFTWARE) (تقدير)",
+   "est"
+  ],
+  "الأمر أو المسار": [
+   "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Multimedia\\SystemProfile → NetworkThrottlingIndex (DWORD) (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "لا تحسّن مضمون للشبكة أو البنق؛ القيمة الافتراضية تُترك كما هي (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد القيمة السابقة أو احذف NetworkThrottlingIndex (تقدير)",
+   "est"
+  ]
+ },
+ "p6-2172": {
+  "مستوى الخطر": [
+   "منخفض — تفضيل إدخال فقط (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "لا شيء؛ Control Panel → Keyboard (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "يتغير تأخير التكرار ومعدله عند الضغط المستمر على مفتاح (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد القيم السابقة من نفس النافذة (تقدير)",
+   "est"
+  ]
+ },
+ "p6-2176": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "متوسط — يغيّر توزيع وقت المعالج بين العمليات (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "صلاحيات مسؤول (المفتاح في HKLM\\SYSTEM) (تقدير)",
+   "est"
+  ],
+  "الأمر أو المسار": [
+   "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Control\\PriorityControl → Win32PrioritySeparation (DWORD)",
+   "doc",
+   "https://learn.microsoft.com/en-us/previous-versions/cc976120(v=technet.10)"
+  ],
+  "النتيجة المتوقعة": [
+   "يتغير طول الكوانتم ونسبة وقت المعالج بين العملية الأمامية والخلفية بعد إعادة التشغيل (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد القيمة الافتراضية 2 (000010) أو القيمة التي سجّلتها قبل التعديل",
+   "doc",
+   "https://learn.microsoft.com/en-us/previous-versions/cc976120(v=technet.10)"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/previous-versions/cc976120(v=technet.10)",
+   "doc"
+  ]
+ },
+ "p6-2180": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "متوسط إلى عالٍ — تغيير سلوك إدارة الذاكرة وملف الترحيل (تقدير)",
+   "est"
+  ],
+  "الأمر أو المسار": [
+   "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Memory Management → ClearPageFileAtShutdown / DisablePagingExecutive / LargeSystemCache (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "لا تحسّن أداءً عاماً: ClearPageFileAtShutdown يطيل الإغلاق، وDisablePagingExecutive يقيّد ترحيل نواة النظام (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد السياسة إلى Disabled (القيمة الافتراضية) أو احذف قيمة ClearPageFileAtShutdown",
+   "doc",
+   "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/shutdown-clear-virtual-memory-pagefile"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/shutdown-clear-virtual-memory-pagefile",
+   "doc"
+  ]
+ },
+ "p6-2190": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "متوسط — الإنهاء القسري قد يفقد بيانات غير محفوظة (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "AutoEndTasks في HKCU\\Control Panel\\Desktop؛ تغيير مفاتيح SYSTEM يحتاج مسؤول (تقدير)",
+   "est"
+  ],
+  "الأمر أو المسار": [
+   "HKEY_CURRENT_USER\\Control Panel\\Desktop → AutoEndTasks / HungAppTimeout / WaitToKillAppTimeout، وHKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Control → WaitToKillServiceTimeout (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "إغلاق أسرع ظاهرياً مع احتمال فقدان عمل غير محفوظ (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد القيم السابقة أو احذف AutoEndTasks إن لم يكن موجوداً أصلاً (تقدير)",
+   "est"
+  ]
+ },
+ "p16-2422": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "صلاحيات مسؤول (المفتاح في HKLM\\SYSTEM) (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "لا تحسّن مضمون؛ تزيد الذاكرة المؤقتة المتاحة لـNTFS على حساب ذاكرة التطبيقات (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "أعد القيمة السابقة أو احذف NtfsMemoryUsage (تقدير)",
+   "est"
+  ]
+ },
+ "p9-3033": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "قد يتغير زمن الإقرار/التجميع على الواجهة المحددة فقط، ويجب قياسه بتطبيق يستخدم TCP (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "احذف TcpAckFrequency من مفتاح الواجهة ليعود السلوك الافتراضي (القيمة الافتراضية 2)",
+   "doc",
+   "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/registry-entry-control-tcp-acknowledgment-behavior"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/registry-entry-control-tcp-acknowledgment-behavior",
+   "doc"
+  ]
+ }
+}

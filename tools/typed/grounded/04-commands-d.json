@@ -1,0 +1,170 @@
+{
+ "p13-4379": {
+  "مستوى الخطر": [
+   "منخفض إلى متوسط — تثبيت مكوّن نظام وإعادة تشغيل (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "Windows 10 إصدار 2004 (Build 19041) أو أحدث، أو Windows 11؛ صلاحيات مسؤول؛ وتفعيل Virtualization في BIOS/UEFI",
+   "doc",
+   "https://learn.microsoft.com/en-us/windows/wsl/install"
+  ],
+  "النتيجة المتوقعة": [
+   "تثبيت WSL2 مع توزيعة Ubuntu افتراضية، وظهور VERSION 2 بجانب التوزيعة في wsl --list --verbose (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "wsl --unregister <اسم التوزيعة> لإزالة تسجيلها، أو إلغاء تفعيل ميزتي Windows Subsystem for Linux وVirtual Machine Platform من Turn Windows features on or off (تقدير)",
+   "est"
+  ]
+ },
+ "p13-4446": {
+  "نسخة ويندوز": [
+   "Windows 10 2004+ و11 بعد تثبيت WSL (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "متوسط — wsl --unregister يحذف التوزيعة وملفاتها نهائياً (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "WSL مثبت، ومساحة كافية على القرص لملف التصدير (تقدير)",
+   "est"
+  ],
+  "الخطوات": [
+   "نفّذ الأوامر من PowerShell: أوقف كل التوزيعات، صدّر نسخة .tar، ثم استوردها باسم ومسار جديدين، وتحقق بتشغيل أمر Linux مباشرة.",
+   "src"
+  ],
+  "النتيجة المتوقعة": [
+   "ملف Ubuntu_backup.tar، وتوزيعة مستوردة تعمل من المسار الجديد، ومخرجات ls -la من داخل التوزيعة (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "احتفظ بملف التصدير قبل أي unregister؛ الاستيراد منه يعيد التوزيعة، أما توزيعة حُذفت بلا نسخة فلا تُستعاد (تقدير)",
+   "est"
+  ]
+ },
+ "p13-4466": {
+  "نسخة ويندوز": [
+   "Windows 10 2004+ و11 مع WSL2 (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "منخفض — حاويات تجريبية؛ احذر نشر المنفذ على كل الواجهات (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "Docker Desktop مثبت ومفعّل عليه WSL 2 based engine، وWSL2 يعمل (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "رسالة Hello from Docker، وحاوية nginx تعمل وتفتح صفحة الترحيب على http://localhost:8080 (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "docker rm -f <اسم أو معرّف الحاوية> لإيقافها وحذفها، وdocker rmi nginx لحذف الصورة (تقدير)",
+   "est"
+  ]
+ },
+ "p14-4554": {
+  "نسخة ويندوز": [
+   "Windows 10/11 Pro وEnterprise وEducation — غير متوفر في Home",
+   "doc",
+   "https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v"
+  ],
+  "مستوى الخطر": [
+   "متوسط — يتطلب إعادة تشغيل، وقد يتعارض مع محاكيات تعتمد على virtualization (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "صلاحيات مسؤول، وتفعيل Virtualization (VT-x/AMD-V) في BIOS/UEFI، وإعادة تشغيل (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "تصبح ميزة Microsoft-Hyper-V مفعّلة بعد إعادة التشغيل، ويظهر Hyper-V Manager وأدوات PowerShell (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All ثم إعادة تشغيل (تقدير)",
+   "est"
+  ]
+ },
+ "p14-4594": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 مع Hyper-V",
+   "doc",
+   "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints"
+  ],
+  "مستوى الخطر": [
+   "متوسط — الاسترجاع يعيد حالة القرص الافتراضي ويفقد ما بعده (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "تظهر نقطة استرجاع باسم محدد في Hyper-V Manager، ويعيد Restore-VMCheckpoint الجهاز إلى تلك الحالة (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "Remove-VMCheckpoint -VMName \"TestVM\" -Name \"قبل_التجربة\" لحذف النقطة، والرجوع لحالة سابقة يتم بـ Restore-VMCheckpoint (تقدير)",
+   "est"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/checkpoints",
+   "doc"
+  ]
+ },
+ "p17-5002": {
+  "نسخة ويندوز": [
+   "Windows 10 و11 (وحدة ScheduledTasks) (تقدير)",
+   "est"
+  ],
+  "مستوى الخطر": [
+   "متوسط — Unregister-ScheduledTask يحذف المهمة نهائياً (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "PowerShell؛ مهام النظام أو التغيير على مستوى الجهاز يحتاج مسؤول (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "جداول بالمهام غير المعطّلة وتفاصيلها، وتشغيل يدوي للمهمة، وسجل آخر تنفيذ (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName \"UserTaskCheck\" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName \"UserTaskCheck\"",
+   "doc",
+   "https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/register-scheduledtask"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/get-scheduledtask",
+   "doc"
+  ]
+ },
+ "p32-5773": {
+  "نسخة ويندوز": [
+   "Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)",
+   "doc",
+   "https://learn.microsoft.com/en-us/windows/package-manager/winget/"
+  ],
+  "مستوى الخطر": [
+   "متوسط — تثبيت برامج يغيّر النظام؛ راجع المعرّف والناشر قبل كل تثبيت (تقدير)",
+   "est"
+  ],
+  "المتطلبات": [
+   "winget مثبت، واتصال بالإنترنت، وقبول اتفاقية الحزمة (تقدير)",
+   "est"
+  ],
+  "النتيجة المتوقعة": [
+   "تنزيل الحزمة وتثبيتها وظهورها في winget list؛ بعض الحزم تطلب إعادة تشغيل (تقدير)",
+   "est"
+  ],
+  "التراجع": [
+   "winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة",
+   "doc",
+   "https://learn.microsoft.com/en-us/windows/package-manager/winget/"
+  ],
+  "المصدر": [
+   "https://learn.microsoft.com/en-us/windows/package-manager/winget/install",
+   "doc"
+  ]
+ }
+}

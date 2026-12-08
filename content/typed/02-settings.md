@@ -15,7 +15,7 @@ Windows 11
 ::: field مستوى الخطر
 🟢 آمن جداً.
 ::: field المتطلبات
-غير مذكور في المصدر
+Task Manager — مفيش صلاحيات مسؤول مطلوبة لتعطيل برنامج بدء تشغيل (تقدير)
 ::: field الخطوات
 **الآلية:** يمنع تشغيل البرامج تلقائياً مع إقلاع Windows، مما يُحرر دورات المعالج (CPU Cycles) ومساحة RAM فور تشغيل الجهاز.
 
@@ -39,11 +39,11 @@ Windows 11
 
 📚 **مرجع:** [Microsoft - Tips to improve PC performance](https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows)
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ← Disable
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+البرامج المعطّلة ما بتشتغلش تلقائياً مع الإقلاع، فيقل عدد العمليات وقت الإقلاع (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+Task Manager ← Startup apps ← اختر البرنامج ← Enable
 ::: field المصدر
 https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows
 ::: end
@@ -62,7 +62,7 @@ Windows 10، Windows 11
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+Settings — مفيش صلاحيات مسؤول (تقدير)
 ::: field الخطوات
 **الآلية:** تستمر تطبيقات UWP في إرسال الإشعارات وتحديث البيانات في الخلفية، مما يستنزف البطارية والموارد. تقييدها يوجه الموارد للتطبيقات النشطة.
 
@@ -91,9 +91,9 @@ Settings → Apps → Installed apps
 → Background apps permissions: Never
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+التطبيقات المقيدة ما بتحدّثش بياناتها ولا بتبعتش إشعارات وهي في الخلفية (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← Privacy ← Background apps ← رجّع Let apps run in the background إلى On، أو Background apps permissions إلى Always لكل تطبيق
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -108,11 +108,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — powercfg.cpl موجود في الاتنين (تقدير)
 ::: field مستوى الخطر
 🟡 آمن (لكنه يزيد استهلاك البطارية في الأجهزة المحمولة).
 ::: field المتطلبات
-غير مذكور في المصدر
+خطة High performance ممكن تكون مخفية؛ تظهر بعد Show additional plans
 ::: field الخطوات
 **الآلية:** يفضّل خطة الطاقة سلوكاً أعلى للأداء على حساب استهلاك الطاقة؛ لكنه لا يضمن تثبيت تردد المعالج أو منع خفضه بسبب الحرارة أو حدود الطاقة أو سياسة الجهاز.
 
@@ -128,11 +128,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 
 📚 **للتفصيل:** خطط الطاقة المتقدمة وخيارات الأداء والحرارة في [الفصل 5](#/c/p5) و[الفصل 28](#/c/p28). اختيار High Performance قد يزيد استهلاك الطاقة، ولا يضمن تردداً ثابتاً للمعالج في كل جهاز.
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + R ← powercfg.cpl ← Show additional plans ← High performance
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+خطة الطاقة النشطة تبقى High performance، فالاستجابة تتحسن على حساب استهلاك الكهرباء والحرارة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+powercfg.cpl ← اختر Balanced
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options
 ::: end
@@ -147,11 +147,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — نفس المسار sysdm.cpl (تقدير)
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+System Properties ← Advanced ← Performance Settings؛ التغيير على مستوى المستخدم (تقدير)
 ::: field الخطوات
 **الآلية:** يستهلك العرض المرئي (UI Rendering) جزءاً كبيراً من موارد GPU والمعالج. تعطيل الحركات التجميلية (الظلال، الانزلاق، الشفافية) فعال جداً على الأجهزة ذات المواصفات المتوسطة أو GPU مدمج.
 
@@ -171,11 +171,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 
 💡 **البديل السريع:** اختر **Adjust for best performance** ثم أعد تفعيل الخيارين المذكورين فقط.
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + R ← sysdm.cpl ← Advanced ← Performance ← Settings ← Custom
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+الحركات والظلال والشفافية تتوقف، وده بيقلل حمل GPU/CPU على الأجهزة المتوسطة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+System Properties ← Advanced ← Performance ← Settings ← اختر Let Windows choose what's best for my computer
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -190,7 +190,7 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 (2004 فأحدث) و11 — الخيار يظهر فقط لو الكرت والتعريف بيدعموه
 ::: field مستوى الخطر
 🟡 آمن (يتطلب إعادة تشغيل).
 ::: field المتطلبات
@@ -222,7 +222,7 @@ Settings → System → Display → Graphics
 ::: field النتيجة المتوقعة
 إذا لم يظهر الخيار، فلا تفرضه يدوياً عبر Registry.
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← System ← Display ← Graphics ← Change default graphics settings ← Hardware-Accelerated GPU Scheduling: Off ثم أعد التشغيل
 ::: field المصدر
 https://devblogs.microsoft.com/directx/hardware-accelerated-gpu-scheduling/
 ::: end
@@ -237,11 +237,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — الخيارات المتاحة تختلف حسب البناء (تقدير)
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+مساحة على قرص النظام، ومراجعة خيارات الحذف قبل التفعيل
 ::: field الخطوات
 **الآلية:** أداة صيانة مؤتمتة تحذف أنواعاً تختارها من الملفات المؤقتة ومحتويات سلة المحذوفات أو Downloads وفق الجدول المحدد؛ هدفها توفير مساحة، لا تسريع القرص مباشرةً. راجع خيارات الحذف قبل تفعيلها.
 
@@ -262,9 +262,9 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 Settings → System → Storage → Storage Sense: On
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+Storage Sense بيحذف الملفات المؤقتة ومحتويات السلة وDownloads حسب الجدول اللي تختاره
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← System ← Storage ← Storage Sense: Off
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -279,11 +279,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 🟡 متقدم.
 ::: field المتطلبات
-غير مذكور في المصدر
+صلاحيات مسؤول لتغيير حجم ملف الترحيل + إعادة تشغيل (تقدير)
 ::: field الخطوات
 **الآلية:** يستخدم Windows ملف الترحيل لدعم الذاكرة الملتزم بها واحتياجات تفريغ الأعطال. يُدار حجمه تلقائياً وفق استخدام النظام ومساحة القرص وإعدادات crash dump؛ لذلك لا توجد قيمة ثابتة مناسبة لكل الأجهزة.
 
@@ -308,11 +308,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 
 📚 **مرجع:** [Microsoft - تحديد حجم ملف الترحيل وفق احتياج كل نظام](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/how-to-determine-the-appropriate-page-file-size-for-64-bit-versions-of-windows)
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + R ← sysdm.cpl ← Advanced ← Performance ← Settings ← Advanced ← Virtual memory ← Change
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+ملف الترحيل بيدعم الذاكرة الملتزم بها وتفريغ الأعطال؛ الإدارة التلقائية هي الافتراضي الموصى به
 ::: field التراجع
-غير مذكور في المصدر
+System Properties ← Advanced ← Performance ← Advanced ← Virtual memory ← ✔ Automatically manage paging file size for all drives
 ::: field المصدر
 https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/how-to-determine-the-appropriate-page-file-size-for-64-bit-versions-of-windows
 ::: end
@@ -327,11 +327,11 @@ origin: الجزء الثاني: أدوات Windows المدمجة › 2.1. God 
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 آمن — إنشاء مجلد فقط
 ::: field المتطلبات
-غير مذكور في المصدر
+مجلد جديد على سطح المكتب أو أي مسار، والاسم بالـCLSID بالحرف
 ::: field الخطوات
 🟢 **الوظيفة:** مجلد خاص يجمع 200+ إعداد متقدم في مكان واحد.
 
@@ -348,9 +348,9 @@ origin: الجزء الثاني: أدوات Windows المدمجة › 2.1. God 
 GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مجلد بيفتح لوحة تحكم مطورة فيها أدوات إدارة كثيرة
 ::: field التراجع
-غير مذكور في المصدر
+احذف المجلد — مفيش تغيير على النظام
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/win32/com/clsid-key-hklm
 ::: end
@@ -365,11 +365,11 @@ origin: الجزء السابع: Group Policy Editor › 7.1. Group Policy Edito
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — gpedit.msc مش مدرج رسمياً في طبعة Home
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — قراءة وتوضيح (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+طبعة Windows بتدعم Group Policy (Pro/Enterprise/Education) أو إدارة مركزية
 ::: field الخطوات
 المحرر المحلي `gpedit.msc` غير مدرج رسمياً في Windows Home. لا تستخدم ملفات BAT/PowerShell غير رسمية لإضافة حزم Group Policy إلى Home؛ قد تكون الحزم غير مناسبة للبناء أو تغيّر مكونات النظام. استخدم Settings أو الخيارات المدعومة في طبعتك، أو اختر طبعة Windows تدعم السياسة المطلوبة وفق الترخيص.
 
@@ -377,9 +377,9 @@ origin: الجزء السابع: Group Policy Editor › 7.1. Group Policy Edito
 ::: field الأمر أو المسار
 gpedit.msc
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+توضيح إن تعديل السياسات محتاج طبعة مدعومة؛ مفيش تنفيذ في البطاقة
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — البطاقة توضيح، مفيش تغيير على النظام
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -394,11 +394,11 @@ origin: الجزء الثامن: إدارة الخدمات › 8.2. إعداد �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — الخيارات تختلف حسب الطبعة وسياسة المؤسسة
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — إعداد خصوصية قابل للعكس (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+Settings ← Privacy & security ← Diagnostics & feedback
 ::: field الخطوات
 تعطيل خدمات التشخيص أو حجب نطاقات Microsoft بملف hosts ليس طريقة موثوقة لإيقاف كل جمع بيانات، وقد يعطل وظائف أو تحديثات. استخدم **Settings → Privacy & security → Diagnostics & feedback** والإعدادات/السياسات الرسمية المناسبة لإصدار Windows والمؤسسة. اختر أقل مستوى مسموح به، مع إبقاء متطلبات التحديث والدعم، ولا تضف نطاقات إلى hosts كقائمة حظر عامة.
 
@@ -406,11 +406,11 @@ origin: الجزء الثامن: إدارة الخدمات › 8.2. إعداد �
 ::: field الأمر أو المسار
 Settings → Privacy & security → Diagnostics & feedback
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تقليل مستوى بيانات التشخيص الاختيارية مع إبقاء ما يحتاجه التحديث والدعم
 ::: field التراجع
-غير مذكور في المصدر
+رجّع مستوى Diagnostics & feedback من نفس الصفحة للقيمة السابقة
 ::: field المصدر
-https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization
+غير مذكور في المصدر
 ::: end
 
 ::: card
@@ -423,11 +423,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.2. �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — الخيارات تختلف حسب الطبعة والسياسة
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — إعداد خصوصية قابل للعكس (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+Settings ← Privacy & security ← Diagnostics & feedback
 ::: field الخطوات
 راجع **Settings → Privacy & security → Diagnostics & feedback**، وأوقف **Send optional diagnostic data** إذا لم تكن تحتاجه. قد تختلف الخيارات المتاحة حسب إصدار Windows والطبعة وسياسة المؤسسة؛ البيانات المطلوبة للتشغيل/التحديث ليست كلها قابلة للإيقاف.
 
@@ -437,11 +437,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.2. �
 ::: field الأمر أو المسار
 Settings → Privacy & security → Diagnostics & feedback
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+إيقاف إرسال البيانات التشخيصية الاختيارية مع بقاء المطلوب للتشغيل
 ::: field التراجع
-غير مذكور في المصدر
+رجّع Send optional diagnostic data إلى On من نفس الصفحة
 ::: field المصدر
-https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization
+غير مذكور في المصدر
 ::: end
 
 ::: card
@@ -454,11 +454,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.3. �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 متوسط — تعديل صلاحيات تطبيقات UWP (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell (يفضّل تشغيله كمسؤول لتعديل صلاحيات الحزم) (تقدير)
 ::: field الخطوات
 💡 الإعداد الأساسي مُغطى في الجزء التمهيدي (ت.1). هنا نتناول الفحص الشامل عبر PowerShell.
 
@@ -480,9 +480,9 @@ Write-Host "اسم الحزمة: $($pkg.PackageFullName)"
 Write-Host "عدّل إذن الخلفية من: Settings → Apps → Installed apps → $($pkg.Name) → Advanced options"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+عرض التطبيقات المثبتة وأسمائها الكاملة، وحظر إذن الخلفية لتطبيق محدد
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← Apps ← Installed apps ← Advanced options ← Background apps permissions: Always
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -497,11 +497,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+لا ينطبق — إعدادات تعريف NVIDIA على أي إصدار Windows مدعوم
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 منخفض إلى متوسط — إعدادات عرض وتعريف (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+كرت NVIDIA وتعريف مثبّت + NVIDIA Control Panel
 ::: field الخطوات
 | الإعداد | القيمة الموصى بها | السبب |
 |---------|-------------------|-------|
@@ -534,9 +534,9 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. �
 NVIDIA Control Panel ← Display ← Change resolution
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تطبيق الإعدادات على كل التطبيقات (Global) أو على لعبة محددة (Program Settings)
 ::: field التراجع
-غير مذكور في المصدر
+NVIDIA Control Panel ← Manage 3D Settings ← Restore Defaults (تقدير)
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -551,11 +551,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+لا ينطبق — إعدادات تعريف AMD على أي إصدار Windows مدعوم
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 منخفض إلى متوسط — إعدادات عرض وتعريف (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+كرت AMD وبرنامج AMD Software: Adrenalin Edition
 ::: field الخطوات
 | الإعداد | القيمة الموصى بها |
 |---------|-----------------|
@@ -576,9 +576,9 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. �
 ← Gaming ← Global Graphics
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تطبيق ملف تعريف الأداء والإعدادات المختارة على الألعاب
 ::: field التراجع
-غير مذكور في المصدر
+AMD Software ← Gaming ← Global Graphics ← Reset إلى الافتراضي (تقدير)
 ::: field المصدر
 https://www.nvidia.com/en-us/support/
 ::: end
@@ -593,11 +593,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.10. 
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+لا ينطبق — إعداد متصفح (Chrome/Edge/Firefox) على أي إصدار Windows
 ::: field مستوى الخطر
 🟡 متوسط.
 ::: field المتطلبات
-غير مذكور في المصدر
+متصفح حديث، والإعداد من صفحة إعدادات المتصفح نفسه
 ::: field الخطوات
 **الآلية:** المتصفحات تستخدم GPU لتسريع عرض الصفحات والفيديو (Hardware Acceleration). في بعض الحالات (تعريفات قديمة، تعارضات رسومية) قد يسبب هذا تعليقاً أو استهلاكاً عالياً للموارد.
 
@@ -624,9 +624,9 @@ Settings → General → Performance
 → ألغِ تحديد "Use hardware acceleration when available"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+المتصفح يعرض الصفحات بدون تسريع GPU؛ مفيد فقط عند مشاكل رسومية
 ::: field التراجع
-غير مذكور في المصدر
+رجّع Use hardware acceleration إلى On، أو فعّل Use recommended performance settings
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -641,9 +641,9 @@ origin: الجزء السادس عشر: إدارة الأقراص المتقدم
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — بعض ميزات Storage Spaces في الإصدارات المتقدمة (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 متوسط — إدارة أقراص وبيانات (تقدير)
 ::: field المتطلبات
 نسخة احتياطية أو نقطة استعادة قبل التنفيذ
 ::: field الخطوات
@@ -662,9 +662,9 @@ Storage Spaces يجمع أقراصاً فعلية في مساحة منطقية �
 ::: field الأمر أو المسار
 Control Panel → Storage Spaces → Create a new pool and storage space
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مساحة تخزين منطقية بمساحة أكبر حسب النوع (Simple/Mirror/Parity)
 ::: field التراجع
-غير مذكور في المصدر
+Control Panel ← Storage Spaces ← Delete pool بعد نقل البيانات (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/overview
 ::: end
@@ -679,11 +679,11 @@ origin: الجزء السادس عشر: إدارة الأقراص المتقدم
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 🟡 متوسط.
 ::: field المتطلبات
-غير مذكور في المصدر
+SSD + Device Manager؛ يفضّل جهاز ببطارية أو UPS
 ::: field الخطوات
 **الآلية:** Windows يملك وضع كتابة محافظ للحماية من فقدان البيانات عند انقطاع الكهرباء، لكنه يُبطئ الكتابة على SSD.
 
@@ -694,9 +694,9 @@ Device Manager ← Disk Drives ← انقر يمين على SSD ← Properties
 ← Policies ← Better Performance ← ✔ Enable write caching
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تمكين write caching يسرّع الكتابة على SSD، مع خطر فقدان بيانات غير محفوظة عند انقطاع الكهرباء
 ::: field التراجع
-غير مذكور في المصدر
+Device Manager ← Disk Drives ← SSD ← Properties ← Policies ← ألغِ Enable write caching on the device
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -711,11 +711,11 @@ ReadyBoost بيستخدم فلاشة سريعة كذاكرة مساعدة.
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — ReadyBoost موجود، لكنه مش مفيد مع SSD
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+فلاشة USB 3.0 وجهاز بـHDD أو RAM أقل من 8GB
 ::: field الخطوات
 **الآلية:** Windows يمكنه استخدام فلاشة USB كذاكرة تخزين مؤقت لتسريع HDD.
 
@@ -737,9 +737,9 @@ File Explorer ← انقر يمين على USB ← Properties ← ReadyBoost
 اختر: Use this device ← خصص 4-8GB
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+Windows بيستخدم الفلاشة ككاش لتسريع قراءة الملفات من الـHDD
 ::: field التراجع
-غير مذكور في المصدر
+Properties ← ReadyBoost ← Do not use this device
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -756,9 +756,9 @@ origin: الجزء الثامن والعشرون: إدارة الحرارة وا
 ::: field نسخة ويندوز
 Windows 11
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — قراءة فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+powercfg مدمج؛ الاستعلام ما بيحتاجش صلاحيات مسؤول (تقدير)
 ::: field الخطوات
 تؤثر خطة الطاقة في الاستجابة واستهلاك الكهرباء والحرارة. خيار الأداء الأقصى قد يزيد استهلاك الطاقة والضوضاء ولا يضمن تحسناً ملموساً؛ لا تضبط الحد الأدنى للمعالج على 100% ولا توقف ميزات توفير الطاقة كإعداد عام.
 
@@ -779,11 +779,11 @@ powercfg /getactivescheme
 powercfg /query
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+عرض الخطة النشطة وإعداداتها بدون تعديل
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — البطاقة استعلام فقط
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options
 ::: end
 
 ::: card
@@ -796,11 +796,11 @@ origin: الجزء الحادي والثلاثون: إعداد الصوت وتش
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — إعداد قابل للعكس (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+جهاز إخراج/إدخال موصول ومعرّف
 ::: field الخطوات
 افتح **Settings → System → Sound**، واختر جهاز الإخراج والإدخال الصحيحين. تحقق من مستوى الصوت، الكتم، التوصيل، ومؤشر اختبار الجهاز قبل تعديل التعريفات. عند استخدام شاشة HDMI/USB أو سماعة Bluetooth، قد يختار Windows ذلك الجهاز تلقائياً.
 
@@ -808,9 +808,9 @@ origin: الجزء الحادي والثلاثون: إعداد الصوت وتش
 ::: field الأمر أو المسار
 Settings → System → Sound
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+اختيار جهاز الصوت الافتراضي الصحيح للإخراج والإدخال
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← System ← Sound ← رجّع الجهاز السابق كافتراضي
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -825,11 +825,11 @@ origin: الجزء الحادي والثلاثون: إعداد الصوت وتش
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — الخيارات تظهر حسب التعريف
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — إعداد قابل للعكس (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+تعريف صوت يدعم المؤثرات (Equalizer/Spatial)
 ::: field الخطوات
 قد توفر بعض الأجهزة والمؤثرات خيارات مثل Equalizer أو Loudness Equalization أو Virtualization؛ وقد لا تظهر مع كل تعريف. هذه المعالجة تغيّر الصوت وقد تزيد التشويه أو التأخير، ولا تعني تحسناً موضوعياً لكل المحتوى.
 
@@ -843,9 +843,9 @@ origin: الجزء الحادي والثلاثون: إعداد الصوت وتش
 ::: field الأمر أو المسار
 Settings → Accessibility → Audio
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تطبيق أو إيقاف المؤثرات لتشخيص الفرق في الصوت
 ::: field التراجع
-غير مذكور في المصدر
+أعد تفعيل Disable all enhancements أو رجّع المؤثرات لحالتها السابقة
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -860,11 +860,11 @@ origin: الجزء الحادي والثلاثون: إعداد الصوت وتش
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — إعداد قابل للعكس (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+Sound Control Panel ← Playback ← Properties ← Advanced
 ::: field الخطوات
 افتح خصائص جهاز التشغيل من **Sound Control Panel → Playback → Properties → Advanced** إذا كانت هذه الصفحة متاحة. اختر تنسيقاً يدعمه الجهاز والتطبيق؛ 24-bit أو 96 kHz لا يضمنان جودة مسموعة أعلى، وقد يسبب اختلاف التنسيقات إعادة أخذ عينات أو مشكلات توافق.
 
@@ -872,9 +872,9 @@ origin: الجزء الحادي والثلاثون: إعداد الصوت وتش
 ::: field الأمر أو المسار
 Control Panel → Playback → Properties → Advanced
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تثبيت تنسيق التشغيل والسماح أو المنع للوضع الحصري (Exclusive mode)
 ::: field التراجع
-غير مذكور في المصدر
+رجّع التنسيق الافتراضي وأعد تفعيل Allow applications to take exclusive control of this device
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -889,11 +889,11 @@ origin: الجزء التاسع: تحسين الشبكات › 9.2. إعدادا
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 متوسط — إعدادات شبكة قد تقطع الاتصال مؤقتاً (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+تعريف الشبكة + Device Manager؛ بعض الخيارات تحتاج صلاحيات مسؤول (تقدير)
 ::: field الخطوات
 | الإعداد | القيمة | السبب |
 |---------|--------|-------|
@@ -905,9 +905,9 @@ origin: الجزء التاسع: تحسين الشبكات › 9.2. إعدادا
 ::: field الأمر أو المسار
 Device Manager → Network Adapters → [كرتك] → Properties → Advanced
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تغيير سلوك كرت الشبكة حسب القيم المختارة (التجوال، القدرة، إلخ)
 ::: field التراجع
-غير مذكور في المصدر
+Device Manager ← Network Adapters ← Properties ← Advanced ← Restore Defaults أو رجّع كل خيار لقيمته (تقدير)
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -922,11 +922,11 @@ origin: الجزء التاسع: تحسين الشبكات › 9.4. تحسين �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — المسار تحت Advanced network settings في Win11
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+صلاحيات مسؤول لتعديل خصائص المحول (تقدير)
 ::: field الخطوات
 **الآلية:** DNS يترجم اسم النطاق إلى عنوان IP. تغيير المحلّل قد يؤثر في زمن حل الاسم والخصوصية والتصفية، لكنه لا يقلل عادةً زمن Ping بعد بدء الاتصال ولا يضمن تسريع التصفح؛ أداء المحلّلات يختلف حسب موقعك وشبكتك.
 
@@ -948,9 +948,9 @@ Settings → Network & Internet → Advanced network settings
 → Use the following DNS server addresses
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+الجهاز بيستخدم محلل DNS المختار؛ التأثير في زمن حل الأسماء فقط
 ::: field التراجع
-غير مذكور في المصدر
+IPv4 Properties ← Obtain DNS server address automatically
 ::: field المصدر
 https://1.1.1.1/dns/
 ::: end
@@ -965,11 +965,11 @@ origin: الجزء التاسع: تحسين الشبكات › 9.5. تعطيل �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 🟢 آمن (إذا لم تشارك ملفات على شبكة محلية).
 ::: field المتطلبات
-غير مذكور في المصدر
+مافيش مشاركة ملفات أو طابعات ولا Remote Desktop داخلي
 ::: field الخطوات
 **الآلية:** تُبقي Windows يستمع على منافذ الشبكة لطلبات المشاركة، مما يستهلك موارد طفيفة ويفتح سطحاً هجومياً.
 
@@ -989,9 +989,9 @@ Network adapter → Properties
   ❌ Link-Layer Topology Discovery Responder
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+عدد الخدمات اللي بتستمع على الشبكة يقل، فيقل السطح الهجومي
 ::: field التراجع
-غير مذكور في المصدر
+أعد تحديد File and Printer Sharing for Microsoft Networks وClient for Microsoft Networks في خصائص المحول
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1006,11 +1006,11 @@ BitLocker بيشفّر القرص، ولو مفيش شريحة أمان ممكن
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10/11 Pro وEnterprise — gpedit مش في Home (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 متوسط — تشفير قرص؛ فقدان مفتاح الاسترداد يعني فقدان البيانات (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+طبعة فيها Group Policy + كلمة مرور أو فلاش USB عند الإقلاع
 ::: field الخطوات
 **الإعداد:** Require additional authentication at startup → Enabled → Allow BitLocker without a compatible TPM
 
@@ -1020,9 +1020,9 @@ BitLocker بيشفّر القرص، ولو مفيش شريحة أمان ممكن
 ::: field الأمر أو المسار
 GPEdit → Administrative Templates → Windows Components → BitLocker Drive Encryption → Operating System Drives
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+BitLocker يشتغل على جهاز بدون TPM مع مصادقة إضافية عند الإقلاع
 ::: field التراجع
-غير مذكور في المصدر
+رجّع السياسة إلى Not Configured، وفكّ التشفير قبل تعطيل BitLocker (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview
 ::: end
@@ -1037,11 +1037,11 @@ origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.3
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 (2004 فأحدث) و11 مع WSL2 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 متوسط — حدود غير مناسبة تعطّل عمليات Linux (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+WSL2 مثبت + ملف %UserProfile%\.wslconfig
 ::: field الخطوات
 **تحديد سقف موارد WSL2 اختيارياً** — أنشئ ملف `.wslconfig` في مجلد المستخدم `%UserProfile%` فقط إذا كان حمل WSL يسبب ضغطاً ملحوظاً على Windows:
 
@@ -1059,9 +1059,9 @@ processors=4
 swap=2GB
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+حدود موارد VM الـWSL2 (ذاكرة/معالجات/swap) بدل الاستهلاك غير المحدود
 ::: field التراجع
-غير مذكور في المصدر
+احذف ملف .wslconfig أو امسح الأسطر، ثم wsl --shutdown (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/wsl/wsl-config
 ::: end
@@ -1076,11 +1076,11 @@ origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10/11 Pro وEnterprise وEducation (Hyper-V) (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 متوسط — إنشاء VM بياكل مساحة وموارد (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+Hyper-V مفعّل + ISO مرخّص + مساحة كافية + vSwitch موجود
 ::: field الخطوات
 ⚠️ يتطلب المثال ISO نظام تشغيل مرخصاً ومتوافقاً، ومساحة كافية. حدّد مساراً محلياً مناسباً؛ لا تضع ملفات VM داخل مجلد مزامن سحابياً. تأكد من وجود Hyper-V switch مناسب قبل الإنشاء.
 
@@ -1106,9 +1106,9 @@ Set-VMFirmware -VMName 'TestVM' -FirstBootDevice $dvd
 Start-VM -Name 'TestVM'
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+جهاز افتراضي Generation 2 بذاكرة 4GB وقرص VHD جديد
 ::: field التراجع
-غير مذكور في المصدر
+Remove-VM -Name 'TestVM' ثم احذف ملفات الـVHD (تقدير)
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1123,7 +1123,7 @@ origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار �
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10/11 Pro مع Hyper-V (تقدير)
 ::: field مستوى الخطر
 منخفض — قراءة فقط بلا تغيير
 ::: field المتطلبات
@@ -1139,9 +1139,9 @@ origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار �
 Set-VM -VMName 'TestVM' -EnhancedSessionTransportType HvSocket
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+نقل الجلسة عبر HvSocket مع اختيار الموارد المحلية المشاركة من VMConnect
 ::: field التراجع
-غير مذكور في المصدر
+Set-VM -VMName 'TestVM' -EnhancedSessionTransportType Auto، أو عطّل Enhanced Session Mode (تقدير)
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1158,7 +1158,7 @@ origin: الجزء الخامس عشر: Windows Sandbox › 15.1. التفعيل
 ::: field نسخة ويندوز
 Windows 10
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟢 منخفض — ميزة معزولة وقابلة للإيقاف (تقدير)
 ::: field المتطلبات
 🔴 Windows 10/11 Pro أو Enterprise | تفعيل Virtualization في BIOS
 ::: field الخطوات
@@ -1170,9 +1170,9 @@ Windows 10
 Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientVM"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+ميزة Containers-DisposableClientVM مفعّلة وWindows Sandbox متاح من قائمة Start
 ::: field التراجع
-غير مذكور في المصدر
+Disable-WindowsOptionalFeature -Online -FeatureName 'Containers-DisposableClientVM' أو ألغِ التحديد من Windows features
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview
 ::: end
@@ -1187,11 +1187,11 @@ origin: الجزء الخامس عشر: Windows Sandbox › 15.2. إعداد San
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10/11 Pro وEnterprise وEducation (تقدير)
 ::: field مستوى الخطر
 منخفض — قراءة فقط بلا تغيير
 ::: field المتطلبات
-غير مذكور في المصدر
+Windows Sandbox مفعّل + ملف .wsb
 ::: field الخطوات
 ملفات `.wsb` قد تفعّل الشبكة وGPU وتشارك مجلدات المضيف أو تشغّل أوامر عند البدء. لفتح ملف غير موثوق، لا تشارك مجلدات حساسة ولا تشغّل `LogonCommand`، وعطّل الشبكة وvGPU ما لم تكن تحتاجهما.
 
@@ -1207,9 +1207,9 @@ origin: الجزء الخامس عشر: Windows Sandbox › 15.2. إعداد San
 </Configuration>
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تشغيل Sandbox بدون شبكة وبدون vGPU وبحد ذاكرة 4GB
 ::: field التراجع
-غير مذكور في المصدر
+اقفل الـSandbox — الإعدادات في ملف .wsb ومش بتتغير على المضيف
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1224,11 +1224,11 @@ origin: الجزء السادس والعشرون: ميزات Windows 11 المت
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 11 (بس) — وغالباً متاح على تثبيت نظيف (تقدير)
 ::: field مستوى الخطر
 🟡 ميزة حماية ضد التطبيقات غير الموثوقة أو الضارة؛ إيقافها يقلل طبقة حماية، ولا يُعد تحسين أداء عاماً.
 ::: field المتطلبات
-غير مذكور في المصدر
+Windows 11 بحالة تثبيت نظيفة؛ الخيار مش متاح دايماً بعدين (تقدير)
 ::: field الخطوات
 **الآلية:** تستخدم سمعة التطبيق والتوقيع وخدمة الحماية لتقرير السماح أو الحظر؛ قد تمنع تطبيقاً غير موقّع حتى لو كان مقصوداً.
 
@@ -1236,11 +1236,11 @@ origin: الجزء السادس والعشرون: ميزات Windows 11 المت
 
 📚 **مرجع:** [Microsoft Support — Smart App Control FAQ](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Windows Security ← App & browser control ← Smart App Control
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+Windows بيحظر التطبيقات غير الموثوقة حسب السمعة والتوقيع
 ::: field التراجع
-غير مذكور في المصدر
+Windows Security ← App & browser control ← Smart App Control ← Off — والرجوع لـOn مش مضمون بدون إعادة تثبيت
 ::: field المصدر
 https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
 ::: end
@@ -1255,11 +1255,11 @@ Recall بياخد لقطات من شاشتك كل فترة ويحفظها على
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+أجهزة Copilot+ فقط (Windows 11)
 ::: field مستوى الخطر
 🟡 يعتمد على قرار المستخدم وإعدادات الخصوصية؛ لا يعمل حفظ اللقطات تلقائياً دون اختيار/تفعيل على الأجهزة المؤهلة.
 ::: field المتطلبات
-غير مذكور في المصدر
+جهاز Copilot+ مؤهل + Windows Hello
 ::: field الخطوات
 **الآلية:** على أجهزة Copilot+ المؤهلة، يمكن لـRecall حفظ لقطات دورية محلياً لمساعدتك على البحث عن محتوى سابق. اللقطات مشفرة ومحمية بحساب Windows Hello، ويمكن ضبط التطبيقات والمواقع واستبعادها وإيقاف الحفظ أو حذفه.
 
@@ -1269,11 +1269,11 @@ Recall بياخد لقطات من شاشتك كل فترة ويحفظها على
 ::: field الأمر أو المسار
 Settings → Privacy & Security → Recall & snapshots
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+حفظ لقطات دورية مشفّرة محلياً للبحث في المحتوى السابق
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← Privacy & Security ← Recall & snapshots ← إيقاف الحفظ وحذف اللقطات
 ::: field المصدر
-https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall
+غير مذكور في المصدر
 ::: end
 
 ::: card
@@ -1290,7 +1290,7 @@ Windows 11
 ::: field مستوى الخطر
 🟡 متوسط — لا تُغيّر إلا إذا فهمت التأثير.
 ::: field المتطلبات
-غير مذكور في المصدر
+TPM موجود ومفعّل من UEFI/BIOS + صلاحيات مسؤول
 ::: field الخطوات
 **الآلية:** TPM 2.0 يخزن مفاتيح وبيانات أمان ويشارك في الإقلاع الموثوق وميزات مثل BitLocker وWindows Hello. لا يُعد تعطيله تحسين أداء عاماً؛ عالج مشكلة TPM المحددة قبل التفكير في مسح الشريحة.
 
@@ -1328,9 +1328,9 @@ manage-bde -protectors -get C:
 Initialize-Tpm -AllowClear -AllowPhysicalPresence
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+عرض حالة TPM (Present/Ready/Enabled/Owned) بدون تغيير
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — البطاقة فحص؛ مسح TPM إجراء استرداد مش قابل للتراجع
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/tpm-fundamentals
 ::: end
@@ -1381,9 +1381,9 @@ Settings → System → Display → HDR → Calibrate your display for HDR
 → أو ابحث عن "Windows HD Color Settings"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+توسيع السطوع والألوان لألعاب SDR متوافقة عند عرضها على شاشة HDR
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← System ← Display ← HDR ← Auto HDR: Off
 ::: field المصدر
 https://support.microsoft.com/en-us/windows/hardware/display-graphics/use-auto-hdr-for-better-gaming-in-windows
 ::: end
@@ -1398,11 +1398,11 @@ origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 11 — Quick Settings وWin + A
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+Settings — مفيش صلاحيات مسؤول (تقدير)
 ::: field الخطوات
 **Quick Settings (تتوفر التفاصيل بحسب البناء):**
 
@@ -1424,9 +1424,9 @@ Win + Tab → New Desktop
 → Win + Ctrl + ← / → للتنقل
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+ترتيب أزرار Quick Settings وتخصيص عناصر شريط المهام وأسطح المكتب الافتراضية
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← Personalization ← Taskbar ← رجّع العناصر، وأعد ترتيب أزرار Quick Settings يدوياً (تقدير)
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1441,19 +1441,19 @@ origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 11 — خيار Widgets في شريط المهام
 ::: field مستوى الخطر
 🟢 إعداد واجهة قابل للعكس؛ لا تفترض أنه يحقق تحسناً ملموساً في الأداء.
 ::: field المتطلبات
-غير مذكور في المصدر
+Settings — مفيش صلاحيات مسؤول (تقدير)
 ::: field الخطوات
 لإخفاء زر Widgets استخدم **Settings → Personalization → Taskbar → Widgets: Off** إذا ظهر الخيار. هذا يغيّر ظهور العنصر ولا يثبت أن جميع مكوناته أزيلت أو أن مقداراً محدداً من RAM/CPU سيُحرر. تجنب إزالة حزمة Web Experience Host أو تغيير سياسة Registry كحل عام؛ قد تتأثر وظائف تعتمد عليها وقد تختلف الإعدادات بحسب الإصدار والمؤسسة.
 ::: field الأمر أو المسار
 Settings → Personalization → Taskbar → Widgets: Off
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+زر Widgets يختفي من شريط المهام (من غير إزالة الحزمة)
 ::: field التراجع
-غير مذكور في المصدر
+Settings ← Personalization ← Taskbar ← Widgets: On
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1468,11 +1468,11 @@ origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 11 — ضغط 7z/TAR من 24H2 فأحدث
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+Windows 11 24H2 فأحدث لصيغ 7z/TAR
 ::: field الخطوات
 **Title Bar Shake (Aero Shake):**
 
@@ -1498,9 +1498,9 @@ File Explorer → انقر بزر الأيمن على أي ملف/مجلد
 → Compress to → ZIP / 7z / TAR (جديد في 24H2)
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+ضغط الملفات بصيغ ZIP/7z/TAR من قائمة سياق File Explorer
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — الضغط بينتج ملف جديد؛ امسحه لو مش محتاجه (تقدير)
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1515,11 +1515,11 @@ origin: الجزء السابع عشر: Task Scheduler — أتمتة المها
 ::: field القسم
 2. الإعدادات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+🟡 متوسط — مهمة مجدولة بتنفّذ سكربت تلقائياً (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell + مسار محمي للسكربت + اختبار السكربت يدوياً قبل الجدولة
 ::: field الخطوات
 أنشئ المهمة بعد اختبار السكربت يدوياً، واستخدم مساراً محمياً لا يستطيع مستخدم آخر استبدال ملفه. لا تشغّل مهام مجهولة مخفية أو بصلاحية Highest لمجرد أن الجدولة تتطلبها.
 
@@ -1540,9 +1540,9 @@ Register-ScheduledTask -TaskName 'UserTaskCheck' -Action $action -Trigger $trigg
     -Description 'مهمة اختبار غير مدمّرة لحساب المستخدم الحالي'
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مهمة مجدولة بتشغّل السكربت تحت حساب محدود الصلاحيات
 ::: field التراجع
-غير مذكور في المصدر
+Unregister-ScheduledTask -TaskName '<اسم المهمة>' أو احذفها من Task Scheduler
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/
 ::: end

@@ -1,54 +1,55 @@
 {
  "cards": 419,
  "buckets": {
-  "na": 356,
-  "unk": 1203,
-  "text": 148,
+  "na": 653,
+  "unk": 314,
+  "text": 322,
+  "est": 349,
   "type": 296,
-  "doc": 26
+  "doc": 95
  },
  "fields_total": 3771,
  "by_section": {
   "concepts": {
    "cards": 67,
-   "filled": 33,
-   "markers": 405,
+   "filled": 45,
+   "markers": 393,
    "empty": 0
   },
   "settings": {
    "cards": 39,
-   "filled": 33,
-   "markers": 188,
+   "filled": 192,
+   "markers": 29,
    "empty": 0
   },
   "commands": {
    "cards": 119,
-   "filled": 39,
-   "markers": 176,
+   "filled": 199,
+   "markers": 16,
    "empty": 0
   },
   "services": {
    "cards": 4,
-   "filled": 2,
-   "markers": 11,
+   "filled": 13,
+   "markers": 0,
    "empty": 0
   },
   "registry": {
    "cards": 13,
-   "filled": 4,
-   "markers": 76,
+   "filled": 76,
+   "markers": 4,
    "empty": 0
   },
   "shortcuts": {
    "cards": 18,
-   "filled": 5,
-   "markers": 67,
+   "filled": 52,
+   "markers": 20,
    "empty": 0
   },
   "apps": {
    "cards": 48,
-   "filled": 5,
-   "markers": 329,
+   "filled": 20,
+   "markers": 314,
    "empty": 0
   },
   "oss": {
@@ -59,20 +60,20 @@
   },
   "web": {
    "cards": 49,
-   "filled": 24,
-   "markers": 106,
+   "filled": 25,
+   "markers": 105,
    "empty": 0
   },
   "scripts": {
    "cards": 9,
-   "filled": 6,
-   "markers": 43,
+   "filled": 44,
+   "markers": 5,
    "empty": 0
   },
   "repair": {
    "cards": 19,
-   "filled": 18,
-   "markers": 103,
+   "filled": 95,
+   "markers": 26,
    "empty": 0
   },
   "refs": {
@@ -84,9 +85,16 @@
  },
  "simple_missing": [],
  "doc_verified_cards": [
+  "intro-328",
+  "intro-360",
   "m13-4501",
+  "m13-4522",
+  "p10-3505",
+  "p13-4379",
   "p13-4409",
   "p13-4446",
+  "p13-4466",
+  "p14-4554",
   "p14-4594",
   "p16-2398",
   "p16-2474",
@@ -95,17 +103,53 @@
   "p18-3970",
   "p19-4019",
   "p23-5031",
+  "p23-5041",
+  "p23-5046",
+  "p23-5058",
   "p23-5080",
+  "p23-5108",
   "p24-730",
   "p27-3404",
   "p27-3437",
+  "p28-2792",
+  "p28-2816",
+  "p3-812",
   "p3-842",
   "p3-855",
   "p30-5211",
   "p30-5228",
+  "p30-5242",
   "p32-5742",
   "p32-5773",
+  "p34-7050",
+  "p34-7069",
+  "p34-7081",
+  "p34-7091",
+  "p34-7100",
+  "p34-7109",
+  "p34-7136",
+  "p34-7149",
+  "p34-7199",
+  "p34-7206",
+  "p34-7240",
+  "p34-7250",
+  "p34-7261",
+  "p34-7280",
+  "p34-7297",
+  "p34-7312",
+  "p34-7330",
+  "p4-1141",
   "p4-1183",
-  "p6-2172"
+  "p5-1953",
+  "p5-2004",
+  "p6-2118",
+  "p6-2129",
+  "p6-2147",
+  "p6-2172",
+  "p6-2176",
+  "p6-2180",
+  "p6-2190",
+  "p8-1329",
+  "p9-3033"
  ]
 }

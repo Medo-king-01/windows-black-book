@@ -1,0 +1,73 @@
+{
+ "p28-2816": {
+  "نسخة ويندوز": ["Windows 10 و11", "est"],
+  "مستوى الخطر": ["منخفض — قراءة فقط (تقدير)", "est"],
+  "المتطلبات": ["CMD عادي؛ بعض أوامر powercfg تحتاج مسؤول (تقدير)", "est"],
+  "النتيجة المتوقعة": ["قائمة الأجهزة المسموح لها بالإيقاظ، وسبب آخر استيقاظ، وقراءة حرارية إن دعمها العتاد (تقدير)", "est"],
+  "التراجع": ["لا ينطبق — قراءة فقط", "na"],
+  "المصدر": ["https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options", "doc"]
+ },
+ "p28-2838": {
+  "نسخة ويندوز": ["Windows 7 و10 و11 (تقدير)", "est"],
+  "النتيجة المتوقعة": ["قائمة بأسماء الأجهزة التي تستطيع إيقاظ الجهاز (wake_armed)، وتفاصيل آخر استيقاظ (lastwake) (تقدير)", "est"]
+ },
+ "p28-2854": {
+  "نسخة ويندوز": ["Windows 10 و11 (تقدير)", "est"],
+  "النتيجة المتوقعة": ["اسم كل منطقة ACPI حرارية ودرجة حرارتها بالسيلسيوس؛ أو نتيجة فارغة إذا لم يعرّضها العتاد (تقدير)", "est"]
+ },
+ "p9-2936": {
+  "نسخة ويندوز": ["Windows 10 و11", "est"],
+  "مستوى الخطر": ["متوسط — يغيّر إعدادات TCP على مستوى النظام (تقدير)", "est"],
+  "النتيجة المتوقعة": ["رسالة Ok. بعد كل أمر، ويعرض netsh int tcp show global القيم الجديدة (تقدير)", "est"],
+  "التراجع": ["أعد كل خيار إلى قيمته المسجلة من show global، أو netsh int tcp reset لإعادة الافتراضيات العامة (وليس تراجعاً دقيقاً) (تقدير)", "est"],
+  "المصدر": ["https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh", "doc"]
+ },
+ "p9-3064": {
+  "نسخة ويندوز": ["Windows 10 و11", "est"],
+  "مستوى الخطر": ["منخفض — قراءة فقط (تقدير)", "est"],
+  "المتطلبات": ["CMD عادي؛ أوامر show لا تحتاج مسؤول (تقدير)", "est"],
+  "النتيجة المتوقعة": ["قائمة بقيم TCP العامة (Auto-Tuning، RSS، RSC، ECN) وحالة heuristics (تقدير)", "est"],
+  "المصدر": ["https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh", "doc"]
+ },
+ "p27-3404": {
+  "نسخة ويندوز": ["Windows 10 و11", "est"],
+  "المتطلبات": ["PowerShell لأمر Get-NetTCPSetting؛ قراءة فقط (تقدير)", "est"],
+  "النتيجة المتوقعة": ["جدول بإعدادات TCP لكل قالب (Internet، Datacenter) وخصائص الإعدادات الحالية (تقدير)", "est"],
+  "التراجع": ["لا ينطبق — قراءة فقط", "na"],
+  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-nettcpsetting", "doc"]
+ },
+ "p10-3505": {
+  "نسخة ويندوز": ["Windows 10 و11 (وخادم Windows Server 2012 وأحدث) (تقدير)", "est"],
+  "مستوى الخطر": ["متوسط إلى عالٍ — إزالة SMBv1 قد تمنع أجهزة أو تطبيقات قديمة من الاتصال (تقدير)", "est"],
+  "المتطلبات": ["PowerShell كمسؤول، والتحقق أولاً من الأجهزة والتطبيقات القديمة التي تعتمد على SMBv1", "doc", "https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3"],
+  "الأمر أو المسار": ["```powershell\nGet-SmbServerConfiguration | Select EnableSMB1Protocol\nDisable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol\nSet-SmbServerConfiguration -EnableSMB1Protocol $false\n```", "doc", "https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3"],
+  "النتيجة المتوقعة": ["يظهر EnableSMB1Protocol = False بعد التعطيل، ولا يعود الخادم يقبل اتصالات SMBv1 (تقدير)", "est"],
+  "التراجع": ["Enable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol (مع إعادة تشغيل) أو Set-SmbServerConfiguration -EnableSMB1Protocol $true", "doc", "https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3"],
+  "المصدر": ["https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3", "doc"]
+ },
+ "p18-3932": {
+  "نسخة ويندوز": ["Windows 10 و11", "est"],
+  "مستوى الخطر": ["متوسط — قاعدة سماح تفتح منفذاً، وقاعدة حظر قد تقطع اتصال تطبيق (تقدير)", "est"],
+  "المتطلبات": ["PowerShell كمسؤول (وحدة NetSecurity) (تقدير)", "est"],
+  "النتيجة المتوقعة": ["تظهر القاعدة في Windows Defender Firewall → Advanced settings وتُطبع تفاصيلها بعد الإنشاء (تقدير)", "est"],
+  "التراجع": ["Remove-NetFirewallRule -DisplayName \"Allow HTTP 8080\" (أو اسم القاعدة التي أنشأتها)", "src"],
+  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/netsecurity/new-netfirewallrule", "doc"]
+ },
+ "p18-3970": {
+  "نسخة ويندوز": ["Windows 10 و11", "est"],
+  "مستوى الخطر": ["منخفض — عرض وتصدير فقط (تقدير)", "est"],
+  "المتطلبات": ["PowerShell كمسؤول لتصدير القواعد بـ netsh advfirewall export (تقدير)", "est"],
+  "الخطوات": ["شغّل الأوامر في PowerShell: اعرض القواعد الواردة النشطة، ثم قواعد تطبيق معين، ثم صدّر نسخة .wfw إلى سطح المكتب.\n\nلا تشغّل أمر الاستيراد إلا لاستعادة ملف تعرف مصدره وتأكدت من ملاءمته.", "src"],
+  "النتيجة المتوقعة": ["جداول بالقواعد (الاسم، الإجراء، الملف الشخصي) وملف firewall_backup.wfw في مجلد المستخدم (تقدير)", "est"],
+  "التراجع": ["لا ينطبق — التصدير لا يغيّر القواعد؛ الاستيراد هو الذي يغيّرها", "na"],
+  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/netsecurity/get-netfirewallrule", "doc"]
+ },
+ "p19-4019": {
+  "نسخة ويندوز": ["Windows 10 و11", "est"],
+  "مستوى الخطر": ["منخفض — قراءة وتصدير سجلات (تقدير)", "est"],
+  "المتطلبات": ["PowerShell كمسؤول لقراءة سجل Security، وإلا فقد تظهر أخطاء وصول (تقدير)", "est"],
+  "النتيجة المتوقعة": ["قائمة أحداث 4625 (فشل دخول) و4698 (مهمة جديدة) بوقتها ورسالتها، وملف Security_Export.evtx في مجلد EventExports (تقدير)", "est"],
+  "التراجع": ["لا ينطبق — قراءة فقط؛ احذف ملفات التصدير إن لم تحتجها", "na"],
+  "المصدر": ["https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent", "doc"]
+ }
+}

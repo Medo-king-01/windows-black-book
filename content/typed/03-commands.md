@@ -11,9 +11,9 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows Vista و7 و8 حسب نطاق صفحة الأمر الرسمية، ويعمل أيضاً في Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — أمر قياس للقراءة، لا يغيّر إعدادات (تقدير)
 ::: field المتطلبات
 صلاحيات المسؤول (Administrator)
 ::: field الخطوات
@@ -37,11 +37,11 @@ winsat results
 C:\Windows\Performance\WinSAT\DataStore\
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تقرير XML لكل اختبار داخل C:\Windows\Performance\WinSAT\DataStore، وwinsat results يعرض ملخص النتائج
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قياس للقراءة فقط، لا تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/cc770542(v=ws.11)
 ::: end
 
 ::: card
@@ -54,11 +54,11 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — قراءة فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+مدير المهام: لا شيء. CrystalDiskMark: تنزيل من الموقع الرسمي وتشغيله كمسؤول لبعض الاختبارات (تقدير)
 ::: field الخطوات
 **الطريقة السريعة (Task Manager):**
 
@@ -73,9 +73,9 @@ Ctrl + Shift + Esc → Performance → Disk
 → لاحظ: Active time % / Read / Write speeds
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+نسب Active time وسرعات القراءة/الكتابة الحالية في Performance، وأرقام MB/s للتسلسلي والعشوائي في CrystalDiskMark (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قياس للقراءة فقط
 ::: field المصدر
 https://crystalmark.info/en/software/crystaldiskmark/
 ::: end
@@ -90,13 +90,15 @@ origin: الجزء التمهيدي: إعدادات Windows المدمجة — �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — قراءة فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell لقراءة LastBootUpTime، أو صلاحية قراءة سجل النظام في Event Viewer (تقدير)
 ::: field الخطوات
-غير مذكور في المصدر
+شغّل أمر PowerShell في نافذة عادية (لا يحتاج مسؤول) واقرأ الفرق الزمني الناتج عن آخر إقلاع.
+
+للمقارنة من Event Viewer: افتح Windows Logs → System وابحث عن Event ID 6013 (وقت تشغيل النظام).
 ::: field الأمر أو المسار
 ```powershell
 # عرض وقت آخر إقلاع بالثواني
@@ -110,11 +112,11 @@ Event Viewer → Windows Logs → System
 → ابحث عن Event ID: 6013 (وقت التشغيل)
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+قيمة TimeSpan لزمن التشغيل منذ آخر إقلاع؛ والحدث 6013 يعرض عدد ثواني التشغيل (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط، لا تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/get-ciminstance
 ::: end
 
 ::: card
@@ -127,9 +129,9 @@ origin: الجزء الأول: الأساسيات التقنية › 1.2. Hybrid
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — إغلاق فوري دون مهلة؛ احفظ عملك أولاً (تقدير)
 ::: field المتطلبات
 صلاحيات المسؤول (Administrator)
 ::: field الخطوات
@@ -145,9 +147,9 @@ origin: الجزء الأول: الأساسيات التقنية › 1.2. Hybrid
 shutdown /s /t 0
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يبدأ إيقاف التشغيل فوراً (مهلة 0 ثانية) وتُغلق كل التطبيقات (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — لا تراجع عن إغلاق الجهاز
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/win32/power/system-power-states
 ::: end
@@ -388,9 +390,9 @@ origin: الجزء الثالث: CMD المتقدم › 3.1. أوامر CMD ال
 ::: field نسخة ويندوز
 Windows 10
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — الأمثلة المعروضة استعلامات قراءة فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD عادي للاستعلامات؛ الأداة مهجورة رسمياً وقد لا تكون موجودة في تثبيت Windows 11 حديث
 ::: field الخطوات
 ⚠️ **ملاحظة:** تم إهمال هذه الأداة رسمياً في Windows 10/11. استخدم PowerShell بدلاً منها للمهام الجديدة. الأوامر التالية مُدرجة للتوافق مع الأنظمة القديمة فقط.
 
@@ -415,9 +417,9 @@ wmic bios get serialnumber
 wmic baseboard get product,Manufacturer,version,serialnumber
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يظهر الرقم التسلسلي للوحة الأم/BIOS أو بيانات اللوحة كنص في نافذة CMD (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — استعلام قراءة فقط
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/win32/wmisdk/wmic
 ::: end
@@ -432,11 +434,11 @@ origin: الجزء الثالث: CMD المتقدم › 3.1. أوامر CMD ال
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 تحذير — قد يسبب مشاكل
 ::: field المتطلبات
-غير مذكور في المصدر
+صلاحيات المسؤول (Administrator) ومساحة حرة كافية على القرص المستهدف (تقدير)
 ::: field الخطوات
 ⚠️ **تحذير:** هذا الأمر يستغرق ساعات طويلة ويمنع استعادة البيانات نهائيًا.
 
@@ -450,9 +452,9 @@ origin: الجزء الثالث: CMD المتقدم › 3.1. أوامر CMD ال
 cipher /w:C:
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يمسح المساحة الفارغة على القرص بكتابة بيانات فوقها، ويستغرق وقتاً طويلاً بحسب حجم القرص (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — البيانات الممسوحة لا تُستعاد
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cipher
 ::: end
@@ -467,11 +469,11 @@ origin: الجزء الثالث: CMD المتقدم › 3.1. أوامر CMD ال
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — قراءة فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD عادي؛ الكتابة إلى جذر C: قد تحتاج مسؤول، ويمكن استخدام مسار في مجلد المستخدم (تقدير)
 ::: field الخطوات
 **تقرير كامل عن التعريفات:**
 
@@ -487,9 +489,9 @@ driverquery /v | findstr "False"
 driverquery /v /fo list > C:\drivers_report.txt
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+ملف C:\drivers_report.txt يحتوي قائمة التعريفات مع الحالة والتاريخ ومسار كل ملف (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط؛ احذف ملف التقرير إن أردت
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/driverquery
 ::: end
@@ -504,9 +506,9 @@ origin: الجزء الثالث: CMD المتقدم › 3.2. إدارة الصل
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — يغيّر مالك الملف، و/a يمنح الملكية لمجموعة Administrators (تقدير)
 ::: field المتطلبات
 صلاحيات المسؤول (Administrator)
 ::: field الخطوات
@@ -516,9 +518,9 @@ origin: الجزء الثالث: CMD المتقدم › 3.2. إدارة الصل
 takeown /f "C:\Windows\System32\example.exe" /a
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+رسالة نجاح لكل ملف أو مجلد، ويصبح Administrators مالك الكائن مع /a (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+سجّل المالك الأصلي من Security → Advanced قبل التنفيذ وأعده يدوياً؛ لا يوجد أمر تراجع مضمون (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/takeown
 ::: end
@@ -533,11 +535,11 @@ origin: الجزء الثالث: CMD المتقدم › 3.2. إدارة الصل
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — يمنح صلاحية كاملة (F) على الملف (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+صلاحيات المسؤول لتعديل ACL ملفات داخل System32 (تقدير)
 ::: field الخطوات
 💡 **للتراجع:** `icacls "..." /reset`
 
@@ -547,9 +549,9 @@ origin: الجزء الثالث: CMD المتقدم › 3.2. إدارة الصل
 icacls "C:\Windows\System32\example.exe" /grant Administrators:F
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+رسالة processed file، ويصبح للمجموعة حق Full control على الملف (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+icacls "C:\Windows\System32\example.exe" /reset لإعادة الوراثة من المجلد الأب
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/icacls
 ::: end
@@ -564,11 +566,11 @@ origin: الجزء الثالث: CMD المتقدم › 3.3. شبكات CMD ال
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — أوامر reset تعيد ضبط مكدس الشبكة وتتطلب إعادة تشغيل (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD كمسؤول لأوامر reset ولعرض كلمة سر الشبكة (تقدير)
 ::: field الخطوات
 **عرض كلمة مرور شبكة Wi-Fi محفوظة (لشبكتك/جهازك فقط):**
 
@@ -592,9 +594,9 @@ netsh winsock reset
 ipconfig /flushdns
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يظهر Key Content لكلمة سر الشبكة؛ وأوامر reset تسجّل إعادة تعيين الإعدادات وتطلب إعادة التشغيل (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا تراجع تلقائي: سجّل IP/DNS الثابت وإعدادات VPN قبل التنفيذ وأعدها بعد إعادة التشغيل (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/networking/technologies/netsh/netsh
 ::: end
@@ -609,7 +611,7 @@ origin: الجزء الثالث: CMD المتقدم › أوامر CLI إضاف�
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (robocopy مدمج من Vista) (تقدير)
 ::: field مستوى الخطر
 منخفضة مع `/L`
 ::: field المتطلبات
@@ -1051,11 +1053,11 @@ origin: الجزء الرابع: PowerShell المتقدم › 4.1. تجاوز �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (PowerShell 5.1 و7) (تقدير)
 ::: field مستوى الخطر
 تحذير — قد يسبب مشاكل
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell؛ تغيير السياسة على مستوى الجهاز أو المستخدم يحتاج مسؤول (تقدير)
 ::: field الخطوات
 ⚠️ **تحذير:** تغيير هذه السياسة يقلل من أمان النظام.
 
@@ -1077,9 +1079,9 @@ PowerShell.exe -ExecutionPolicy Bypass -File .\Script.ps1
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يعمل السكربت المحلي رغم السياسة المقيدة، وSet-ExecutionPolicy -Scope Process تسري على النافذة الحالية فقط (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+أغلق النافذة (انتهاء Scope Process)، أو أعد السياسة السابقة بـ Set-ExecutionPolicy -Scope <النطاق> -ExecutionPolicy <القيمة الأصلية>
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy
 ::: end
@@ -1094,11 +1096,11 @@ origin: الجزء الرابع: PowerShell المتقدم › 4.2. أوامر O
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (PowerShell 5.1+) (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض إلى متوسط — أوامر قراءة وتنزيل؛ لا تنفّذ الملف المنزّل (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell؛ Export-WindowsDriver يحتاج مسؤول (تقدير)
 ::: field الخطوات
 **تحميل ملف من الإنترنت (لا ينفّذه):**
 
@@ -1128,11 +1130,11 @@ Get-ChildItem "$env:USERPROFILE" -File -Recurse -ErrorAction SilentlyContinue |
 Export-WindowsDriver -Online -Destination "D:\DriversBackup"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+ملف في مجلد Downloads، أو قائمة أكبر 10 ملفات بالحجم، أو نسخ التعريفات إلى مجلد الوجهة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — لا تغيير على إعدادات النظام؛ احذف الملف المنزّل أو مجلد النسخ إن لم تحتجه
 ::: field المصدر
-https://example.com/file.exe
+https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver
 ::: end
 
 ::: card
@@ -1145,11 +1147,11 @@ origin: الجزء الرابع: PowerShell المتقدم › 4.3. إدارة �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفض — قراءة فقط بلا تغيير
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell عادي؛ قراءة بعض خصائص الخدمات قد تحتاج مسؤول (تقدير)
 ::: field الخطوات
 **عرض عمليات Edge (للقراءة فقط):**
 
@@ -1165,9 +1167,9 @@ Get-Process | Where-Object {$_.ProcessName -like "*Edge*"} | Select-Object Proce
 Get-Service | Where-Object {$_.Status -eq 'Running'}
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+جدول بعمليات Edge (الاسم، المعرّف، CPU، الذاكرة) وجدول بالخدمات التي حالتها Running (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط، لا تغيير على النظام
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process
 ::: end
@@ -1182,11 +1184,11 @@ origin: الجزء الرابع: PowerShell المتقدم › 4.4. إدارة M
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (وحدة Defender) (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — قراءة الحالة آمنة، لكن إضافة استثناء أو تعطيل حماية يقلل الأمان (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell كمسؤول لأوامر Set-MpPreference وAdd-MpPreference (تقدير)
 ::: field الخطوات
 🔴 لا تعطّل الحماية اللحظية ولا تضف استثناءات واسعة كحل للأداء أو لتثبيت برنامج مجهول. الاستثناءات تقلل نطاق الفحص وقد تخفي برمجيات ضارة؛ بعض الإعدادات تخضع لـTamper Protection أو لسياسة المؤسسة.
 
@@ -1196,11 +1198,11 @@ origin: الجزء الرابع: PowerShell المتقدم › 4.4. إدارة M
 
 📚 **مرجع:** [Microsoft - Set-MpPreference](https://learn.microsoft.com/en-us/powershell/module/defender/set-mppreference)
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Get-MpComputerStatus | Select-Object AMServiceEnabled, RealTimeProtectionEnabled, AntivirusSignatureVersion (تقدير)
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+حالة خدمة مكافحة الفيروسات والحماية اللحظية وإصدار التعريفات (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق على أوامر القراءة؛ أي استثناء تضيفه يُزال بـ Remove-MpPreference (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/defender/set-mppreference
 ::: end
@@ -1528,11 +1530,11 @@ origin: الجزء الثاني والعشرون: دليل القياس والأ
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفض — قراءة فقط بلا تغيير
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell؛ وحدة SpeculationControl تحتاج تثبيتاً من PowerShell Gallery (تقدير)
 ::: field الخطوات
 نفّذ هذه الفحوصات لتسجيل الحالة ومقارنة الأداء دون تعطيل وسائل الحماية. كرر القياس بالشروط نفسها، ولا تعتبر أمراً واحداً تشخيصاً كاملاً.
 
@@ -1564,11 +1566,15 @@ Get-MpComputerStatus | Select-Object AMServiceEnabled, RealTimeProtectionEnabled
 
 ⚠️ **لا تعطّل Spectre/Meltdown أو VBS/HVCI لمجرد إجراء Benchmark.** استخدم مقارنة قراءة فقط، وسجّل إعدادات الحماية جنباً إلى جنب مع نتيجة الاختبار؛ تحديث Windows ليس بديلاً عن إبقاء وسائل التخفيف مفعلة.
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+```powershell
+Get-SpeculationControlSettings
+winsat mem
+Get-MpComputerStatus | Select-Object AMServiceEnabled, RealTimeProtectionEnabled
+```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تقرير حالة التخفيفات ونتيجة اختبار الذاكرة وحالة Defender، لتسجيلها كخط أساس قبل أي مقارنة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قياسات للقراءة فقط
 ::: field المصدر
 غير مذكور في المصدر
 ::: end
@@ -1813,11 +1819,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.4. �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — إنشاء خطة لا يغيّر الخطة النشطة؛ التبديل إليها يرفع الاستهلاك والحرارة (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD كمسؤول لإنشاء خطة طاقة أو تغييرها (تقدير)
 ::: field الخطوات
 **خطة Ultimate Performance (اختيارية):**
 
@@ -1838,9 +1844,9 @@ powercfg /list
 powercfg /a
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تظهر خطة Ultimate Performance في powercfg /list، ويعرض powercfg /a أوضاع النوم المدعومة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+سجّل GUID الخطة الحالية من powercfg /list، ثم powercfg /setactive <GUID> للعودة وpowercfg /delete <GUID> لحذف الخطة المنشأة (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options
 ::: end
@@ -1855,11 +1861,11 @@ origin: الجزء الخامس: تحسين الأداء الشامل › 5.13. 
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (الإصدارات المكتبية: Home وPro وEnterprise وEducation)
 ::: field مستوى الخطر
 🟡 متقدم.
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD كمسؤول لتغيير قيم powercfg (تقدير)
 ::: field الخطوات
 **الآلية:** يتيح Core Parking لـWindows تقليل عدد الأنوية المنطقية المتاحة للأحمال الخفيفة لتوفير الطاقة. هذا سلوك طبيعي ولا يثبت وحده وجود تأخير محسوس؛ لا تعطل الركن كتحسين عام.
 
@@ -1876,9 +1882,9 @@ powercfg -setacvalueindex scheme_current sub_processor CPMINCORES 100
 powercfg -setactive scheme_current
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يصبح CPMINCORES = 100 للخطة الحالية، أي لا يُوقف Windows أي نواة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+أعد القيمة الأصلية: powercfg -setacvalueindex scheme_current sub_processor CPMINCORES <القيمة السابقة> ثم powercfg -setactive scheme_current (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores
 ::: end
@@ -2034,11 +2040,11 @@ origin: الجزء الحادي عشر: إدارة التعريفات › 11.3. 
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — تصدير فقط؛ يكتب ملفات في مجلد الوجهة (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD كمسؤول، ومجلد وجهة على قرص به مساحة كافية (تقدير)
 ::: field الخطوات
 💡 **استبدل** `D:\MyDriversBackup` بالمسار المناسب.
 
@@ -2048,9 +2054,9 @@ origin: الجزء الحادي عشر: إدارة التعريفات › 11.3. 
 dism /online /export-driver /destination:"D:\MyDriversBackup"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+مجلد لكل تعريف داخل D:\MyDriversBackup يحتوي ملفات .inf والملفات المرتبطة بها (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — لا يغيّر تعريفات النظام؛ احذف مجلد النسخة إن أردت
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/dism/export-windowsdriver
 ::: end
@@ -2295,9 +2301,9 @@ origin: الجزء السادس عشر: إدارة الأقراص المتقدم
 ::: field نسخة ويندوز
 Windows 10، Windows Server 2012–2022، Windows 8.1، Windows 8، Windows Server 2008 R2، Windows 7 (Applies to في المرجع)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — يعتمد على الخيار المستخدم (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD كمسؤول لأوامر fsutil وتغيير حالة الخدمة (تقدير)
 ::: field الخطوات
 **ملاحظة بشأن SysMain وPrefetch:**
 لا تعطّل SysMain لمجرد أن القرص SSD؛ اختبر أثر ذلك عند وجود مشكلة أداء قابلة للقياس، كما في [الفصل التمهيدي](#/c/intro) و[الفصل 8](#/c/p8). لا تغيّر إعدادات Prefetch عشوائياً؛ سجّل الحالة الأصلية وارجع عنها إذا لم يتحسن القياس.
@@ -2325,9 +2331,9 @@ Device Manager → IDE ATA/ATAPI controllers
 يجب أن يظهر: "Standard SATA AHCI Controller" وليس "IDE"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يعرض fsutil حالة Trim (0 = مفعّل)، ويظهر في Device Manager وحدة تحكم AHCI بدل IDE (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+أعد كل تغيير لقيمته السابقة: fsutil behavior set DisableDeleteNotify 0، وStartup type = Automatic لخدمة SysMain (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-hardware/drivers/storage/nvme-features-supported-by-storNVMe
 ::: end
@@ -2346,7 +2352,7 @@ Windows 10، Windows Server 2012–2022، Windows 8.1، Windows 8، Windows Serv
 ::: field مستوى الخطر
 🟢 آمن.
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD كمسؤول (تقدير)
 ::: field الخطوات
 **الآلية:** Windows يُنشئ اسم ملف قصير إضافي لكل ملف (موروث من DOS) لا يحتاجه أحد في 2026، لكنه يستهلك وقت المعالجة مع كل عملية قراءة/كتابة.
 
@@ -2375,9 +2381,9 @@ fsutil behavior set disable8dot3 C: 1
 fsutil behavior set disable8dot3 D: 1
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يصبح disable8dot3 = 1 (معطّل)؛ والأمر على قرص محدد يغيّر إعداد ذلك القرص فقط (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+أعد القيمة 0: fsutil behavior set disable8dot3 0 (وعلى القرص: fsutil behavior set disable8dot3 C: 0)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil
 ::: end
@@ -2396,7 +2402,7 @@ Windows 10، Windows Server 2012–2022، Windows 8.1، Windows 8، Windows Serv
 ::: field مستوى الخطر
 🟢 آمن جداً.
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD كمسؤول (تقدير)
 ::: field الخطوات
 **الآلية:** في كل مرة تفتح فيها ملفاً، Windows يُحدّث سمة "آخر وصول" في نظام الملفات، هذه الكتابة المستمرة تُبطئ الـ HDD وتُسرّع تآكل SSD مع مرور الوقت.
 
@@ -2408,9 +2414,9 @@ Windows 10، Windows Server 2012–2022، Windows 8.1، Windows 8، Windows Serv
 fsutil behavior set disablelastaccess 1
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يصبح disablelastaccess = 1، أي لا يُحدَّث وقت آخر وصول للملفات (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+الأمر يعكس نفسه: fsutil behavior set disablelastaccess 0 يعيد تفعيل التحديث ويحتاج إعادة تشغيل. سجّل القيمة السابقة أولاً لأن الافتراضي يختلف بين الأجهزة.
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil
 ::: end
@@ -2827,11 +2833,11 @@ origin: الجزء الثامن والعشرون: إدارة الحرارة وا
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — قراءة فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD عادي؛ بعض أوامر powercfg تحتاج مسؤول (تقدير)
 ::: field الخطوات
 الأوامر التالية تقرأ حالة الطاقة أو سجلات الاستيقاظ. لا تستخدم تعطيل جهاز إيقاظ إلا إذا حددت الجهاز المقصود وعرفت أثره؛ قد يمنع ذلك لوحة المفاتيح أو الشبكة من إيقاظ الجهاز.
 
@@ -2851,11 +2857,11 @@ Get-CimInstance -Namespace root/wmi -ClassName MSAcpi_ThermalZoneTemperature -Er
   Select-Object InstanceName,@{Name='Celsius';Expression={[math]::Round($_.CurrentTemperature / 10 - 273.15, 1)}}
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+قائمة الأجهزة المسموح لها بالإيقاظ، وسبب آخر استيقاظ، وقراءة حرارية إن دعمها العتاد (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط
 ::: field المصدر
-غير مذكور في المصدر
+https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options
 ::: end
 
 ::: card
@@ -2868,7 +2874,7 @@ origin: الجزء الثامن والعشرون: إدارة الحرارة وا
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 7 و10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفضة
 ::: field المتطلبات
@@ -2889,7 +2895,7 @@ powercfg /devicequery wake_armed
 powercfg /lastwake
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+قائمة بأسماء الأجهزة التي تستطيع إيقاظ الجهاز (wake_armed)، وتفاصيل آخر استيقاظ (lastwake) (تقدير)
 ::: field التراجع
 إذا غيّرت إذن جهاز بعينه، أعد الإذن من Device Manager/Power Management أو استخدم `powercfg /deviceenablewake "اسم الجهاز"` بعد التحقق من الاسم.
 ::: field المصدر
@@ -2906,7 +2912,7 @@ origin: الجزء الثامن والعشرون: إدارة الحرارة وا
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفضة
 ::: field المتطلبات
@@ -2929,7 +2935,7 @@ Get-CimInstance -Namespace root/wmi -ClassName MSAcpi_ThermalZoneTemperature -Er
   Select-Object InstanceName,@{Name='Celsius';Expression={[math]::Round($_.CurrentTemperature / 10 - 273.15, 1)}}
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+اسم كل منطقة ACPI حرارية ودرجة حرارتها بالسيلسيوس؛ أو نتيجة فارغة إذا لم يعرّضها العتاد (تقدير)
 ::: field التراجع
 لا ينطبق؛ الأمر للقراءة فقط.
 ::: field المصدر
@@ -2946,9 +2952,9 @@ origin: الجزء التاسع: تحسين الشبكات › 9.1. إعدادا
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — يغيّر إعدادات TCP على مستوى النظام (تقدير)
 ::: field المتطلبات
 صلاحيات المسؤول (Administrator)
 ::: field الخطوات
@@ -2992,9 +2998,9 @@ netsh int tcp set supplemental template=internet congestionprovider=ctcp
 netsh int tcp set supplemental template=internet congestionprovider=cubic
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+رسالة Ok. بعد كل أمر، ويعرض netsh int tcp show global القيم الجديدة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+أعد كل خيار إلى قيمته المسجلة من show global، أو netsh int tcp reset لإعادة الافتراضيات العامة (وليس تراجعاً دقيقاً) (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-interface
 ::: end
@@ -3009,11 +3015,11 @@ origin: الجزء التاسع: تحسين الشبكات › 9.7. فحص إع�
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — قراءة فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+CMD عادي؛ أوامر show لا تحتاج مسؤول (تقدير)
 ::: field الخطوات
 لا توجد حزمة `netsh` واحدة ترفع أداء كل الشبكات. ابدأ بفحص القيم الحالية فقط:
 
@@ -3026,7 +3032,7 @@ netsh interface tcp show global
 netsh interface tcp show heuristics
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+قائمة بقيم TCP العامة (Auto-Tuning، RSS، RSC، ECN) وحالة heuristics (تقدير)
 ::: field التراجع
 ⚠️ `netsh int tcp reset` يعيد إعدادات TCP الواسعة إلى قيم افتراضية، وليس تراجعاً دقيقاً عن تغيير واحد. سجّل الحالة السابقة، ثم أعد كل خيار غيّرته إلى قيمته الأصلية.
 ::: field المصدر
@@ -3500,11 +3506,11 @@ origin: الجزء السابع والعشرون: تحسين الشبكة للأ
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 🟡 تشخيص قراءة فقط.
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell لأمر Get-NetTCPSetting؛ قراءة فقط (تقدير)
 ::: field الخطوات
 أحجام AFD وTCP لا تُحسّن الكمون تلقائياً بمجرد رفعها؛ يضبط Windows النوافذ والميزات بحسب التعريف والاتصال. قيم Registry الثابتة وخوارزميات الازدحام قد تكون غير مدعومة أو غير مناسبة لخطتك.
 
@@ -3515,9 +3521,9 @@ netsh interface tcp show global
 Get-NetTCPSetting | Format-List *
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+جدول بإعدادات TCP لكل قالب (Internet، Datacenter) وخصائص الإعدادات الحالية (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh
 ::: end
@@ -3532,11 +3538,11 @@ origin: الجزء العاشر: الأمن المتقدم › 10.5. تدقيق 
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (وخادم Windows Server 2012 وأحدث) (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط إلى عالٍ — إزالة SMBv1 قد تمنع أجهزة أو تطبيقات قديمة من الاتصال (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell كمسؤول، والتحقق أولاً من الأجهزة والتطبيقات القديمة التي تعتمد على SMBv1
 ::: field الخطوات
 SMBv1 بروتوكول قديم عالي المخاطر؛ تحقق أولاً مما إذا كان مفعلاً أو مطلوباً لجهاز/تطبيق قديم، ثم أزله ضمن تغيير مخطط وبعد التأكد من توافق العملاء والخوادم. لا تشغّل أمر إزالة لمجرد وجوده في دليل عام؛ الخيارات تختلف حسب إصدار Windows.
 
@@ -3544,11 +3550,15 @@ SMBv1 بروتوكول قديم عالي المخاطر؛ تحقق أولاً م
 
 📚 **مرجع:** [Microsoft — Detect, enable, and disable SMBv1, SMBv2, and SMBv3](https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3)
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+```powershell
+Get-SmbServerConfiguration | Select EnableSMB1Protocol
+Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol
+Set-SmbServerConfiguration -EnableSMB1Protocol $false
+```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+يظهر EnableSMB1Protocol = False بعد التعطيل، ولا يعود الخادم يقبل اتصالات SMBv1 (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+Enable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol (مع إعادة تشغيل) أو Set-SmbServerConfiguration -EnableSMB1Protocol $true
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3
 ::: end
@@ -4239,11 +4249,11 @@ origin: الجزء الثامن عشر: Windows Firewall المتقدم › 18.1
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — قاعدة سماح تفتح منفذاً، وقاعدة حظر قد تقطع اتصال تطبيق (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell كمسؤول (وحدة NetSecurity) (تقدير)
 ::: field الخطوات
 **مثال محدود للسماح بمنفذ على شبكة Private فقط:**
 
@@ -4278,9 +4288,9 @@ New-NetFirewallRule `
 Remove-NetFirewallRule -DisplayName "Allow HTTP 8080"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تظهر القاعدة في Windows Defender Firewall → Advanced settings وتُطبع تفاصيلها بعد الإنشاء (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+Remove-NetFirewallRule -DisplayName "Allow HTTP 8080" (أو اسم القاعدة التي أنشأتها)
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/netsecurity/new-netfirewallrule
 ::: end
@@ -4295,13 +4305,15 @@ origin: الجزء الثامن عشر: Windows Firewall المتقدم › 18.3
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — عرض وتصدير فقط (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell كمسؤول لتصدير القواعد بـ netsh advfirewall export (تقدير)
 ::: field الخطوات
-غير مذكور في المصدر
+شغّل الأوامر في PowerShell: اعرض القواعد الواردة النشطة، ثم قواعد تطبيق معين، ثم صدّر نسخة .wfw إلى سطح المكتب.
+
+لا تشغّل أمر الاستيراد إلا لاستعادة ملف تعرف مصدره وتأكدت من ملاءمته.
 ::: field الأمر أو المسار
 ```powershell
 # عرض جميع قواعد الـ Inbound النشطة
@@ -4318,9 +4330,9 @@ netsh advfirewall export "$env:USERPROFILE\Desktop\firewall_backup.wfw"
 # netsh advfirewall import "$env:USERPROFILE\Desktop\firewall_backup.wfw"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+جداول بالقواعد (الاسم، الإجراء، الملف الشخصي) وملف firewall_backup.wfw في مجلد المستخدم (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — التصدير لا يغيّر القواعد؛ الاستيراد هو الذي يغيّرها
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/netsecurity/get-netfirewallrule
 ::: end
@@ -4335,11 +4347,11 @@ origin: الجزء التاسع عشر: Event Viewer — تحليل الأحدا
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — قراءة وتصدير سجلات (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell كمسؤول لقراءة سجل Security، وإلا فقد تظهر أخطاء وصول (تقدير)
 ::: field الخطوات
 **البحث عن محاولات دخول فاشلة:**
 
@@ -4372,9 +4384,9 @@ New-Item -ItemType Directory -Path $logDir -Force | Out-Null
 wevtutil epl Security (Join-Path $logDir 'Security_Export.evtx')
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+قائمة أحداث 4625 (فشل دخول) و4698 (مهمة جديدة) بوقتها ورسالتها، وملف Security_Export.evtx في مجلد EventExports (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+لا ينطبق — قراءة فقط؛ احذف ملفات التصدير إن لم تحتجها
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent
 ::: end
@@ -4802,9 +4814,9 @@ origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.1
 ::: field نسخة ويندوز
 Windows 10، Windows 11
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض إلى متوسط — تثبيت مكوّن نظام وإعادة تشغيل (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+Windows 10 إصدار 2004 (Build 19041) أو أحدث، أو Windows 11؛ صلاحيات مسؤول؛ وتفعيل Virtualization في BIOS/UEFI
 ::: field الخطوات
 **التثبيت بأمر واحد (Windows 10 2004+ / Windows 11):**
 
@@ -4840,9 +4852,9 @@ wsl --set-default-version 2
 wsl --list --verbose
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تثبيت WSL2 مع توزيعة Ubuntu افتراضية، وظهور VERSION 2 بجانب التوزيعة في wsl --list --verbose (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+wsl --unregister <اسم التوزيعة> لإزالة تسجيلها، أو إلغاء تفعيل ميزتي Windows Subsystem for Linux وVirtual Machine Platform من Turn Windows features on or off (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/wsl/
 ::: end
@@ -4857,13 +4869,13 @@ origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.4
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 2004+ و11 بعد تثبيت WSL (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — wsl --unregister يحذف التوزيعة وملفاتها نهائياً (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+WSL مثبت، ومساحة كافية على القرص لملف التصدير (تقدير)
 ::: field الخطوات
-غير مذكور في المصدر
+نفّذ الأوامر من PowerShell: أوقف كل التوزيعات، صدّر نسخة .tar، ثم استوردها باسم ومسار جديدين، وتحقق بتشغيل أمر Linux مباشرة.
 ::: field الأمر أو المسار
 ```powershell
 # إيقاف تشغيل جميع توزيعات Linux
@@ -4883,9 +4895,9 @@ wsl --import Ubuntu "D:\WSL\Ubuntu" "D:\Ubuntu_backup.tar"
 wsl ls -la /home
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+ملف Ubuntu_backup.tar، وتوزيعة مستوردة تعمل من المسار الجديد، ومخرجات ls -la من داخل التوزيعة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+احتفظ بملف التصدير قبل أي unregister؛ الاستيراد منه يعيد التوزيعة، أما توزيعة حُذفت بلا نسخة فلا تُستعاد (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/wsl/basic-commands
 ::: end
@@ -4900,11 +4912,11 @@ origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.5
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 2004+ و11 مع WSL2 (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+منخفض — حاويات تجريبية؛ احذر نشر المنفذ على كل الواجهات (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+Docker Desktop مثبت ومفعّل عليه WSL 2 based engine، وWSL2 يعمل (تقدير)
 ::: field الخطوات
 **من داخل WSL terminal:**
 
@@ -4925,11 +4937,11 @@ docker run -d -p 127.0.0.1:8080:80 nginx
 # ثم افتح المتصفح على: http://localhost:8080
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+رسالة Hello from Docker، وحاوية nginx تعمل وتفتح صفحة الترحيب على http://localhost:8080 (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+docker rm -f <اسم أو معرّف الحاوية> لإيقافها وحذفها، وdocker rmi nginx لحذف الصورة (تقدير)
 ::: field المصدر
-http://localhost:8080
+https://learn.microsoft.com/en-us/windows/wsl/basic-commands
 ::: end
 
 ::: card
@@ -4942,11 +4954,11 @@ origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10/11 Pro وEnterprise وEducation — غير متوفر في Home
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — يتطلب إعادة تشغيل، وقد يتعارض مع محاكيات تعتمد على virtualization (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+صلاحيات مسؤول، وتفعيل Virtualization (VT-x/AMD-V) في BIOS/UEFI، وإعادة تشغيل (تقدير)
 ::: field الخطوات
 ⚠️ يتطلب إعادة تشغيل. تأكد من تفعيل Virtualization في BIOS أولاً.
 
@@ -4963,9 +4975,9 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
 Control Panel → Programs → Turn Windows features on or off → Hyper-V ✅
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تصبح ميزة Microsoft-Hyper-V مفعّلة بعد إعادة التشغيل، ويظهر Hyper-V Manager وأدوات PowerShell (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All ثم إعادة تشغيل (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/
 ::: end
@@ -4980,9 +4992,9 @@ origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار �
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 مع Hyper-V
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — الاسترجاع يعيد حالة القرص الافتراضي ويفقد ما بعده (تقدير)
 ::: field المتطلبات
 نسخة احتياطية أو نقطة استعادة قبل التنفيذ
 ::: field الخطوات
@@ -4999,9 +5011,9 @@ Restore-VMCheckpoint -Name "قبل_التجربة" -VMName "TestVM"
 Remove-VMCheckpoint -VMName "TestVM" -Name "قبل_التجربة"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تظهر نقطة استرجاع باسم محدد في Hyper-V Manager، ويعيد Restore-VMCheckpoint الجهاز إلى تلك الحالة (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+Remove-VMCheckpoint -VMName "TestVM" -Name "قبل_التجربة" لحذف النقطة، والرجوع لحالة سابقة يتم بـ Restore-VMCheckpoint (تقدير)
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/hyper-v/checkpoint-vm
 ::: end
@@ -5016,11 +5028,11 @@ origin: الجزء السابع عشر: Task Scheduler — أتمتة المها
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (وحدة ScheduledTasks) (تقدير)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — Unregister-ScheduledTask يحذف المهمة نهائياً (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+PowerShell؛ مهام النظام أو التغيير على مستوى الجهاز يحتاج مسؤول (تقدير)
 ::: field الخطوات
 ⚠️ لا تعطّل مهام تحديث Microsoft Edge أو Adobe أو Google لمجرد تقليل المهام الخلفية؛ قد يؤدي ذلك إلى تأخير تحديثات الأمان. إذا كانت مهمة تطبيق غير مستخدم، أزل التطبيق بالطريقة الرسمية أو غيّر إعداد التحديث عبر واجهته، لا بإيقاف مهام عامة.
 ::: field الأمر أو المسار
@@ -5041,9 +5053,9 @@ Unregister-ScheduledTask -TaskName 'UserTaskCheck' -WhatIf
 Get-ScheduledTaskInfo -TaskName "WeeklyCleanup"
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+جداول بالمهام غير المعطّلة وتفاصيلها، وتشغيل يدوي للمهمة، وسجل آخر تنفيذ (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+صدّر المهمة قبل الحذف: Export-ScheduledTask -TaskName "UserTaskCheck" > task.xml، ثم Register-ScheduledTask -Xml (Get-Content task.xml) -TaskName "UserTaskCheck"
 ::: field المصدر
 https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/get-scheduledtask
 ::: end
@@ -5193,11 +5205,11 @@ origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل ا�
 ::: field القسم
 3. الأوامر
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 11، وإصدارات Windows 10 الحديثة، وWindows Server 2025 (مع App Installer)
 ::: field مستوى الخطر
-غير مذكور في المصدر
+متوسط — تثبيت برامج يغيّر النظام؛ راجع المعرّف والناشر قبل كل تثبيت (تقدير)
 ::: field المتطلبات
-غير مذكور في المصدر
+winget مثبت، واتصال بالإنترنت، وقبول اتفاقية الحزمة (تقدير)
 ::: field الخطوات
 المعرّفات أدناه أمثلة وليست ضماناً لحالة الحزمة أو ناشرها الحالية. قبل كل تثبيت منفرداً، نفّذ بحثاً مثل `winget search Firefox` ثم افحص المعرّف الذي اخترته عبر `winget show --id Mozilla.Firefox --exact`، وتحقق من **Publisher** و**Source** واتفاقيات التثبيت؛ لا تلصق القائمة كاملة في PowerShell دون مراجعتها. قد تتغير المعرّفات أو إتاحة الحزم.
 ::: field الأمر أو المسار
@@ -5225,9 +5237,9 @@ winget install -e Audacity.Audacity
 winget install -e HandBrake.HandBrake
 ```
 ::: field النتيجة المتوقعة
-غير مذكور في المصدر
+تنزيل الحزمة وتثبيتها وظهورها في winget list؛ بعض الحزم تطلب إعادة تشغيل (تقدير)
 ::: field التراجع
-غير مذكور في المصدر
+winget uninstall --id <Package.Id> --exact لإزالة الحزمة المثبتة
 ::: field المصدر
 https://learn.microsoft.com/en-us/windows/package-manager/winget/
 ::: end
