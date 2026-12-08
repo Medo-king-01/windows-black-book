@@ -203,6 +203,19 @@ class TypedSectionTests(unittest.TestCase):
             self.assertNotIn(card["id"], ("outro-0",))
             self.assertNotEqual(card["title"].strip(), "خاتمة الكتاب")
 
+    def test_navigation_surfaces_typed_sections_only(self):
+        """Sidebar and home show the typed sections; topic chapters keep working by direct URL."""
+        nav = (ROOT / "src" / "features" / "navigation" / "navigation.js").read_text(encoding="utf-8")
+        home = (ROOT / "src" / "app" / "main.js").read_text(encoding="utf-8")
+        self.assertNotIn("book.groups.map", nav)
+        self.assertNotIn("الفهرس الموضوعي", nav)
+        self.assertNotIn("TOPIC INDEX", home)
+        self.assertNotIn("الفهرس الموضوعي", home)
+        # the chapter data is untouched, so #/c/<chapter> still resolves to real content
+        self.assertEqual(len(self.book["groups"]), 10)
+        self.assertTrue(all(c["html"].strip() for c in self.book["chapters"].values()))
+        self.assertIn("#/c/", home)
+
     def test_topic_chapters_still_present_beside_typed_sections(self):
         self.assertEqual(len(self.book["chapters"]), 42)
         self.assertEqual(len(self.book["groups"]), 10)

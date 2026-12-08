@@ -1,4 +1,4 @@
-import { BOOK as B, order, groupOf, total } from '../services/book-data.js';
+import { BOOK as B, order, groupOf } from '../services/book-data.js';
 import { state, saveState as save } from './state.js';
 import { store } from '../services/storage.js';
 import { $, $$, fmt, esc, icon, reduceMotion } from '../utils/dom.js';
@@ -202,17 +202,6 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
         </div>`).join('')}
       </div>
 
-      <div class="sec-h"><div><span class="tag">04 · TOPIC INDEX</span><h2>الفهرس الموضوعي — الفصول الأصلية</h2><p>${B.groups.length} أبواب موضوعية تنظّم ${total} فصلاً وملحقاً. المسار القديم باقٍ ويعمل كما هو، والفهرس النوعي فوقه هو الأساس.</p></div></div>
-      <div class="groups">
-        ${B.groups.map((g, i) => {
-          const done = g.chapters.filter((k) => state.read.has(k)).length;
-          return `<article class="card group-card rise" style="--i:${i}">
-            <header><span class="g-icon">${icon(g.icon)}</span><div><span class="g-index">الباب ${String(i + 1).padStart(2, '0')}</span><h3>${esc(g.title)}</h3><p>${esc(g.desc)}</p></div></header>
-            <ol>${g.chapters.map((k) => { const c = B.chapters[k]; return `<li><a href="#/c/${k}" class="${state.read.has(k) ? 'read' : ''}"><span class="n">${esc(c.num)}</span><span>${esc(c.short)}</span></a></li>`; }).join('')}</ol>
-            <div class="gbar"><div class="bar"><i style="width:${(done / g.chapters.length) * 100}%"></i></div><span class="mono">${done}/${g.chapters.length}</span></div>
-          </article>`;
-        }).join('')}
-      </div>
       `;
 
     $$('[data-check]').forEach((cb) => cb.addEventListener('change', () => {

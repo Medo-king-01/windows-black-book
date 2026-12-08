@@ -141,15 +141,9 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
         <button type="button" aria-expanded="true">${icon('star')}<span>المفضلة</span><span class="count">${favoriteChapters.length + favoriteSections.length}</span></button>
         <ul class="nav-list">${favoriteItems}</ul>
       </div>` : '';
-    $('#nav-groups').innerHTML = typedNav() + `<div class="nav-sep" role="presentation"><span>الفهرس الموضوعي — الفصول الأصلية</span></div>` + book.groups.map((group) => {
-      const open = state.openGroups.has(group.id);
-      const readCount = group.chapters.filter((key) => state.read.has(key)).length;
-      return `<div class="nav-group ${open ? 'open' : ''}" data-group="${group.id}">
-        <button type="button" aria-expanded="${open}">${icon(group.icon)}<span>${esc(group.title)}</span>
-          <span class="count">${readCount}/${group.chapters.length}</span>${icon('chev', 'icon chev')}</button>
-        <ul class="nav-list">${group.chapters.map(navItem).join('')}</ul>
-      </div>`;
-    }).join('');
+    // Navigation surfaces the typed sections only. The topic chapters stay reachable
+    // by direct route (#/c/<chapter>), they just get no nav entry.
+    $('#nav-groups').innerHTML = typedNav();
 
     $$('.nav-group > button').forEach((button) => button.addEventListener('click', () => {
       const groupElement = button.parentElement;
