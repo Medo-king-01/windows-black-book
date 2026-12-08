@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ltrRuns, isPureLtr, isLongLatin } from '../../src/utils/bidi.js';
+import { ltrRuns, isPureLtr, isLongLatin, latinSegments } from '../../src/utils/bidi.js';
 
 const runs = (text) => ltrRuns(text).map(([start, end]) => text.slice(start, end));
 
@@ -63,4 +63,16 @@ test('a path, url, command or English clause counts as long', () => {
 
 test('a short token stays inline', () => {
   for (const s of ['C:', 'Win + R', 'CMD', 'Windows 11', 'driverquery', 'report.txt']) assert.equal(isLongLatin(s), false, s);
+});
+
+/* Mixed text is segmented by script: a Latin segment keeps all of its own
+   punctuation, and a closing bracket that closes an Arabic phrase stays out. */
+test('a Latin segment keeps its trailing punctuation', () => {
+  const seg = (t) => latinSegments(t).map(([s, e]) => t.slice(s, e));
+  assert.deepEqual(seg('Win + . أو Win + ;'), ['Win + .', 'Win + ;']);
+  assert.deepEqual(seg('CMD عادي؛ الكتابة إلى جذر C: قد تحتاج مسؤول'), ['CMD', 'C:']);
+  assert.deepEqual(seg('HKEY_LOCAL_MACHINE\\SYSTEM في المفتاح'), ['HKEY_LOCAL_MACHINE\\SYSTEM']);
+  assert.deepEqual(seg('البحث عن تعريفات غير موقعة (مؤشر على Rootkits):'), ['Rootkits']);
+  assert.deepEqual(seg('Windows 10 و11 (تقدير)'), ['Windows 10', '11']);
+  assert.deepEqual(seg('راجع Get-Help'), ['Get-Help']);
 });

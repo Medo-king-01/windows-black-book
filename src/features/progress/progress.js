@@ -2,7 +2,11 @@ import { $ } from '../../utils/dom.js';
 
 export function updateReadingProgress({ state, order, read = state.read }) {
   const count = order.filter((key) => read.has(key)).length;
-  $('#read-count').textContent = `${count}/${order.length}`;
+  const counter = $('#read-count');
+  counter.textContent = `${count}/${order.length}`;
+  /* a counter is a number: left to right, in Latin digits, every time it changes */
+  counter.setAttribute('dir', 'ltr');
+  counter.setAttribute('lang', 'en');
   $('#read-bar').style.width = `${order.length ? (count / order.length) * 100 : 0}%`;
 }
 

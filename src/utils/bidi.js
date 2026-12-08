@@ -85,6 +85,51 @@ export function ltrRuns(text) {
   return runs;
 }
 
+/* Punctuation that stays with a Latin segment when it trails the segment. A
+   closing bracket does not: in "(مؤشر على Rootkits)" it belongs to the Arabic
+   around the word, and pulling it inside the isolate would mirror it wrong. */
+const TAIL = /[^\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/;
+const OPENERS = { '(': ')', '[': ']', '{': '}' };
+
+/** Maximal Latin segments of a mixed string: Latin letters and digits plus the
+    punctuation that sits between or after them, up to the next Arabic letter.
+    Each segment is one isolate; it is never split at a separator. */
+export function latinSegments(text) {
+  const segments = [];
+  const n = text.length;
+  let i = 0;
+  while (i < n) {
+    if (!STRONG_LTR.test(text[i])) { i += 1; continue; }
+    let j = i;
+    let last = i;
+    while (j < n && !STRONG_RTL.test(text[j])) {
+      if (STRONG_LTR.test(text[j])) last = j;
+      j += 1;
+    }
+    /* the tail: punctuation after the last Latin character, up to the Arabic */
+    let end = last + 1;
+    let k = last + 1;
+    while (k < n && !STRONG_RTL.test(text[k])) {
+      const ch = text[k];
+      if (/[)\]}]/.test(ch)) break;
+      if (OPENERS[ch]) {
+        const close = text.indexOf(OPENERS[ch], k);
+        const inside = close === -1 ? '' : text.slice(k + 1, close);
+        if (close === -1 || STRONG_RTL.test(inside)) break;
+        k = close + 1;
+        end = k;
+        continue;
+      }
+      k += 1;
+      end = k;
+    }
+    const segment = text.slice(i, end).replace(/\s+$/, '');
+    if (segment) segments.push([i, i + segment.length]);
+    i = Math.max(end, last + 1);
+  }
+  return segments;
+}
+
 /** True when the text is left-to-right only: no Arabic letter anywhere in it. */
 export function isPureLtr(text) {
   return STRONG_LTR.test(text) && !STRONG_RTL.test(text);
@@ -302,7 +347,7 @@ export function applyBidi(root) {
 
   /* Backwards: wrapping a later run splits its text node, which leaves the
      offsets of every earlier run untouched. */
-  const runs = ltrRuns(stream);
+  const runs = latinSegments(stream);
   for (let r = runs.length - 1; r >= 0; r -= 1) {
     const [start, end] = runs[r];
     const from = map[start];

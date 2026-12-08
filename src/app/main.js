@@ -59,6 +59,11 @@ import { applyBidi } from '../utils/bidi.js';
     return view;
   }
 
+  /* The static chrome (brand name, version, toolbar labels, counters) is text too:
+     it goes through the same layout once, so no Latin word in it is left bare. */
+  applyBidi($('.topbar'));
+  applyBidi($('#sidebar'));
+
   /* ---------------- routing ---------------- */
   function typedHref(chapterKey) {
     const sectionId = B.typed?.chapterMap?.[chapterKey];
@@ -174,7 +179,7 @@ import { applyBidi } from '../utils/bidi.js';
           </div>
           <div class="ring" aria-hidden="true">
             <svg viewBox="0 0 240 240" class="circle-animate"><circle cx="120" cy="120" r="112" stroke="#E52729" stroke-width="5" fill="none"/><circle cx="120" cy="120" r="98" fill="#E52729"/></svg>
-            <div class="inner"><span class="big" data-count="${B.typed.stats.sections}">${B.typed.stats.sections}</span><span class="cap">قسماً نوعياً</span></div>
+            <div class="inner"><span class="big" dir="ltr" lang="en" data-count="${B.typed.stats.sections}">${B.typed.stats.sections}</span><span class="cap">قسماً نوعياً</span></div>
           </div>
         </div>
       </section>
