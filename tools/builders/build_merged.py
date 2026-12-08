@@ -265,6 +265,29 @@ from typed_cards import build as build_typed  # noqa: E402
 
 book["typed"] = build_typed(ROOT / "content" / "typed")
 
+# Old topic chapters are no longer rendered: every #/c/<chapter> link redirects to the
+# typed section that now holds that chapter's content ('' means the typed index).
+assignment = json.loads((ROOT / "tools" / "typed" / "assignment.json").read_text(encoding="utf-8"))
+votes = {}
+for table in ("sections", "entries"):
+    for key, section_id in assignment[table].items():
+        chapter_key = key.split("|")[0]
+        votes.setdefault(chapter_key, {})
+        votes[chapter_key][section_id] = votes[chapter_key].get(section_id, 0) + 1
+for chapter_key, section_id in assignment["chapters"].items():
+    votes.setdefault(chapter_key, {})[section_id] = 10 ** 6  # an explicit chapter assignment wins
+chapter_map = {}
+for chapter_key in book["chapters"]:
+    ranked = sorted(votes.get(chapter_key, {}).items(), key=lambda kv: -kv[1])
+    chosen = ranked[0][0] if ranked else ""
+    chapter_map[chapter_key] = "" if chosen == "nowhere" else chosen
+book["typed"]["chapterMap"] = chapter_map
+
+# What the site serves now, for the home page counters.
+typed_md = "".join(p.read_text(encoding="utf-8") for p in sorted((ROOT / "content" / "typed").glob("[0-9]*.md")))
+book["typed"]["stats"]["code"] = typed_md.count("```") // 2
+book["typed"]["stats"]["tables"] = len(re.findall(r"^\|[-: |]+\|$", typed_md, flags=re.M))
+
 OUT.write_text("window.BOOK = "+json.dumps(book,ensure_ascii=False,separators=(",",":"))+";\n",encoding="utf-8")
 print(f"Updated {OUT.relative_to(ROOT)}: {len(book['chapters'])} chapters; {book['stats']['sections']} sections; {stats['code']} code blocks; {stats['tables']} tables")
 print(f"Typed sections: {book['typed']['stats']['sections']} sections; {book['typed']['stats']['cards']} cards; {book['typed']['stats']['emptyFields']} empty fields")
