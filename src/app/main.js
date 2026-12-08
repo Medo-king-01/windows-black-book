@@ -6,6 +6,7 @@ import { normalize } from '../utils/text.js';
 import { createToast } from '../components/toast.js';
 import { createNavigation } from '../features/navigation/navigation.js';
 import { createSearch } from '../features/search/search.js';
+import { createTyped } from '../features/typed/typed.js';
 import { bindBookmarkButton, bindSectionBookmarkButton } from '../features/bookmarks/bookmarks.js';
 import { initScrollProgress, restoreReadingPosition } from '../features/progress/progress.js';
 import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.js';
@@ -18,6 +19,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     parseRoute: () => parseRoute(),
   });
   const { toast } = createToast();
+  const typedView = createTyped({ typed: B.typed || { sections: [], stats: {} }, toast });
   let search;
   let progressUI;
   let currentChapter = null;
@@ -52,11 +54,20 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
     const parts = h.split('/').filter(Boolean);
     if (parts[0] === 'c' && B.chapters[parts[1]]) return { c: parts[1], s: parts[2] || '' };
+    if (parts[0] === 't') return { c: '', s: '', t: parts[1] || '', card: parts[2] || '' };
     return { c: '', s: parts[0] === 'home' ? parts[1] || '' : '' };
   }
   function route() {
     const r = parseRoute();
-    document.body.classList.toggle('reader-active', Boolean(r.c));
+    document.body.classList.toggle('reader-active', Boolean(r.c) || Boolean(r.t));
+    if (r.t !== undefined) {
+      currentChapter = null;
+      renderTypedRoute(r.t, r.card);
+      if (r.card) scrollToId('card-' + r.card, true);
+      else window.scrollTo({ top: 0, behavior: 'auto' });
+      markActiveNav();
+      return;
+    }
     if (r.c) {
       const changed = currentChapter !== r.c;
       if (changed) {
@@ -75,6 +86,11 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
       if (r.s) setTimeout(() => scrollToId(r.s, false), 50);
     }
     markActiveNav();
+  }
+  function renderTypedRoute(id, cardId) {
+    $('#view').innerHTML = id ? typedView.renderSection(id, cardId) : typedView.renderIndex();
+    typedView.bind($('#view'));
+    $('#progress-line').style.width = '0';
   }
   function scrollToId(id, flash) {
     const el = document.getElementById(id);
@@ -184,7 +200,8 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
             <div class="gbar"><div class="bar"><i style="width:${(done / g.chapters.length) * 100}%"></i></div><span class="mono">${done}/${g.chapters.length}</span></div>
           </article>`;
         }).join('')}
-      </div>`;
+      </div>
+      ${typedHomeBlock()}`;
 
     $$('[data-check]').forEach((cb) => cb.addEventListener('change', () => {
       state.checks[cb.dataset.check] = cb.checked;
@@ -198,6 +215,21 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     $$('[data-open-search]').forEach((b) => b.addEventListener('click', search.openSearch));
     countUp($('#view'));
     $('#progress-line').style.width = '0';
+  }
+
+  function typedHomeBlock() {
+    const t = B.typed;
+    if (!t?.sections?.length) return '';
+    const done = t.sections.filter((s) => s.converted).length;
+    return `<div class="sec-h"><div><span class="tag">04 · TYPE SECTIONS</span><h2>الأقسام النوعية</h2><p>نفس المحتوى مرتباً بحسب نوع المادة: ${t.sections.length} أقسام، ${done} منها محوَّل إلى بطاقات حتى الآن (${fmt(t.stats.cards)} بطاقة).</p></div></div>
+      <div class="typed-grid">
+        ${t.sections.map((s, i) => `<a class="card typed-card ${s.converted ? '' : 'soon'}" href="#/t/${s.id}" style="--i:${i}">
+          <span class="typed-num mono">${String(i + 1).padStart(2, '0')}</span>
+          <h3>${esc(s.title.replace(/^\d+\.\s*/, ''))}</h3>
+          <p>${esc(s.desc)}</p>
+          <div class="typed-meta">${s.converted ? `<span class="chip teal">${fmt(s.cards.length)} بطاقة</span>` : '<span class="chip">لم يُحوَّل بعد</span>'}</div>
+        </a>`).join('')}
+      </div>`;
   }
 
   // turn "الجزء 25" / "الملحق ج" inside home strings into links

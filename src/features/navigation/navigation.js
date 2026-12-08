@@ -34,6 +34,18 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
     return `<li data-search="${esc(normalize(section.title + ' ' + chapter.short))}"><a class="nav-section-link favorite-section-link" data-k="${chapterKey}" data-s="${sectionId}" href="#/c/${chapterKey}/${sectionId}"><span class="n">${esc(chapter.num)}</span><span>${esc(section.title)}</span></a></li>`;
   }
 
+  function typedNav() {
+    const typed = book.typed;
+    if (!typed?.sections?.length) return '';
+    const open = state.openGroups.has('typed');
+    return `<div class="nav-group ${open ? 'open' : ''}" data-group="typed">
+      <button type="button" aria-expanded="${open}">${icon('layers')}<span>الأقسام النوعية</span>
+        <span class="count">${typed.stats.cards}</span>${icon('chev', 'icon chev')}</button>
+      <ul class="nav-list">${typed.sections.map((section, i) => `<li class="nav-typed" data-search="${esc(normalize(section.title))}">
+        <a class="nav-typed-link" href="#/t/${section.id}"><span class="n">${String(i + 1).padStart(2, '0')}</span><span>${esc(section.title.replace(/^\d+\.\s*/, ''))}</span>${section.converted ? `<span class="done on">${icon('check')}</span>` : ''}</a></li>`).join('')}</ul>
+    </div>`;
+  }
+
   function markActiveNav() {
     const route = parseRoute();
     $$('.nav-list a[data-k]').forEach((link) => {
@@ -41,7 +53,8 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
       const sameSection = link.dataset.s ? link.dataset.s === route.s : !route.s;
       link.classList.toggle('active', sameChapter && sameSection);
     });
-    $('#nav-home').classList.toggle('active', !route.c);
+    $('#nav-home').classList.toggle('active', !route.c && !route.t);
+    $$('.nav-typed-link').forEach((link) => link.classList.toggle('active', Boolean(route.t) && link.getAttribute('href') === '#/t/' + route.t));
     if (route.c) {
       const group = groupOf[route.c];
       const element = group && $(`.nav-group[data-group="${group.id}"]`);
@@ -50,7 +63,7 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
         state.openGroups.add(group.id);
         save();
       }
-      const sectionLink = route.s && $(`.nav-section-link[data-k="${route.c}"][data-s="${route.s}"]`);
+      const sectionLink = route.s ? $(`.nav-section-link[data-k="${route.c}"][data-s="${route.s}"]`) : null;
       const chapterItem = sectionLink?.closest('.nav-chapter');
       if (chapterItem) chapterItem.classList.add('sections-open');
       const sectionToggle = chapterItem?.querySelector('[data-sections-toggle]');
@@ -122,7 +135,7 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
         <button type="button" aria-expanded="true">${icon('star')}<span>المفضلة</span><span class="count">${favoriteChapters.length + favoriteSections.length}</span></button>
         <ul class="nav-list">${favoriteItems}</ul>
       </div>` : '';
-    $('#nav-groups').innerHTML = book.groups.map((group) => {
+    $('#nav-groups').innerHTML = typedNav() + book.groups.map((group) => {
       const open = state.openGroups.has(group.id);
       const readCount = group.chapters.filter((key) => state.read.has(key)).length;
       return `<div class="nav-group ${open ? 'open' : ''}" data-group="${group.id}">

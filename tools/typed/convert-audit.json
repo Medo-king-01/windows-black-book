@@ -1,0 +1,1334 @@
+[
+ {
+  "id": "intro-328",
+  "title": "أ. قياس الأداء العام بـ WinSAT (مدمج في Windows)",
+  "source_tokens": 43,
+  "card_tokens": 43,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "intro-348",
+  "title": "ب. قياس سرعة القرص",
+  "source_tokens": 36,
+  "card_tokens": 38,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "intro-360",
+  "title": "ج. قياس وقت الإقلاع",
+  "source_tokens": 33,
+  "card_tokens": 33,
+  "label_tokens": 0,
+  "filled": 2,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "الخطوات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p1-423",
+  "title": "كيفية الإغلاق الحقيقي (Full Shutdown)",
+  "source_tokens": 90,
+  "card_tokens": 90,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p2-546",
+  "title": "Get-HotFix — التحديثات المثبتة",
+  "source_tokens": 64,
+  "card_tokens": 52,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p2-568",
+  "title": "Get-ComputerInfo — تقرير شامل",
+  "source_tokens": 59,
+  "card_tokens": 46,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p2-610",
+  "title": "Get-WindowsCapability — ميزات اختيارية",
+  "source_tokens": 78,
+  "card_tokens": 67,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p2-632",
+  "title": "البرامج المثبّتة من السجل",
+  "source_tokens": 68,
+  "card_tokens": 60,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p2-652",
+  "title": "DISM /Get-Features — فحص ميزات Windows",
+  "source_tokens": 141,
+  "card_tokens": 132,
+  "label_tokens": 12,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-812",
+  "title": "WMIC (Windows Management Instrumentation)",
+  "source_tokens": 91,
+  "card_tokens": 93,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p3-831",
+  "title": "Cipher (الحذف الآمن)",
+  "source_tokens": 37,
+  "card_tokens": 37,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p3-842",
+  "title": "Driverquery (كشف التعريفات)",
+  "source_tokens": 27,
+  "card_tokens": 28,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p3-855",
+  "title": "الاستيلاء على الملكية (Take Ownership)",
+  "source_tokens": 14,
+  "card_tokens": 14,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p3-862",
+  "title": "منح صلاحيات كاملة",
+  "source_tokens": 16,
+  "card_tokens": 16,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p3-870",
+  "title": "3.3. شبكات CMD المتقدمة",
+  "source_tokens": 95,
+  "card_tokens": 95,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p3-895",
+  "title": "robocopy /E /L — معاينة نسخ دون حذف",
+  "source_tokens": 109,
+  "card_tokens": 104,
+  "label_tokens": 6,
+  "filled": 8,
+  "empty": [
+   "نسخة ويندوز"
+  ]
+ },
+ {
+  "id": "p3-914",
+  "title": "certutil -hashfile / Get-FileHash",
+  "source_tokens": 73,
+  "card_tokens": 59,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-959",
+  "title": "attrib — كشف وإخفاء الملفات",
+  "source_tokens": 77,
+  "card_tokens": 63,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-981",
+  "title": "mklink — روابط رمزية ووصلات",
+  "source_tokens": 92,
+  "card_tokens": 78,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-1003",
+  "title": "fsutil file createnew — ملف اختبار",
+  "source_tokens": 59,
+  "card_tokens": 48,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-1023",
+  "title": "tar — أرشفة مدمجة",
+  "source_tokens": 80,
+  "card_tokens": 66,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-1045",
+  "title": "quser — من مسجّل الدخول على الجهاز",
+  "source_tokens": 74,
+  "card_tokens": 60,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-1067",
+  "title": "fc /b — مقارنة ملفين بايت ببايت",
+  "source_tokens": 68,
+  "card_tokens": 54,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-1089",
+  "title": "subst — قرص افتراضي لمسار طويل",
+  "source_tokens": 74,
+  "card_tokens": 60,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p3-1111",
+  "title": "tree /f — شجرة المجلدات",
+  "source_tokens": 66,
+  "card_tokens": 56,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p4-1141",
+  "title": "4.1. تجاوز سياسة التنفيذ (Execution Policy)",
+  "source_tokens": 87,
+  "card_tokens": 87,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p4-1160",
+  "title": "4.2. أوامر One-Liner قوية",
+  "source_tokens": 109,
+  "card_tokens": 111,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p4-1183",
+  "title": "4.3. إدارة العمليات والخدمات",
+  "source_tokens": 52,
+  "card_tokens": 55,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p4-1196",
+  "title": "4.4. إدارة Microsoft Defender بأمان",
+  "source_tokens": 108,
+  "card_tokens": 108,
+  "label_tokens": 0,
+  "filled": 2,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "الأمر أو المسار",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p4-1211",
+  "title": "Get-Content -Wait — متابعة ملف سجل",
+  "source_tokens": 57,
+  "card_tokens": 46,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p4-1231",
+  "title": "Measure-Command — قياس زمن أمر",
+  "source_tokens": 57,
+  "card_tokens": 46,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p4-1251",
+  "title": "Start-BitsTransfer — تنزيل ملف",
+  "source_tokens": 58,
+  "card_tokens": 47,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p4-1271",
+  "title": "سجل أوامر PowerShell وخصوصيته",
+  "source_tokens": 70,
+  "card_tokens": 57,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p8-1353",
+  "title": "Get-Process — أثقل العمليات",
+  "source_tokens": 83,
+  "card_tokens": 74,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p8-1376",
+  "title": "tasklist /svc — العمليات وخدماتها",
+  "source_tokens": 79,
+  "card_tokens": 66,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p8-1399",
+  "title": "Win32_Process — سطر أوامر كل عملية",
+  "source_tokens": 77,
+  "card_tokens": 66,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p22-1523",
+  "title": "22.4. قياسات قراءة فقط للأمن والأداء",
+  "source_tokens": 124,
+  "card_tokens": 127,
+  "label_tokens": 0,
+  "filled": 2,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "الأمر أو المسار",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p22-1551",
+  "title": "typeperf — عدّادات الأداء",
+  "source_tokens": 84,
+  "card_tokens": 71,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p22-1574",
+  "title": "logman — جمع عدّادات الأداء في الخلفية",
+  "source_tokens": 98,
+  "card_tokens": 86,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p22-1598",
+  "title": "Get-Counter — عدّادات الأداء بـ PowerShell",
+  "source_tokens": 73,
+  "card_tokens": 61,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p22-1621",
+  "title": "wpr — تسجيل أداء Windows",
+  "source_tokens": 75,
+  "card_tokens": 62,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p22-1644",
+  "title": "tracerpt — تحويل ملفات ETL",
+  "source_tokens": 65,
+  "card_tokens": 55,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p5-1793",
+  "title": "5.4. إعدادات الطاقة المتقدمة",
+  "source_tokens": 95,
+  "card_tokens": 96,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p5-1953",
+  "title": "5.13. اختبار Core Parking (للتشخيص المتقدم فقط)",
+  "source_tokens": 150,
+  "card_tokens": 148,
+  "label_tokens": 2,
+  "filled": 4,
+  "empty": [
+   "نسخة ويندوز",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p5-2019",
+  "title": "powercfg /energy — تقرير كفاءة الطاقة",
+  "source_tokens": 78,
+  "card_tokens": 66,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p5-2043",
+  "title": "Get-CimInstance — حالة الذاكرة",
+  "source_tokens": 73,
+  "card_tokens": 63,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p5-2066",
+  "title": "compact /compactos — ضغط النظام",
+  "source_tokens": 65,
+  "card_tokens": 53,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p11-2216",
+  "title": "11.3. نسخ التعريفات الحالية",
+  "source_tokens": 17,
+  "card_tokens": 17,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p11-2229",
+  "title": "pnputil — الأجهزة ذات المشاكل",
+  "source_tokens": 73,
+  "card_tokens": 62,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p11-2252",
+  "title": "Get-StorageReliabilityCounter — صحة الأقراص",
+  "source_tokens": 66,
+  "card_tokens": 55,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p11-2274",
+  "title": "driverquery /si — تعريفات غير موقّعة",
+  "source_tokens": 80,
+  "card_tokens": 66,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p11-2296",
+  "title": "DISM /Get-Drivers — تعريفات خارجية وتصديرها",
+  "source_tokens": 67,
+  "card_tokens": 53,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p11-2318",
+  "title": "pnputil /disable-device — تعطيل جهاز من الطرفية",
+  "source_tokens": 74,
+  "card_tokens": 61,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2398",
+  "title": "16.4. تحسين أداء SSD",
+  "source_tokens": 107,
+  "card_tokens": 108,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p16-2474",
+  "title": "16.8. تعطيل 8.3 Filename",
+  "source_tokens": 81,
+  "card_tokens": 81,
+  "label_tokens": 2,
+  "filled": 4,
+  "empty": [
+   "نسخة ويندوز",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p16-2503",
+  "title": "16.9. تعطيل Last Access Timestamp",
+  "source_tokens": 49,
+  "card_tokens": 47,
+  "label_tokens": 2,
+  "filled": 4,
+  "empty": [
+   "نسخة ويندوز",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p16-2521",
+  "title": "CHKDSK — فحص القرص أونلاين",
+  "source_tokens": 85,
+  "card_tokens": 72,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2544",
+  "title": "fsutil volume diskfree",
+  "source_tokens": 73,
+  "card_tokens": 60,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2589",
+  "title": "vssadmin — نسخ Volume Shadow",
+  "source_tokens": 78,
+  "card_tokens": 65,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2612",
+  "title": "Win32_LogicalDisk — المساحة بالجيجابايت",
+  "source_tokens": 60,
+  "card_tokens": 47,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2634",
+  "title": "أكبر 20 ملفًا في مجلد",
+  "source_tokens": 74,
+  "card_tokens": 65,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2654",
+  "title": "diskpart /s — سكربت للقراءة فقط",
+  "source_tokens": 86,
+  "card_tokens": 75,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2674",
+  "title": "Set-Disk — تشغيل قرص Offline",
+  "source_tokens": 81,
+  "card_tokens": 69,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2696",
+  "title": "Get-StoragePool — مساحات التخزين",
+  "source_tokens": 63,
+  "card_tokens": 51,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p16-2718",
+  "title": "fsutil dirty query — هل القرص متسخ؟",
+  "source_tokens": 70,
+  "card_tokens": 59,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p28-2816",
+  "title": "28.5. أوامر تشخيص الطاقة — قراءة أولاً",
+  "source_tokens": 108,
+  "card_tokens": 109,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p28-2838",
+  "title": "powercfg /devicequery — أجهزة إيقاظ النظام",
+  "source_tokens": 82,
+  "card_tokens": 78,
+  "label_tokens": 5,
+  "filled": 7,
+  "empty": [
+   "نسخة ويندوز",
+   "النتيجة المتوقعة"
+  ]
+ },
+ {
+  "id": "p28-2854",
+  "title": "MSAcpi_ThermalZoneTemperature — حساس ACPI اختياري",
+  "source_tokens": 89,
+  "card_tokens": 87,
+  "label_tokens": 5,
+  "filled": 7,
+  "empty": [
+   "نسخة ويندوز",
+   "النتيجة المتوقعة"
+  ]
+ },
+ {
+  "id": "p9-2936",
+  "title": "9.1. إعدادات TCP/IP — ابدأ بالقيم الافتراضية",
+  "source_tokens": 205,
+  "card_tokens": 205,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p9-3064",
+  "title": "9.7. فحص إعدادات TCP — تجنّب وصفات Registry القديمة",
+  "source_tokens": 112,
+  "card_tokens": 113,
+  "label_tokens": 1,
+  "filled": 4,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p9-3114",
+  "title": "Get-NetTCPConnection مع العملية المالكة",
+  "source_tokens": 79,
+  "card_tokens": 67,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3136",
+  "title": "Test-NetConnection — اختبار منفذ",
+  "source_tokens": 68,
+  "card_tokens": 55,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3159",
+  "title": "pathping — تتبّع مع إحصاء الفقد",
+  "source_tokens": 78,
+  "card_tokens": 64,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3181",
+  "title": "netsh wlan show wlanreport",
+  "source_tokens": 72,
+  "card_tokens": 59,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3204",
+  "title": "netsh wlan show profile — كلمة سر الواي فاي",
+  "source_tokens": 80,
+  "card_tokens": 66,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3226",
+  "title": "pktmon — التقاط حزم مدمج",
+  "source_tokens": 86,
+  "card_tokens": 74,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3250",
+  "title": "Resolve-DnsName — استعلام DNS",
+  "source_tokens": 68,
+  "card_tokens": 55,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3295",
+  "title": "Get-SmbShare — المشاركات المفتوحة",
+  "source_tokens": 61,
+  "card_tokens": 47,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3339",
+  "title": "curl.exe -w — توقيت اتصال HTTP",
+  "source_tokens": 76,
+  "card_tokens": 62,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p9-3361",
+  "title": "arp -a — أجهزة الشبكة المحلية",
+  "source_tokens": 72,
+  "card_tokens": 59,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p27-3404",
+  "title": "27.2. فحص إعدادات TCP دون وصفات Buffer ثابتة",
+  "source_tokens": 81,
+  "card_tokens": 81,
+  "label_tokens": 2,
+  "filled": 4,
+  "empty": [
+   "نسخة ويندوز",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p10-3505",
+  "title": "10.5. تدقيق SMBv1 وNetBIOS",
+  "source_tokens": 80,
+  "card_tokens": 81,
+  "label_tokens": 0,
+  "filled": 2,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "الأمر أو المسار",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p10-3527",
+  "title": "whoami /priv — صلاحيات الحساب",
+  "source_tokens": 66,
+  "card_tokens": 53,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3550",
+  "title": "Get-LocalUser — تدقيق الحسابات",
+  "source_tokens": 75,
+  "card_tokens": 63,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3573",
+  "title": "Get-LocalGroupMember — أعضاء Administrators",
+  "source_tokens": 65,
+  "card_tokens": 51,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3595",
+  "title": "Disable-LocalUser — تعطيل حساب",
+  "source_tokens": 66,
+  "card_tokens": 52,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3617",
+  "title": "net accounts — سياسة كلمات السر",
+  "source_tokens": 69,
+  "card_tokens": 56,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3640",
+  "title": "auditpol — سياسة التدقيق",
+  "source_tokens": 73,
+  "card_tokens": 60,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3663",
+  "title": "secedit /export — تصدير السياسة الأمنية",
+  "source_tokens": 73,
+  "card_tokens": 59,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3685",
+  "title": "Get-AuthenticodeSignature — توقيع الملفات",
+  "source_tokens": 69,
+  "card_tokens": 58,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3707",
+  "title": "cmdkey /list — الاعتمادات المخزّنة",
+  "source_tokens": 59,
+  "card_tokens": 45,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3751",
+  "title": "fltmc filters — مرشّحات نظام الملفات",
+  "source_tokens": 79,
+  "card_tokens": 65,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3773",
+  "title": "محاولات تسجيل الدخول الفاشلة (4625)",
+  "source_tokens": 69,
+  "card_tokens": 59,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3815",
+  "title": "Alternate Data Streams — بيانات مخفية داخل الملفات",
+  "source_tokens": 88,
+  "card_tokens": 76,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3838",
+  "title": "WMI Event Subscriptions — البقاء الخفي بـ WMI",
+  "source_tokens": 89,
+  "card_tokens": 76,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3860",
+  "title": "Get-BitsTransfer -AllUsers — مهام BITS",
+  "source_tokens": 63,
+  "card_tokens": 53,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p10-3880",
+  "title": "Get-ProcessMitigation — Exploit Protection",
+  "source_tokens": 68,
+  "card_tokens": 54,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p18-3932",
+  "title": "18.1. فتح وإغلاق المنافذ عبر PowerShell",
+  "source_tokens": 92,
+  "card_tokens": 92,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p18-3970",
+  "title": "18.3. تحليل القواعد الحالية",
+  "source_tokens": 61,
+  "card_tokens": 63,
+  "label_tokens": 0,
+  "filled": 2,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "الخطوات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p19-4019",
+  "title": "19.3. البحث المتقدم في السجلات",
+  "source_tokens": 85,
+  "card_tokens": 90,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p19-4054",
+  "title": "Get-WinEvent — أخطاء آخر 24 ساعة",
+  "source_tokens": 78,
+  "card_tokens": 68,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p19-4076",
+  "title": "wevtutil — تصدير وتفريغ السجلات",
+  "source_tokens": 83,
+  "card_tokens": 72,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p12-4152",
+  "title": "w32tm — فحص ومزامنة الوقت",
+  "source_tokens": 75,
+  "card_tokens": 62,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p12-4175",
+  "title": "أحداث الإطفاء المفاجئ والشاشة الزرقاء",
+  "source_tokens": 73,
+  "card_tokens": 63,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p12-4195",
+  "title": "Checkpoint-Computer — نقطة استعادة قبل أي تعديل",
+  "source_tokens": 110,
+  "card_tokens": 97,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p12-4218",
+  "title": "reagentc /info — حالة بيئة الاسترداد",
+  "source_tokens": 71,
+  "card_tokens": 59,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p20-4297",
+  "title": "DISM — تنظيف مخزن المكوّنات",
+  "source_tokens": 72,
+  "card_tokens": 58,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p20-4319",
+  "title": "هل ينتظر الجهاز إعادة تشغيل؟",
+  "source_tokens": 76,
+  "card_tokens": 62,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p20-4341",
+  "title": "Get-WindowsUpdateLog — سجل Windows Update قابل للقراءة",
+  "source_tokens": 64,
+  "card_tokens": 54,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p13-4379",
+  "title": "13.1. التثبيت والإعداد الأساسي",
+  "source_tokens": 74,
+  "card_tokens": 74,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p13-4446",
+  "title": "13.4. أوامر WSL المهمة",
+  "source_tokens": 62,
+  "card_tokens": 62,
+  "label_tokens": 0,
+  "filled": 2,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "الخطوات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p13-4466",
+  "title": "13.5. تشغيل Docker داخل WSL2",
+  "source_tokens": 80,
+  "card_tokens": 80,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p14-4554",
+  "title": "14.1. تفعيل Hyper-V",
+  "source_tokens": 49,
+  "card_tokens": 49,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p14-4594",
+  "title": "14.3. Checkpoint (نقطة استعادة للـ VM)",
+  "source_tokens": 62,
+  "card_tokens": 62,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p17-5002",
+  "title": "17.3. إدارة المهام الموجودة",
+  "source_tokens": 95,
+  "card_tokens": 98,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ },
+ {
+  "id": "p23-5135",
+  "title": "Remove-Item -WhatIf — تنظيف TEMP بتجربة",
+  "source_tokens": 102,
+  "card_tokens": 88,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p23-5157",
+  "title": "forfiles — حذف ملفات أقدم من 30 يومًا",
+  "source_tokens": 91,
+  "card_tokens": 80,
+  "label_tokens": 11,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p23-5177",
+  "title": "متغير بيئة دائم عبر .NET بدل setx",
+  "source_tokens": 75,
+  "card_tokens": 62,
+  "label_tokens": 15,
+  "filled": 9,
+  "empty": []
+ },
+ {
+  "id": "p32-5773",
+  "title": "⚡ أمثلة تثبيت عبر winget — راجع الحزمة قبل التنفيذ",
+  "source_tokens": 126,
+  "card_tokens": 126,
+  "label_tokens": 0,
+  "filled": 3,
+  "empty": [
+   "نسخة ويندوز",
+   "مستوى الخطر",
+   "المتطلبات",
+   "النتيجة المتوقعة",
+   "التراجع",
+   "المصدر"
+  ]
+ }
+]

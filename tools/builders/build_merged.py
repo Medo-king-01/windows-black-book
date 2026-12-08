@@ -6,6 +6,7 @@ from __future__ import annotations
 import html as htmlmod
 import json
 import re
+import sys
 from pathlib import Path
 
 from markdown_it import MarkdownIt
@@ -257,5 +258,13 @@ for decision in book["decisions"]:
         if target["s"] and target["s"] not in re.findall(r'\bid="([^"]+)"',book["chapters"][target["c"]]["html"]):
             raise SystemExit(f"فشل التحقق: مرساة خريطة القرار {target['s']} غير موجودة.")
 
+# Type-based sections (content/typed/*.md) live beside the topic chapters: the
+# chapter/groups contract above is untouched, so existing routes keep working.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from typed_cards import build as build_typed  # noqa: E402
+
+book["typed"] = build_typed(ROOT / "content" / "typed")
+
 OUT.write_text("window.BOOK = "+json.dumps(book,ensure_ascii=False,separators=(",",":"))+";\n",encoding="utf-8")
 print(f"Updated {OUT.relative_to(ROOT)}: {len(book['chapters'])} chapters; {book['stats']['sections']} sections; {stats['code']} code blocks; {stats['tables']} tables")
+print(f"Typed sections: {book['typed']['stats']['sections']} sections; {book['typed']['stats']['cards']} cards; {book['typed']['stats']['emptyFields']} empty fields")
