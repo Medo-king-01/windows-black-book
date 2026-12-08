@@ -12,6 +12,9 @@
   --brand-surface: #FFFDF8;
   --brand-border: #D8D1C6;
   --brand-mid: #8D8178;
+  /* The small-label grey: --brand-mid one step darker on the same hue, because
+     the card id and the TOC counts read as text at 11px and sat at 3.33:1. */
+  --brand-mid-text: #756B63;
   --brand-text-muted: #655B55;
   --fn-amber: #F1BC57;
   --fn-teal: #126B64;
@@ -38,6 +41,9 @@ body.dark-theme {
   --brand-surface: #24211E;
   --brand-border: #3B3530;
   --brand-mid: #A99B8E;
+  /* dark already clears 4.5:1 for these labels, so the text variant keeps the
+     same value here: this token changes the light theme only. */
+  --brand-mid-text: #A99B8E;
   --brand-text-muted: #B7AAA0;
   --bg-page: #191715;
   --bg-card: #24211E;

@@ -33,7 +33,7 @@
 .tcard-head > div { min-width: 0; }
 .tcard-head h3, .tcard-origin { overflow-wrap: break-word; }
 .tcard-empty { flex: 0 0 auto; }
-.tcard-id { font-size: .7rem; color: var(--brand-mid); letter-spacing: .04em; }
+.tcard-id { font-size: .7rem; color: var(--brand-mid-text); letter-spacing: .04em; }
 .tcard-head h3 { font-size: 1.12rem; margin: .15rem 0 .25rem; letter-spacing: -.01em; }
 .tcard-origin { font-size: .74rem; color: var(--text-muted); margin: 0; }
 .tcard-empty { display: inline-flex; align-items: center; gap: .3rem; font-size: .72rem; color: var(--brand-mid); border: 1px dashed var(--border-color); border-radius: 99px; padding: .2rem .55rem; white-space: nowrap; }
@@ -121,7 +121,7 @@
 .typed-toc li { break-inside: avoid; margin-bottom: .25rem; display: flex; justify-content: space-between; gap: .5rem; }
 .typed-toc li a { color: var(--text-main); text-decoration: none; }
 .typed-toc li a:hover { color: var(--brand-red); }
-.typed-toc li .mono { color: var(--brand-mid); font-size: .72rem; }
+.typed-toc li .mono { color: var(--brand-mid-text); font-size: .72rem; }
 
 /* sidebar: typed index first, topic chapters second */
 .nav-sep { margin: .7rem .2rem .35rem; padding-top: .6rem; border-top: 1px solid var(--border-color); font-size: .68rem; font-weight: 800; color: var(--text-muted); letter-spacing: .02em; }
