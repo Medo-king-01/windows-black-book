@@ -50,6 +50,10 @@ body.dark-theme {
   --header-bg: rgba(25, 23, 21, .94);
   --code-bg: #100F0E;
   --shadow: 0 16px 42px rgba(0, 0, 0, .28);
+  /* signal red and teal read as text on the dark surfaces: the brand red is a
+     surface colour here, so the label colour is lifted until it clears 4.5:1 */
+  --brand-red-text: #F0827E;
+  --fn-teal-text: #6FD3CC;
 }
 
 body {
@@ -142,6 +146,36 @@ button:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visibl
   outline-offset: 3px;
   box-shadow: 0 0 0 5px color-mix(in srgb, var(--brand-red) 18%, transparent);
 }
+
+/* Dark theme: accents and inverted pills.
+   --brand-ink and --brand-canvas both go dark in this theme, so a pill that used
+   ink for its surface and canvas for its label turned into dark-on-dark. Those
+   pills now invert against the theme's own text colour, and every small red or
+   teal label uses the lifted text variant above. */
+body.dark-theme .tag,
+body.dark-theme .sec-h .tag,
+body.dark-theme .typed-num,
+body.dark-theme .tcard-router,
+body.dark-theme .ch-head .ch-num,
+body.dark-theme .results .rc .n,
+body.dark-theme .nav-list a.active .n,
+body.dark-theme .tpill:hover,
+body.dark-theme .index-btn[aria-pressed="true"],
+body.dark-theme .sc-focus-note a,
+body.dark-theme .prose h3 .hnum,
+body.dark-theme .prose h4 .hnum { color: var(--brand-red-text); }
+body.dark-theme .stat .icon { color: var(--brand-red-text); }
+body.dark-theme .tsimple-tag { color: var(--fn-teal-text); }
+body.dark-theme .tsimple {
+  background: color-mix(in srgb, var(--fn-teal-text) 9%, var(--bg-elevated));
+  border-color: color-mix(in srgb, var(--fn-teal-text) 32%, var(--border-color));
+}
+body.dark-theme .tpill.on,
+body.dark-theme .nav-home.active,
+body.dark-theme .sc-group-h .mono {
+  background: var(--text-main); border-color: var(--text-main); color: var(--bg-page);
+}
+body.dark-theme .tpill.on .mono { color: inherit; }
 
 @media (max-width: 980px) {
   :root { --header-h: 62px; }
