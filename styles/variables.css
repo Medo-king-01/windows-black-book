@@ -49,7 +49,7 @@
   --code-bg: #1A1716;
   --shadow: 0 12px 24px rgba(26, 23, 22, .12);
 
-  --font-ui: 'Kufam', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-ui: 'Kufam', system-ui, -apple-system, 'Segoe UI', sans-serif, 'Segoe UI Emoji', 'Noto Color Emoji', 'Apple Color Emoji';
   --font-mono: 'JetBrains Mono', 'Kufam', ui-monospace, Consolas, monospace;
   --reading-size: 16px;
   --header-h: 64px;

@@ -147,9 +147,27 @@ function markValueBlocks(root) {
   }
 }
 
+/* A four-column reference table of urls cannot shrink below the width of its own
+   words on a phone. It scrolls inside its field (the pattern the book already
+   uses for reference tables) instead of pushing the whole page sideways. */
+function wrapWideTables(root) {
+  const tables = [];
+  if (root.matches && root.matches('table') && root.closest('.tf dd')) tables.push(root);
+  if (root.querySelectorAll) tables.push(...root.querySelectorAll('.tf dd table'));
+  for (const table of tables) {
+    const parent = table.parentElement;
+    if (!parent || parent.classList.contains('tbl-scroll')) continue;
+    const box = document.createElement('div');
+    box.className = 'tbl-scroll';
+    parent.insertBefore(box, table);
+    box.appendChild(table);
+  }
+}
+
 /** Isolate every Latin run under `root` and mark whole-value LTR fields. */
 export function applyBidi(root) {
   if (!root) return root;
+  wrapWideTables(root);
   const items = collectText(root);
   if (!items.length) { markValueBlocks(root); return root; }
 

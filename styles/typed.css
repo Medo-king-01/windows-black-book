@@ -29,6 +29,10 @@
 .typed-list { display: flex; flex-direction: column; gap: 1rem; max-width: 1110px; margin: 0 auto; }
 .tcard { background: var(--book-paper, var(--bg-elevated)); border: 1px solid var(--border-color); border-radius: .75rem; padding: clamp(.9rem, 2vw, 1.35rem); box-shadow: 0 4px 16px rgba(26, 23, 22, .04); }
 .tcard-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding-bottom: .8rem; border-bottom: 1px solid var(--border-color); }
+/* a long title or origin line must shrink inside the card, not push the page sideways */
+.tcard-head > div { min-width: 0; }
+.tcard-head h3, .tcard-origin { overflow-wrap: break-word; }
+.tcard-empty { flex: 0 0 auto; }
 .tcard-id { font-size: .7rem; color: var(--brand-mid); letter-spacing: .04em; }
 .tcard-head h3 { font-size: 1.12rem; margin: .15rem 0 .25rem; letter-spacing: -.01em; }
 .tcard-origin { font-size: .74rem; color: var(--text-muted); margin: 0; }
@@ -62,6 +66,16 @@
   text-align: start; vertical-align: top; overflow-wrap: break-word;
 }
 .tf dd th { font-weight: 800; border-bottom-width: 2px; }
+/* a wide reference table scrolls inside its field rather than widening the page */
+.tbl-scroll { overflow-x: auto; margin: .5rem 0 .7rem; }
+.tbl-scroll table { margin: 0; }
+/* on a phone a four-column table keeps readable columns and scrolls sideways
+   inside its field (the book's own reference-table pattern), so the page never
+   widens and no cell is squeezed to one word per line */
+@media (max-width: 720px) {
+  .tbl-scroll table { table-layout: fixed; }
+  .tbl-scroll th, .tbl-scroll td { padding: .38rem .4rem; overflow-wrap: break-word; }
+}
 .tf dd tr:last-child td { border-bottom: 0; }
 
 
