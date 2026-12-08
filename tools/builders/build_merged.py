@@ -16,6 +16,7 @@ through the committed 42-entry table in tools/typed/chapter-map.json.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -73,6 +74,11 @@ def main() -> int:
     section_ids = {section["id"] for section in typed["sections"]}
     if len(typed["sections"]) != 12:
         fail(f"عدد الأقسام النوعية {len(typed['sections'])} لا يساوي 12.")
+
+    # Home-page counters read the card files themselves: code fences and reference tables.
+    typed_md = "".join(path.read_text(encoding="utf-8") for path in sorted(TYPED_DIR.glob("[0-9]*.md")))
+    typed["stats"]["code"] = typed_md.count("```") // 2
+    typed["stats"]["tables"] = len(re.findall(r"^\|[-: |]+\|$", typed_md, flags=re.M))
 
     chapter_map = json.loads(CHAPTER_MAP.read_text(encoding="utf-8"))
     if len(chapter_map) != 42:
