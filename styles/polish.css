@@ -1,0 +1,164 @@
+/*
+ * Edition 5.1 visual pass — editorial field manual
+ * Warm paper, restrained signal-red, crisp navigation, accessible controls.
+ * Loaded after component layers so this file is the deliberate design layer.
+ */
+:root {
+  --brand-red: #C92D31;
+  --brand-red-deep: #A91F25;
+  --brand-coral: #E5827C;
+  --brand-ink: #211D1B;
+  --brand-canvas: #F3F0E9;
+  --brand-surface: #FFFDF8;
+  --brand-border: #D8D1C6;
+  --brand-mid: #8D8178;
+  --brand-text-muted: #655B55;
+  --fn-amber: #F1BC57;
+  --fn-teal: #126B64;
+  --bg-page: var(--brand-canvas);
+  --bg-card: var(--brand-surface);
+  --bg-elevated: #FAF7F0;
+  --bg-soft: #F2EEE6;
+  --text-main: #211D1B;
+  --text-muted: #655B55;
+  --border-color: #D8D1C6;
+  --grid-line: rgba(255, 253, 248, .09);
+  --header-bg: rgba(243, 240, 233, .92);
+  --code-bg: #191614;
+  --shadow: 0 14px 36px rgba(48, 38, 31, .09);
+  --header-h: 68px;
+  --sidebar-w: 292px;
+  --motion-fast: 160ms;
+  --motion-base: 360ms;
+  --motion-slow: 650ms;
+}
+
+body.dark-theme {
+  --brand-canvas: #191715;
+  --brand-surface: #24211E;
+  --brand-border: #3B3530;
+  --brand-mid: #A99B8E;
+  --brand-text-muted: #B7AAA0;
+  --bg-page: #191715;
+  --bg-card: #24211E;
+  --bg-elevated: #201D1A;
+  --bg-soft: #2A2622;
+  --text-main: #F2EEE7;
+  --text-muted: #B7AAA0;
+  --border-color: #3B3530;
+  --grid-line: rgba(255, 253, 248, .08);
+  --header-bg: rgba(25, 23, 21, .94);
+  --code-bg: #100F0E;
+  --shadow: 0 16px 42px rgba(0, 0, 0, .28);
+}
+
+body {
+  background-image: radial-gradient(ellipse at 52% -16rem, rgba(201, 45, 49, .055), transparent 52rem);
+}
+body.dark-theme { background-image: radial-gradient(ellipse at 52% -16rem, rgba(201, 45, 49, .09), transparent 52rem); }
+
+/* A quieter, more precise chrome */
+.topbar { box-shadow: 0 1px 0 rgba(38, 30, 26, .025), 0 8px 26px rgba(38, 30, 26, .035); }
+.brand-mark { border-radius: .72rem; box-shadow: 0 5px 12px rgba(169, 31, 37, .18); }
+.search-trigger, .tool-btn { border-radius: .7rem; }
+.search-trigger { background: var(--bg-elevated); }
+.tool-btn { transition: border-color var(--motion-fast), background var(--motion-fast), color var(--motion-fast), transform var(--motion-fast); }
+.tool-btn:hover { background: var(--bg-elevated); transform: translateY(-1px); }
+.sidebar { background: color-mix(in srgb, var(--bg-page) 88%, var(--bg-card)); }
+.side-progress { background: var(--bg-card); box-shadow: 0 5px 18px rgba(48, 38, 31, .035); }
+.nav-group { border-top-color: color-mix(in srgb, var(--border-color) 72%, transparent); }
+.nav-list a.active { background: color-mix(in srgb, var(--brand-red) 7%, var(--bg-card)); }
+
+/* Editorial cards: light borders, quiet depth, clear interaction */
+.card { border-color: var(--border-color); border-radius: 1rem; box-shadow: 0 5px 20px rgba(48, 38, 31, .035); }
+.sec-h { border-bottom-color: var(--border-color); }
+.sec-h .tag { letter-spacing: .09em; }
+.btn { border-radius: .72rem; }
+.btn.primary { background: var(--brand-red); box-shadow: 0 5px 14px rgba(201, 45, 49, .18); }
+.btn.primary:hover { background: var(--brand-red-deep); }
+.btn.line { border-width: 1px; }
+
+.hero {
+  min-height: 0;
+  border-radius: 1.2rem;
+  border: 1px solid #403530;
+  border-inline-start: 5px solid var(--brand-red);
+  background: linear-gradient(128deg, #211D1B 0%, #2B211F 58%, #352220 100%);
+  box-shadow: 0 22px 56px rgba(32, 25, 22, .16);
+}
+.hero .pill { border-radius: 999px; color: #F0B8B2; background: rgba(255,255,255,.055); }
+.hero h1 { line-height: 1.34; letter-spacing: -.035em; }
+.hero p.lead { max-width: 43rem; font-weight: 500; }
+.hero-meta { gap: .55rem 1rem; }
+.hero-meta > span { padding: .24rem .5rem; border: 1px solid rgba(255,255,255,.12); border-radius: .42rem; background: rgba(255,255,255,.035); }
+.ring svg { filter: drop-shadow(0 0 24px rgba(201, 45, 49, .18)); }
+
+.stat { border-radius: .9rem; border-top: 3px solid var(--brand-red); padding: 1rem 1.1rem; }
+.stat .icon { color: var(--brand-red-deep); }
+.stat b { font-size: 1.85rem; letter-spacing: -.045em; }
+.safety > .card { padding: clamp(1rem, 2vw, 1.35rem); }
+.warn-banner { border-radius: .72rem; background: #F4E3BD; }
+body.dark-theme .warn-banner { background: #49391F; color: #F8EBD0; }
+.checklist label, .task label { border-radius: .65rem; }
+.checklist label:has(input:checked) { background: color-mix(in srgb, var(--fn-teal) 6%, var(--bg-elevated)); }
+.legend div, .howto div { border-radius: .65rem; }
+.decision, .group-card { border-radius: .9rem; transition: transform var(--motion-fast) var(--ease-brand), border-color var(--motion-fast), box-shadow var(--motion-fast); }
+.decision:hover, .group-card:hover { border-color: color-mix(in srgb, var(--brand-red) 42%, var(--border-color)); box-shadow: 0 12px 28px rgba(48, 38, 31, .08); transform: translateY(-2px); }
+.g-icon { border-radius: .8rem; background: var(--brand-ink); }
+
+/* Reader: calm paper, stronger hierarchy, less ornamental framing */
+body.reader-active .main { background: transparent; }
+.prose {
+  --book-paper: var(--bg-card);
+  border-radius: .9rem;
+  box-shadow: 0 14px 40px rgba(48, 38, 31, .075), 0 1px 2px rgba(48, 38, 31, .04);
+  line-height: 2.05;
+}
+.prose::after { inset: .42rem; border-color: color-mix(in srgb, var(--border-color) 32%, transparent); border-radius: .55rem; }
+.prose h3 { border-top-width: 1px; border-top-color: color-mix(in srgb, var(--brand-red) 28%, var(--border-color)); }
+.prose h3 .hnum, .prose h4 .hnum { color: var(--brand-red-deep); }
+.prose blockquote.callout { border-radius: .45rem .8rem .8rem .45rem; }
+.prose .table-wrap { border-radius: .7rem; }
+.prose .table-wrap th { background: #292321; }
+body.dark-theme .prose .table-wrap th { background: #342D29; }
+.prose figure.code { border-radius: .72rem; box-shadow: 0 12px 26px rgba(13, 11, 10, .14); }
+.ch-head { border-radius: .9rem; box-shadow: 0 5px 20px rgba(48, 38, 31, .045); }
+.ch-head .ch-num { color: var(--brand-red-deep); }
+.toc { border-radius: .8rem; box-shadow: 0 8px 24px rgba(48, 38, 31, .035); }
+.ch-done, .pager a { border-radius: .8rem; }
+
+/* Search is the main command surface */
+.search-box { border-width: 1px; border-radius: 1rem; box-shadow: 0 28px 72px rgba(20, 16, 14, .34); }
+.search-input { padding-block: 1.1rem; }
+.search-scopes button, .suggest button { border-radius: .55rem; }
+.results .r { border-radius: .65rem; }
+.results .r[aria-selected="true"] { background: color-mix(in srgb, var(--brand-red) 6%, var(--bg-card)); }
+.toast div { border-width: 1px; border-radius: .7rem; }
+.to-top { border-width: 1px; box-shadow: 0 6px 18px rgba(30, 23, 20, .1); }
+
+/* Ensure every control keeps a visible keyboard focus in both themes */
+button:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--brand-red) !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--brand-red) 18%, transparent);
+}
+
+@media (max-width: 980px) {
+  :root { --header-h: 62px; }
+  .sidebar { background: var(--bg-page); }
+  .hero { border-inline-start-width: 4px; }
+}
+@media (max-width: 680px) {
+  :root { --header-h: 58px; }
+  .hero { border-radius: .95rem; }
+  .hero-meta > span { font-size: .7rem; }
+  .stat { border-top-width: 2px; }
+  .prose { border-radius: .65rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .decision, .group-card, .tool-btn { transition: none; }
+}
+@media print {
+  body, body.reader-active .main { background: #fff !important; }
+  .hero, .card, .prose { box-shadow: none !important; }
+}

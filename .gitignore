@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Node/browser tooling
+node_modules/
+playwright-report/
+test-results/
+
+# Local/editor files
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+
+.npm/

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الكتاب الأسود لنظام Windows — دليل تفاعلي</title>
+  <meta name="description" content="قارئ كتاب تقني رقمي تفاعلي: فهرس قابل للطي، بحث داخل المحتوى، حفظ موضع القراءة، وأدلة Windows 10 و11." />
+  <meta name="theme-color" content="#F3F0E9" />
+  <link rel="preload" href="assets/fonts/kufam-ar.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles/main.css" />
+  <script>
+    try { if (localStorage.getItem('wbb-theme') === 'dark') document.documentElement.classList.add('pre-dark'); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a href="#main" class="sr-only">تخطَّ إلى المحتوى</a>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <button class="tool-btn menu-btn" id="menu-btn" type="button" aria-label="فتح الفهرس" aria-controls="sidebar" aria-expanded="false">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+      <a class="brand" href="#/" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark">م</span>
+        <span class="brand-text">
+          <strong>الكتاب الأسود لنظام Windows</strong>
+          <span>ميدو · دليل تفاعلي · <span class="mono" style="display:inline">v5.1</span></span>
+        </span>
+      </a>
+      <div class="spacer"></div>
+      <button class="tool-btn index-btn" id="index-btn" type="button" aria-label="إخفاء فهرس الكتاب" aria-controls="sidebar" aria-pressed="true" title="إخفاء الفهرس">
+        <svg class="icon"><use href="#i-list"/></svg><span class="txt">الفهرس</span>
+      </button>
+      <button class="search-trigger" id="search-btn" type="button" aria-label="البحث في الدليل">
+        <svg class="icon"><use href="#i-search"/></svg>
+        <span class="label">ابحث عن أمر، إعداد، أو مشكلة…</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <button class="tool-btn" id="font-btn" type="button" aria-label="تغيير حجم خط القراءة" title="حجم خط القراءة">
+        <svg class="icon"><use href="#i-type"/></svg><span class="txt mono" id="font-label">16</span>
+      </button>
+      <button class="tool-btn" id="theme-btn" type="button" aria-label="تبديل الوضع الداكن" aria-pressed="false">
+        <svg class="icon" id="theme-icon"><use href="#i-moon"/></svg><span class="txt" id="theme-label">داكن</span>
+      </button>
+    </div>
+    <div class="progress-line" id="progress-line"></div>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="فهرس الكتاب">
+      <div class="side-progress">
+        <div class="row"><span>تقدّم القراءة</span><b id="read-count">0/0</b></div>
+        <div class="bar"><i id="read-bar"></i></div>
+      </div>
+      <div class="side-filter">
+        <svg class="icon"><use href="#i-filter"/></svg>
+        <input id="side-filter" type="search" placeholder="فلترة الأجزاء…" aria-label="فلترة الأجزاء" autocomplete="off" />
+      </div>
+      <a class="nav-home" href="#/" id="nav-home"><svg class="icon"><use href="#i-home"/></svg>الرئيسية</a>
+      <div id="nav-favs"></div>
+      <nav id="nav-groups"></nav>
+      <div class="side-foot">
+        التوافق: راجع إصدار Windows وطبعة النظام لكل خطوة.<br />
+        يُحفظ تقدّمك ومفضلتك على هذا الجهاز فقط.
+      </div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="view" id="view" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <!-- Search modal -->
+  <div class="modal" id="search-modal" role="dialog" aria-modal="true" aria-label="البحث في الدليل">
+    <div class="search-box">
+      <div class="search-input">
+        <svg class="icon"><use href="#i-search"/></svg>
+        <input id="search-input" type="search" placeholder="مثال: DNS، SysMain، winget، الشاشة الزرقاء…" autocomplete="off" aria-controls="results" />
+        <kbd>Esc</kbd>
+      </div>
+      <div class="search-scopes" id="search-scopes"></div>
+      <div class="results" id="results" role="listbox"></div>
+      <div class="search-foot">
+        <span><kbd>↑</kbd><kbd>↓</kbd> تنقّل</span>
+        <span><kbd>Enter</kbd> فتح</span>
+        <span><kbd>/</kbd> بحث سريع</span>
+        <span id="search-count" style="margin-right:auto"></span>
+      </div>
+    </div>
+  </div>
+
+  <button class="to-top" id="to-top" type="button" aria-label="العودة للأعلى"><svg class="icon"><use href="#i-up"/></svg></button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><div><span class="dot"></span><span id="toast-msg">تم النسخ</span></div></div>
+
+  <!-- Icon sprite: ink line 2.2px, rounded -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V5h11v2M9.5 5v14M7 19h5M14 13v-1.5h7V13M17.5 11.5V19M16 19h3"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.5 20h19z"/><path d="M12 10v4.5M12 17.5h.01"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M3.5 14.5h17M10 9.5v10"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="m7 9.5 3 2.5-3 2.5M12.5 15h4.5"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0"/><path d="m12 15 4-5"/><circle cx="12" cy="15.5" r="1.3"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.8 16a4.8 4.8 0 0 1 6.4 0"/><path d="M12 19.5h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5 19.5 6v6c0 4.5-3.2 7.6-7.5 8.5C7.7 19.6 4.5 16.5 4.5 12V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3l7.5-7.5a4 4 0 0 1-2-2z"/><path d="M14.5 6.5 17 4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3.5 9 4.5-9 4.5L3 8z"/><path d="m3 12.5 9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3.5c.6 4.4 2.6 6.4 7 7-4.4.6-6.4 2.6-7 7-.6-4.4-2.6-6.4-7-7 4.4-.6 6.4-2.6 7-7z"/><path d="M19 17.5v3M17.5 19h3"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4.5 5.5A2 2 0 0 1 6.5 3.5H19.5v14H6.5a2 2 0 0 0-2 2z"/><path d="M4.5 19.5a2 2 0 0 0 2 2h13v-4"/></symbol>
+  </svg>
+
+  <script src="data/generated/book.js"></script>
+  <script type="module" src="src/app/main.js"></script>
+</body>
+</html>

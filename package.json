@@ -1,0 +1,10 @@
+{
+  "name": "windows-black-book",
+  "version": "5.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "node --test tests/unit/*.test.js"
+  }
+}

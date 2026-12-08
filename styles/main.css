@@ -1,0 +1,10 @@
+/* تجميع طبقات CSS بالترتيب الذي يحافظ على أولوية القواعد الأصلية */
+@import url("./variables.css");
+@import url("./reset.css");
+@import url("./base.css");
+@import url("./components.css");
+@import url("./layout.css");
+@import url("./features.css");
+@import url("./responsive.css");
+@import url("./reader.css");
+@import url("./polish.css");
