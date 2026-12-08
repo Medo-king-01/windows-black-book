@@ -42,3 +42,14 @@ Remaining steps, in order:
   the split timing card), so `typed_from_files.py` must reproduce whatever the converter
   does for those blocks rather than assuming one card per block. Compare card ids and
   fields against `tools/typed/cards.json` before switching the build over.
+
+## Where the file-based converter stands (typed_from_files.py)
+
+Built and compared against `tools/typed/cards.json`:
+- same 418 card ids, same per-section counts, 0 token mismatches inside every card;
+- field text identical for 417 of 418 cards (one card, p16-2674, parses its heading into
+  the wrong place);
+- origin strings differ only in the trailing line number for 59 cards (the old converter
+  counts one trailing line more than the trimmed entry span).
+Next: fix those two, then switch `tools/build.py` over, drop the chapter payload, and
+delete the single file.

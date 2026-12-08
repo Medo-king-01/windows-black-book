@@ -23,6 +23,7 @@ SECTIONS = ROOT / "content" / "typed" / "sections.json"
 ASSIGN = ROOT / "tools" / "typed" / "assignment.json"
 
 ENTRY_RE = re.compile(r"^#{5,6} ")
+CHAPTER_MARK_RE = re.compile(r"^\s*<!-- book-chapter:")
 MAX_LINES = 1500
 FENCE_RE = re.compile(r"^\s*(```+|~~~+)")
 
@@ -38,6 +39,8 @@ def entry_spans(lines):
             if FENCE_RE.match(l2):
                 fence = not fence
             elif not fence:
+                if CHAPTER_MARK_RE.match(l2):
+                    break
                 m = re.match(r"^(#{2,6}) ", l2)
                 if m and len(m.group(1)) <= level:
                     break
@@ -133,6 +136,13 @@ def main(write=False):
     order = [s["id"] for s in sections]
     titles = {s["id"]: s["title"] for s in sections}
     assign = json.loads(ASSIGN.read_text(encoding="utf-8"))
+    rows = json.loads((ROOT / "tools" / "typed" / "map.json").read_text(encoding="utf-8"))
+    targets = {r["line"]: r["target"] for r in rows}
+    chapter_rows = {r["line"]: r for r in rows if r.get("source") == "chapter"}
+
+    def target_for_line(line_no):
+        target = targets.get(line_no)
+        return None if target in (None, "nowhere") else target
 
     def target_for(key_parts):
         if key_parts is None:
@@ -147,16 +157,32 @@ def main(write=False):
 
     keys = entry_keys(lines)
     spans = entry_spans(lines)
-    # lines covered by an entry
+    # a chapter with no #### section is itself the entry (appendix A/B/C, closing note)
+    for line_no in chapter_rows:
+        start = line_no - 1
+        if any(a == start for a, _ in spans):
+            continue
+        end = next((i for i in range(start + 1, len(lines)) if re.match(r"^#{2,3} ", lines[i])), len(lines))
+        spans.append((start, end))
+        keys[start] = (chapter_rows[line_no]["chapter"], 0, 0)
+    spans.sort()
+    # lines covered by an entry: trailing blank lines and --- separators stay structure
+    def trimmed_end(start, end):
+        last = end
+        while last > start + 1 and (not lines[last - 1].strip() or CHAPTER_MARK_RE.match(lines[last - 1])):
+            last -= 1
+        return last
+
     owner = {}
     for start, end in spans:
-        for idx in range(start, end):
+        for idx in range(start, trimmed_end(start, end)):
             owner[idx] = start
 
     # group / chapter / section titles, tracked across the document so each entry can
     # carry the origin string the cards use today (metadata comment, not book text)
     span_end = {a: b for a, b in spans}
     origin_of = {}
+    span_of = {}
     group_title = section_title = ""
     in_fence = False
     for idx, line in enumerate(lines):
@@ -179,6 +205,7 @@ def main(write=False):
             while last > idx + 1 and not lines[last - 1].strip():
                 last -= 1
             origin_of[idx] = f"{group_title} › {section_title} › الأسطر {idx + 1}–{last}"
+            span_of[idx] = (idx + 1, last)
 
     blocks = []  # (section_id or None, [lines])
     pending = []
@@ -186,11 +213,13 @@ def main(write=False):
         if idx in owner:
             start = owner[idx]
             if idx == start:
-                target = target_for(keys.get(start))
+                target = target_for_line(start + 1) if (start + 1) in targets else target_for(keys.get(start))
                 key = keys.get(start)
                 meta = ""
                 if key:
-                    meta = f"<!-- entry: {key[0]}|{key[1]}|{key[2]} origin: {origin_of.get(start, '')} -->\n"
+                    first, last = start + 1, trimmed_end(start, span_end.get(start, start + 1))
+                    meta = (f"<!-- entry: {key[0]}|{key[1]}|{key[2]} lines: {first}-{last} "
+                            f"origin: {origin_of.get(start, '')} -->\n")
                 blocks.append((target, [meta, line] if meta else [line]))
             else:
                 blocks[-1][1].append(line)

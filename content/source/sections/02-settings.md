@@ -1,5 +1,5 @@
 <!-- typed-section: 02-settings -->
-<!-- entry: intro|1|1 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.1. إدارة الموارد وبدء التشغيل (Resource & Startup Management) › الأسطر 121–144 -->
+<!-- entry: intro|1|1 lines: 121-144 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.1. إدارة الموارد وبدء التشغيل (Resource & Startup Management) › الأسطر 121–144 -->
 ##### أ. تعطيل برامج بدء التشغيل غير الضرورية
 
 > 🟢 **مستوى الأمان:** آمن جداً.
@@ -24,8 +24,7 @@
 
 > ⚠️ **القاعدة:** إذا لم تكن تعرف وظيفة البرنامج، ابحث عنه أولاً قبل التعطيل.
 > 📚 **مرجع:** [Microsoft - Tips to improve PC performance](https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows)
-
-<!-- entry: intro|1|2 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.1. إدارة الموارد وبدء التشغيل (Resource & Startup Management) › الأسطر 146–172 -->
+<!-- entry: intro|1|2 lines: 146-172 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.1. إدارة الموارد وبدء التشغيل (Resource & Startup Management) › الأسطر 146–172 -->
 ##### ب. تقييد تطبيقات الخلفية (Background Apps)
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -53,8 +52,7 @@ Settings → Apps → Installed apps
 | Tips / Get Help | Never |
 
 > 📚 **للتفصيل المتقدم:** إدارة بدء التشغيل وتطبيقات الخلفية عبر أدوات النظام في [الفصل 5](#/c/p5). هذا القسم يقتصر على إعداد سريع من واجهة Windows.
-
-<!-- entry: intro|2|1 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.2. إعدادات الطاقة والأداء (Power & Performance Settings) › الأسطر 176–189 -->
+<!-- entry: intro|2|1 lines: 176-189 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.2. إعدادات الطاقة والأداء (Power & Performance Settings) › الأسطر 176–189 -->
 ##### أ. تفعيل خطة الأداء العالي (High Performance Power Plan)
 
 > 🟡 **مستوى الأمان:** آمن (لكنه يزيد استهلاك البطارية في الأجهزة المحمولة).
@@ -69,8 +67,7 @@ Settings → Apps → Installed apps
 > 💡 **للأجهزة المحمولة:** استخدم **Balanced** عند العمل على البطارية للحفاظ على عمرها.
 > 📚 **مرجع:** [Microsoft - Power plans](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options)
 > 📚 **للتفصيل:** خطط الطاقة المتقدمة وخيارات الأداء والحرارة في [الفصل 5](#/c/p5) و[الفصل 28](#/c/p28). اختيار High Performance قد يزيد استهلاك الطاقة، ولا يضمن تردداً ثابتاً للمعالج في كل جهاز.
-
-<!-- entry: intro|3|1 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.3. الرسوميات والمؤثرات البصرية (Graphics & Visual Effects) › الأسطر 193–213 -->
+<!-- entry: intro|3|1 lines: 193-213 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.3. الرسوميات والمؤثرات البصرية (Graphics & Visual Effects) › الأسطر 193–213 -->
 ##### أ. ضبط المؤثرات المرئية لأفضل أداء
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -92,8 +89,7 @@ Settings → Apps → Installed apps
 | Drop shadows... | ❌ مُعطل | تقليل الحمل البصري |
 
 > 💡 **البديل السريع:** اختر **Adjust for best performance** ثم أعد تفعيل الخيارين المذكورين فقط.
-
-<!-- entry: intro|3|2 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.3. الرسوميات والمؤثرات البصرية (Graphics & Visual Effects) › الأسطر 215–237 -->
+<!-- entry: intro|3|2 lines: 215-237 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.3. الرسوميات والمؤثرات البصرية (Graphics & Visual Effects) › الأسطر 215–237 -->
 ##### ب. تفعيل Hardware-Accelerated GPU Scheduling
 
 > 🟡 **مستوى الأمان:** آمن (يتطلب إعادة تشغيل).
@@ -117,8 +113,7 @@ Settings → System → Display → Graphics
 > إذا لم يظهر الخيار في Settings، فغالباً أن الجهاز أو التعريف أو إصدار Windows لا يقدمه. لا تنشئ قيمة Registry لإجبار الميزة؛ حدّث Windows والتعريف من مصدر الشركة ثم تحقق من الوثائق الرسمية.
 > 📚 **مرجع:** [Microsoft - GPU Scheduling](https://devblogs.microsoft.com/directx/hardware-accelerated-gpu-scheduling/)
 > 📚 **للمقارنة:** إعدادات تعريف NVIDIA/AMD وتسريع المتصفح بتفصيل أكبر في [الفصل 5](#/c/p5). Hardware-Accelerated GPU Scheduling خيار مختلف عن Hardware Acceleration داخل المتصفح.
-
-<!-- entry: intro|4|1 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.4. التخزين والصيانة (Storage & Maintenance) › الأسطر 241–261 -->
+<!-- entry: intro|4|1 lines: 241-261 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.4. التخزين والصيانة (Storage & Maintenance) › الأسطر 241–261 -->
 ##### أ. تفعيل Storage Sense
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -140,8 +135,7 @@ Settings → System → Storage → Storage Sense: On
 
 > ⚠️ **تحذير:** لا تُفعّل حذف Downloads إذا كنت تُنزّل ملفات كبيرة وتتركها مؤقتاً.
 > 📚 **حدود هذا الإجراء:** Storage Sense يدير الملفات المؤقتة والمساحة الحرة؛ لا يضبط الأقسام أو صحة القرص أو إعدادات SSD منخفضة المستوى. راجع [الفصل 16](#/c/p16) لهذه العمليات، و[الفصل 22](#/c/p22) لقياس الأداء.
-
-<!-- entry: intro|6|1 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.6. تحسينات متقدمة (Advanced Tweaks) › الأسطر 284–307 -->
+<!-- entry: intro|6|1 lines: 284-307 origin: الجزء التمهيدي: إعدادات Windows المدمجة — التحسين المتوازن والآمن › ت.6. تحسينات متقدمة (Advanced Tweaks) › الأسطر 284–307 -->
 ##### أ. تحجيم الذاكرة الظاهرية (Virtual Memory / Pagefile)
 
 > 🟡 **مستوى الأمان:** متقدم.
@@ -166,8 +160,7 @@ Settings → System → Storage → Storage Sense: On
 | 32 GB | 4096 MB | 4096 MB |
 
 > 📚 **مرجع:** [Microsoft - تحديد حجم ملف الترحيل وفق احتياج كل نظام](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/how-to-determine-the-appropriate-page-file-size-for-64-bit-versions-of-windows)
-
-<!-- entry: p2|1|0 origin: الجزء الثاني: أدوات Windows المدمجة › 2.1. God Mode (لوحة التحكم المطورة) › الأسطر 455–467 -->
+<!-- entry: p2|1|0 lines: 455-467 origin: الجزء الثاني: أدوات Windows المدمجة › 2.1. God Mode (لوحة التحكم المطورة) › الأسطر 455–467 -->
 #### 2.1. God Mode (لوحة التحكم المطورة)
 
 > 🟢 **الوظيفة:** مجلد خاص يجمع 200+ إعداد متقدم في مكان واحد.
@@ -181,23 +174,19 @@ GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}
 3. سيتغير شكله ليصبح أيقونة Control Panel
 
 > 📚 **مرجع:** [Microsoft - CLSID Key](https://learn.microsoft.com/en-us/windows/win32/com/clsid-key-hklm)
-
-<!-- entry: p7|1|0 origin: الجزء السابع: Group Policy Editor › 7.1. Group Policy Editor ونسخة Windows Home › الأسطر 1305–1309 -->
+<!-- entry: p7|1|0 lines: 1305-1309 origin: الجزء السابع: Group Policy Editor › 7.1. Group Policy Editor ونسخة Windows Home › الأسطر 1305–1309 -->
 #### 7.1. Group Policy Editor ونسخة Windows Home
 
 المحرر المحلي `gpedit.msc` غير مدرج رسمياً في Windows Home. لا تستخدم ملفات BAT/PowerShell غير رسمية لإضافة حزم Group Policy إلى Home؛ قد تكون الحزم غير مناسبة للبناء أو تغيّر مكونات النظام. استخدم Settings أو الخيارات المدعومة في طبعتك، أو اختر طبعة Windows تدعم السياسة المطلوبة وفق الترخيص.
 
 في الأجهزة المُدارة، لا تغيّر سياسات Domain/Intune/Group Policy محلياً دون موافقة المسؤول.
-
-<!-- entry: p8|2|0 origin: الجزء الثامن: إدارة الخدمات › 8.2. إعداد بيانات التشخيص والخصوصية › الأسطر 1342–1346 -->
+<!-- entry: p8|2|0 lines: 1342-1346 origin: الجزء الثامن: إدارة الخدمات › 8.2. إعداد بيانات التشخيص والخصوصية › الأسطر 1342–1346 -->
 #### 8.2. إعداد بيانات التشخيص والخصوصية
 
 تعطيل خدمات التشخيص أو حجب نطاقات Microsoft بملف hosts ليس طريقة موثوقة لإيقاف كل جمع بيانات، وقد يعطل وظائف أو تحديثات. استخدم **Settings → Privacy & security → Diagnostics & feedback** والإعدادات/السياسات الرسمية المناسبة لإصدار Windows والمؤسسة. اختر أقل مستوى مسموح به، مع إبقاء متطلبات التحديث والدعم، ولا تضف نطاقات إلى hosts كقائمة حظر عامة.
 
 > 📚 **مرجع:** [Microsoft — Configure Windows diagnostic data](https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization)
-
-
-<!-- entry: p5|2|0 origin: الجزء الخامس: تحسين الأداء الشامل › 5.2. ضبط بيانات التشخيص والخصوصية › الأسطر 1765–1771 -->
+<!-- entry: p5|2|0 lines: 1765-1771 origin: الجزء الخامس: تحسين الأداء الشامل › 5.2. ضبط بيانات التشخيص والخصوصية › الأسطر 1765–1771 -->
 #### 5.2. ضبط بيانات التشخيص والخصوصية
 
 راجع **Settings → Privacy & security → Diagnostics & feedback**، وأوقف **Send optional diagnostic data** إذا لم تكن تحتاجه. قد تختلف الخيارات المتاحة حسب إصدار Windows والطبعة وسياسة المؤسسة؛ البيانات المطلوبة للتشغيل/التحديث ليست كلها قابلة للإيقاف.
@@ -205,8 +194,7 @@ GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}
 لا تستخدم Registry لفرض مستوى لا تدعمه طبعتك، ولا توقف `DiagTrack` أو تغيّر نوع بدءها كطريقة عامة للخصوصية أو الأداء. استخدم سياسات Microsoft الموثقة في بيئة مُدارة، وتحقق من أثرها على تحديثات Windows والدعم والتشخيص.
 
 > 📚 **مرجع:** [Microsoft — Configure Windows diagnostic data](https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization)
-
-<!-- entry: p5|3|0 origin: الجزء الخامس: تحسين الأداء الشامل › 5.3. إدارة التطبيقات في الخلفية (المستوى المتقدم) › الأسطر 1773–1791 -->
+<!-- entry: p5|3|0 lines: 1773-1791 origin: الجزء الخامس: تحسين الأداء الشامل › 5.3. إدارة التطبيقات في الخلفية (المستوى المتقدم) › الأسطر 1773–1791 -->
 #### 5.3. إدارة التطبيقات في الخلفية (المستوى المتقدم)
 
 > 💡 الإعداد الأساسي مُغطى في الجزء التمهيدي (ت.1). هنا نتناول الفحص الشامل عبر PowerShell.
@@ -226,8 +214,7 @@ $pkg = Get-AppxPackage -Name "*Weather*"
 Write-Host "اسم الحزمة: $($pkg.PackageFullName)"
 Write-Host "عدّل إذن الخلفية من: Settings → Apps → Installed apps → $($pkg.Name) → Advanced options"
 ```
-
-<!-- entry: p5|9|1 origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. ضبط إعدادات بطاقة الرسوميات (NVIDIA/AMD) › الأسطر 1867–1895 -->
+<!-- entry: p5|9|1 lines: 1867-1895 origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. ضبط إعدادات بطاقة الرسوميات (NVIDIA/AMD) › الأسطر 1867–1895 -->
 ##### لـ NVIDIA
 
 **المسار:**
@@ -257,8 +244,7 @@ NVIDIA Control Panel ← Display ← Change resolution
 - تأكد من تعيين أعلى Refresh Rate مدعوم (144Hz / 165Hz / 240Hz)
 - فعّل G-Sync إذا كانت شاشتك تدعمه: `Set up G-SYNC ← Enable G-SYNC`
 - لـ HDR: شغّله من `Windows Settings → System → Display → HDR` (وليس من NVIDIA)
-
-<!-- entry: p5|9|2 origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. ضبط إعدادات بطاقة الرسوميات (NVIDIA/AMD) › الأسطر 1897–1917 -->
+<!-- entry: p5|9|2 lines: 1897-1917 origin: الجزء الخامس: تحسين الأداء الشامل › 5.9. ضبط إعدادات بطاقة الرسوميات (NVIDIA/AMD) › الأسطر 1897–1917 -->
 ##### لـ AMD
 
 **المسار:**
@@ -280,8 +266,7 @@ NVIDIA Control Panel ← Display ← Change resolution
 > 💡 **FreeSync/HDMI 2.1 [2026]:** إذا كانت شاشتك تدعم FreeSync Premium، فعّله من `Radeon Software ← Display ← AMD FreeSync: Enabled`
 
 > 📚 **مرجع:** [NVIDIA Control Panel Guide](https://www.nvidia.com/en-us/support/) | [AMD Radeon Software](https://www.amd.com/en/technologies/software)
-
-<!-- entry: p5|10|0 origin: الجزء الخامس: تحسين الأداء الشامل › 5.10. تعطيل Hardware Acceleration في المتصفحات › الأسطر 1919–1940 -->
+<!-- entry: p5|10|0 lines: 1919-1940 origin: الجزء الخامس: تحسين الأداء الشامل › 5.10. تعطيل Hardware Acceleration في المتصفحات › الأسطر 1919–1940 -->
 #### 5.10. تعطيل Hardware Acceleration في المتصفحات
 
 > 🟡 **مستوى الأمان:** متوسط.
@@ -304,7 +289,7 @@ Settings → General → Performance
 > - واجهت تعليقات متكررة في المتصفح
 > - لاحظت استهلاكاً عالياً غير مبرر لـ GPU
 > - يوجد تعارض مع تعريف كرت الشاشة
-<!-- entry: p16|3|0 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.3. Storage Spaces (تجميع أقراص وإتاحة) › الأسطر 2382–2396 -->
+<!-- entry: p16|3|0 lines: 2382-2396 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.3. Storage Spaces (تجميع أقراص وإتاحة) › الأسطر 2382–2396 -->
 #### 16.3. Storage Spaces (تجميع أقراص وإتاحة)
 
 Storage Spaces يجمع أقراصاً فعلية في مساحة منطقية بخيارات مرآة/Parity. لا يُعد بديلاً عن نسخة احتياطية منفصلة؛ فقد يتأثر المسبح بعطل متزامن أو تلف أو حذف/تشفير الملفات. تحمّل الأعطال والسعة الفعلية يعتمدان على عدد الأقراص ونوع التخطيط وإصدار Windows.
@@ -320,8 +305,7 @@ Storage Spaces يجمع أقراصاً فعلية في مساحة منطقية �
 
 > ⚠️ **لا تسمِّ المرآة نسخة احتياطية:** Two-way Mirror قد يحافظ على الإتاحة عند تعطل قرص واحد وفق التخطيط، لكنه لا يحمي من حذف الملفات أو برمجية الفدية أو الحريق/سرقة الجهاز؛ احتفظ بنسخة مستقلة.
 > 📚 **مرجع:** [Microsoft - Storage Spaces](https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/overview)
-
-<!-- entry: p16|6|0 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.6. WriteCache Policy للـ SSD › الأسطر 2439–2451 -->
+<!-- entry: p16|6|0 lines: 2439-2451 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.6. WriteCache Policy للـ SSD › الأسطر 2439–2451 -->
 #### 16.6. WriteCache Policy للـ SSD
 
 > 🟡 **مستوى الأمان:** متوسط.
@@ -335,8 +319,7 @@ Device Manager ← Disk Drives ← انقر يمين على SSD ← Properties
 ```
 
 > ⚠️ **تحذير:** إذا انقطعت الكهرباء فجأة قد تفقد بيانات غير محفوظة. على اللابتوب مع البطارية هذا أأمن منه على الكمبيوتر المكتبي.
-
-<!-- entry: p16|7|0 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.7. ReadyBoost - السر المنسي لأجهزة HDD › الأسطر 2453–2472 -->
+<!-- entry: p16|7|0 lines: 2453-2472 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › 16.7. ReadyBoost - السر المنسي لأجهزة HDD › الأسطر 2453–2472 -->
 #### 16.7. ReadyBoost - السر المنسي لأجهزة HDD
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -357,8 +340,7 @@ File Explorer ← انقر يمين على USB ← Properties ← ReadyBoost
 ```
 
 > 💡 **نصيحة:** استخدم USB 3.0 أو أحدث للحصول على أفضل أداء.
-
-<!-- entry: p28|3|0 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › 28.3. إعدادات الطاقة: ابدأ بالافتراضي والقياس › الأسطر 2792–2807 -->
+<!-- entry: p28|3|0 lines: 2792-2807 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › 28.3. إعدادات الطاقة: ابدأ بالافتراضي والقياس › الأسطر 2792–2807 -->
 #### 28.3. إعدادات الطاقة: ابدأ بالافتراضي والقياس
 
 تؤثر خطة الطاقة في الاستجابة واستهلاك الكهرباء والحرارة. خيار الأداء الأقصى قد يزيد استهلاك الطاقة والضوضاء ولا يضمن تحسناً ملموساً؛ لا تضبط الحد الأدنى للمعالج على 100% ولا توقف ميزات توفير الطاقة كإعداد عام.
@@ -375,15 +357,13 @@ File Explorer ← انقر يمين على USB ← Properties ← ReadyBoost
 powercfg /getactivescheme
 powercfg /query
 ```
-
-<!-- entry: p31|1|0 origin: الجزء الحادي والثلاثون: إعداد الصوت وتشخيصه › 31.1. اختيار جهاز الإخراج والإدخال › الأسطر 2880–2884 -->
+<!-- entry: p31|1|0 lines: 2880-2884 origin: الجزء الحادي والثلاثون: إعداد الصوت وتشخيصه › 31.1. اختيار جهاز الإخراج والإدخال › الأسطر 2880–2884 -->
 #### 31.1. اختيار جهاز الإخراج والإدخال
 
 افتح **Settings → System → Sound**، واختر جهاز الإخراج والإدخال الصحيحين. تحقق من مستوى الصوت، الكتم، التوصيل، ومؤشر اختبار الجهاز قبل تعديل التعريفات. عند استخدام شاشة HDMI/USB أو سماعة Bluetooth، قد يختار Windows ذلك الجهاز تلقائياً.
 
 في **More sound settings / Sound Control Panel**، اجعل الجهاز المقصود افتراضياً عند الحاجة. لا ترفع مستوى الميكروفون إلى 100% تلقائياً؛ ابدأ بمستوى يمنع التشويه والضوضاء واختبر التسجيل.
-
-<!-- entry: p31|2|0 origin: الجزء الحادي والثلاثون: إعداد الصوت وتشخيصه › 31.2. Enhancements والصوت المكاني › الأسطر 2886–2893 -->
+<!-- entry: p31|2|0 lines: 2886-2893 origin: الجزء الحادي والثلاثون: إعداد الصوت وتشخيصه › 31.2. Enhancements والصوت المكاني › الأسطر 2886–2893 -->
 #### 31.2. Enhancements والصوت المكاني
 
 قد توفر بعض الأجهزة والمؤثرات خيارات مثل Equalizer أو Loudness Equalization أو Virtualization؛ وقد لا تظهر مع كل تعريف. هذه المعالجة تغيّر الصوت وقد تزيد التشويه أو التأخير، ولا تعني تحسناً موضوعياً لكل المحتوى.
@@ -392,15 +372,13 @@ powercfg /query
 - يمكن تفعيل **Mono audio** من **Settings → Accessibility → Audio** عند الحاجة لدمج القناتين.
 - تتوفر خيارات Spatial audio بحسب إصدار Windows والجهاز والتطبيق والترخيص. تحقق من الخيارات الظاهرة ووثائق مزودها؛ لا تفترض أن صيغة مدفوعة/مجانية أو توافقاً معيناً ثابت عبر الزمن.
 - عند استخدام سماعات ألعاب، تحقق هل التطبيق نفسه يطبق محاكاة مكانية لتجنب معالجة مزدوجة.
-
-<!-- entry: p31|3|0 origin: الجزء الحادي والثلاثون: إعداد الصوت وتشخيصه › 31.3. Sample rate وExclusive mode › الأسطر 2895–2899 -->
+<!-- entry: p31|3|0 lines: 2895-2899 origin: الجزء الحادي والثلاثون: إعداد الصوت وتشخيصه › 31.3. Sample rate وExclusive mode › الأسطر 2895–2899 -->
 #### 31.3. Sample rate وExclusive mode
 
 افتح خصائص جهاز التشغيل من **Sound Control Panel → Playback → Properties → Advanced** إذا كانت هذه الصفحة متاحة. اختر تنسيقاً يدعمه الجهاز والتطبيق؛ 24-bit أو 96 kHz لا يضمنان جودة مسموعة أعلى، وقد يسبب اختلاف التنسيقات إعادة أخذ عينات أو مشكلات توافق.
 
 خيار **Allow applications to take exclusive control** مخصص لتطبيقات تحتاج وصولاً حصرياً. عطّله مؤقتاً فقط إذا كان التطبيق يحتجز الجهاز أو يسبب تعارضاً، ثم اختبره وأعد الخيار السابق إن لم يساعد.
-
-<!-- entry: p9|2|0 origin: الجزء التاسع: تحسين الشبكات › 9.2. إعدادات كرت الشبكة المتقدمة › الأسطر 2973–2983 -->
+<!-- entry: p9|2|0 lines: 2973-2983 origin: الجزء التاسع: تحسين الشبكات › 9.2. إعدادات كرت الشبكة المتقدمة › الأسطر 2973–2983 -->
 #### 9.2. إعدادات كرت الشبكة المتقدمة
 
 **المسار:** Device Manager → Network Adapters → [كرتك] → Properties → Advanced
@@ -412,8 +390,7 @@ powercfg /query
 | Throughput Booster | اترك الافتراضي ما لم توصي الشركة بخلاف ذلك | تختلف التسمية والأثر حسب التعريف؛ لا توجد قيمة مخصصة لكل الألعاب |
 | Jumbo Packet | لا تفعّله إلا إذا دعمته كل الأجهزة والمسار | قيمة MTU غير المتوافقة قد تمنع الاتصال أو تجزئ الحزم |
 | Wireless Mode | Auto أو القيمة المدعومة من نقطة الوصول | حصرها في معيار واحد قد يمنع الاتصال بشبكات أقدم |
-
-<!-- entry: p9|4|0 origin: الجزء التاسع: تحسين الشبكات › 9.4. تحسين إعدادات DNS › الأسطر 2992–3013 -->
+<!-- entry: p9|4|0 lines: 2992-3013 origin: الجزء التاسع: تحسين الشبكات › 9.4. تحسين إعدادات DNS › الأسطر 2992–3013 -->
 #### 9.4. تحسين إعدادات DNS
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -436,8 +413,7 @@ Settings → Network & Internet → Advanced network settings
 
 > 💡 **نصيحة:** لا يوجد مزوّد أسرع للجميع. قارن زمن حل الأسماء والموثوقية من شبكتك، واختر سياسة الخصوصية/التصفية التي تناسبك. إذا لم يتحسن شيء أو تعطلت خدمات داخلية، أعد إعداد DNS إلى تلقائي (DHCP).
 > 📚 **مرجع:** [Cloudflare - 1.1.1.1](https://1.1.1.1/dns/) | [Google Public DNS](https://developers.google.com/speed/public-dns)
-
-<!-- entry: p9|5|0 origin: الجزء التاسع: تحسين الشبكات › 9.5. تعطيل بروتوكولات › الأسطر 3015–3032 -->
+<!-- entry: p9|5|0 lines: 3015-3032 origin: الجزء التاسع: تحسين الشبكات › 9.5. تعطيل بروتوكولات › الأسطر 3015–3032 -->
 #### 9.5. تعطيل بروتوكولات
 
 > 🟢 **مستوى الأمان:** آمن (إذا لم تشارك ملفات على شبكة محلية).
@@ -456,7 +432,7 @@ Network adapter → Properties
 > - تشارك ملفات أو طابعات على شبكة منزلية/عمل
 > - تستخدم Remote Desktop داخلياً
 > - تحتاج إلى الوصول لمشاركات شبكية (Network Shares)
-<!-- entry: p10|2|0 origin: الجزء العاشر: الأمن المتقدم › 10.2. BitLocker بدون TPM › الأسطر 3480–3487 -->
+<!-- entry: p10|2|0 lines: 3480-3487 origin: الجزء العاشر: الأمن المتقدم › 10.2. BitLocker بدون TPM › الأسطر 3480–3487 -->
 #### 10.2. BitLocker بدون TPM
 
 **المسار:** GPEdit → Administrative Templates → Windows Components → BitLocker Drive Encryption → Operating System Drives
@@ -465,8 +441,7 @@ Network adapter → Properties
 
 > 💡 **البديل:** استخدم كلمة مرور أو فلاش USB عند الإقلاع.
 > 📚 **مرجع:** [Microsoft - BitLocker](https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview)
-
-<!-- entry: p13|3|0 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.3. ضبط أداء WSL2 › الأسطر 4430–4444 -->
+<!-- entry: p13|3|0 lines: 4430-4444 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.3. ضبط أداء WSL2 › الأسطر 4430–4444 -->
 #### 13.3. ضبط أداء WSL2
 
 **تحديد سقف موارد WSL2 اختيارياً** — أنشئ ملف `.wslconfig` في مجلد المستخدم `%UserProfile%` فقط إذا كان حمل WSL يسبب ضغطاً ملحوظاً على Windows:
@@ -482,8 +457,7 @@ swap=2GB
 
 > ⚠️ بعد التعديل أوقف VM بـ`wsl --shutdown` ثم ابدأ توزيعتك مجدداً. تحقق من الإعدادات المدعومة في إصدار WSL المثبت.
 > 📚 **مرجع:** [Microsoft — WSL configuration](https://learn.microsoft.com/en-us/windows/wsl/wsl-config)
-
-<!-- entry: p14|2|0 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.2. إنشاء جهاز افتراضي (VM) › الأسطر 4568–4592 -->
+<!-- entry: p14|2|0 lines: 4568-4592 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.2. إنشاء جهاز افتراضي (VM) › الأسطر 4568–4592 -->
 #### 14.2. إنشاء جهاز افتراضي (VM)
 
 > ⚠️ يتطلب المثال ISO نظام تشغيل مرخصاً ومتوافقاً، ومساحة كافية. حدّد مساراً محلياً مناسباً؛ لا تضع ملفات VM داخل مجلد مزامن سحابياً. تأكد من وجود Hyper-V switch مناسب قبل الإنشاء.
@@ -509,8 +483,7 @@ Start-VM -Name 'TestVM'
 | Generation | اختر Generation 2 لمعظم أنظمة UEFI الحديثة؛ راجع توافق نظام الضيف. |
 | RAM / CPU | خصص ما يحتاجه الضيف دون حرمان Windows المضيف؛ ابدأ بحدود متواضعة ثم راقب. |
 | VHDX | القرص الديناميكي يوفر مساحة أولية لكنه قد ينمو حتى الحد المحدد؛ راقب السعة الحرة. |
-
-<!-- entry: p14|4|0 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.4. موارد الجلسة المحسّنة › الأسطر 4608–4618 -->
+<!-- entry: p14|4|0 lines: 4608-4618 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.4. موارد الجلسة المحسّنة › الأسطر 4608–4618 -->
 #### 14.4. موارد الجلسة المحسّنة
 
 الجلسة المحسّنة ليست مشاركة مجلد تلقائية، ولا تدعمها كل أنظمة الضيف. للضيف Windows المدعوم، فعّل Enhanced Session Mode على المضيف، ثم عند الاتصال اختر موارد محلية محددة من نافذة VMConnect. لا تشارك أقراصاً أو حافظة أو أجهزة إلا عند الحاجة، خصوصاً في VM غير موثوق.
@@ -522,8 +495,7 @@ Set-VM -VMName 'TestVM' -EnhancedSessionTransportType HvSocket
 ```
 
 تحقق من توافق نظام الضيف وإعداداته قبل الاعتماد على النسخ/اللصق أو إعادة توجيه الموارد. للملفات، استخدم ISO للقراءة فقط أو طريقة مشاركة ضيقة ومؤقتة بدلاً من مشاركة مجلد حساس.
-
-<!-- entry: p15|1|0 origin: الجزء الخامس عشر: Windows Sandbox › 15.1. التفعيل › الأسطر 4641–4650 -->
+<!-- entry: p15|1|0 lines: 4641-4650 origin: الجزء الخامس عشر: Windows Sandbox › 15.1. التفعيل › الأسطر 4641–4650 -->
 #### 15.1. التفعيل
 
 ```powershell
@@ -534,8 +506,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientV
 
 > 🔴 **المتطلبات:** Windows 10/11 Pro أو Enterprise | تفعيل Virtualization في BIOS
 > 📚 **مرجع:** [Microsoft - Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview)
-
-<!-- entry: p15|2|0 origin: الجزء الخامس عشر: Windows Sandbox › 15.2. إعداد Sandbox بأقل صلاحيات ومشاركة › الأسطر 4652–4666 -->
+<!-- entry: p15|2|0 lines: 4652-4666 origin: الجزء الخامس عشر: Windows Sandbox › 15.2. إعداد Sandbox بأقل صلاحيات ومشاركة › الأسطر 4652–4666 -->
 #### 15.2. إعداد Sandbox بأقل صلاحيات ومشاركة
 
 ملفات `.wsb` قد تفعّل الشبكة وGPU وتشارك مجلدات المضيف أو تشغّل أوامر عند البدء. لفتح ملف غير موثوق، لا تشارك مجلدات حساسة ولا تشغّل `LogonCommand`، وعطّل الشبكة وvGPU ما لم تكن تحتاجهما.
@@ -551,8 +522,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientV
 ```
 
 انقل عينة الاختبار عبر وسيط مناسب وفق سياسة جهازك، ولا تفتحها على المضيف. إذا اضطررت لمشاركة ملف، استخدم مجلداً منفصلاً يحوي نسخة غير حساسة واجعله للقراءة فقط، ثم أزله بعد الجلسة. لا تعتمد على Sandbox وحده لتحليل عينات شديدة الخطورة.
-
-<!-- entry: p26|2|0 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.2. Smart App Control — موازنة الحماية والتوافق › الأسطر 4707–4714 -->
+<!-- entry: p26|2|0 lines: 4707-4714 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.2. Smart App Control — موازنة الحماية والتوافق › الأسطر 4707–4714 -->
 #### 26.2. Smart App Control — موازنة الحماية والتوافق
 
 > 🟡 **مستوى الأمان:** ميزة حماية ضد التطبيقات غير الموثوقة أو الضارة؛ إيقافها يقلل طبقة حماية، ولا يُعد تحسين أداء عاماً.
@@ -561,8 +531,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientV
 إذا حُظر تطبيق شرعي، تحقق من مصدره وتوقيعه واطلب نسخة موقعة/محدثة من المطور قبل التفكير في الإيقاف. إن أوقفتها من **Windows Security → App & browser control → Smart App Control settings**، تأكد من إصدار Windows وإمكانية إعادة تفعيلها في جهازك؛ السلوك والخيارات قد تختلف بالإصدار والسياسة.
 
 > 📚 **مرجع:** [Microsoft Support — Smart App Control FAQ](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)
-
-<!-- entry: p26|3|0 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.3. Recall — إعداد اختياري للقطات الشاشة › الأسطر 4716–4723 -->
+<!-- entry: p26|3|0 lines: 4716-4723 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.3. Recall — إعداد اختياري للقطات الشاشة › الأسطر 4716–4723 -->
 #### 26.3. Recall — إعداد اختياري للقطات الشاشة
 
 > 🟡 **مستوى الأمان:** يعتمد على قرار المستخدم وإعدادات الخصوصية؛ لا يعمل حفظ اللقطات تلقائياً دون اختيار/تفعيل على الأجهزة المؤهلة.
@@ -571,8 +540,7 @@ Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientV
 لإدارة الخيار: **Settings → Privacy & Security → Recall & snapshots**. راجع سياسات الخصوصية ومتطلبات الجهاز قبل التفعيل؛ أوقف **Save snapshots** أو احذف البيانات من الصفحة نفسها إذا لم ترغب في الاحتفاظ بها. لا حاجة لتعطيله فوراً على جهاز لم يُفعّل حفظ اللقطات.
 
 > 📚 **مرجع:** [Microsoft Support — Recall privacy and controls](https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall)
-
-<!-- entry: p26|5|0 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.5. إعدادات TPM 2.0 المتقدمة › الأسطر 4733–4770 -->
+<!-- entry: p26|5|0 lines: 4733-4770 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.5. إعدادات TPM 2.0 المتقدمة › الأسطر 4733–4770 -->
 #### 26.5. إعدادات TPM 2.0 المتقدمة
 
 > 🟡 **مستوى الأمان:** متوسط — لا تُغيّر إلا إذا فهمت التأثير.
@@ -611,8 +579,7 @@ Initialize-Tpm -AllowClear -AllowPhysicalPresence
 | اشتباه بتأثير على الأداء | سجل الأداء/الحرارة والحمل | لا تُعطّل TPM أو سياسات الشهادات كحل عام؛ افصل التشخيص الأمني عن قياس الأداء. |
 
 > 📚 **مرجع:** [Microsoft - TPM Fundamentals](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/tpm-fundamentals)
-
-<!-- entry: p26|7|0 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.7. Auto HDR — الضبط الدقيق › الأسطر 4796–4828 -->
+<!-- entry: p26|7|0 lines: 4796-4828 origin: الجزء السادس والعشرون: ميزات Windows 11 المتقدمة والأمان › 26.7. Auto HDR — الضبط الدقيق › الأسطر 4796–4828 -->
 #### 26.7. Auto HDR — الضبط الدقيق
 
 > 🟡 **مستوى الأمان:** آمن.
@@ -646,8 +613,7 @@ Settings → System → Display → HDR → Calibrate your display for HDR
 
 > ⚠️ **ملاحظة:** بعض الألعاب تبدو "مشبّعة" أو "مغسولة" مع Auto HDR — عطّله لهذه الألعاب تحديداً من Xbox Game Bar.
 > 📚 **مرجع:** [Microsoft - Auto HDR](https://support.microsoft.com/en-us/windows/hardware/display-graphics/use-auto-hdr-for-better-gaming-in-windows)
-
-<!-- entry: p29|2|0 origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب الإصدار › 29.2. تخصيص Quick Settings وشريط المهام › الأسطر 4862–4882 -->
+<!-- entry: p29|2|0 lines: 4862-4882 origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب الإصدار › 29.2. تخصيص Quick Settings وشريط المهام › الأسطر 4862–4882 -->
 #### 29.2. تخصيص Quick Settings وشريط المهام
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -669,15 +635,13 @@ Win + Tab → New Desktop
 ```
 
 **تخصيص شريط المهام:** استخدم **Settings → Personalization → Taskbar** للتحكم بالأيقونات والعناصر المتاحة، و**Taskbar behaviors → Taskbar alignment** لمحاذاة العناصر إذا دعمها البناء. لا تستخدم مفاتيح Registry من قوائم قديمة؛ بعضها لا يؤدي الوصف المنسوب إليه أو يتغير بين الإصدارات.
-
-<!-- entry: p29|3|0 origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب الإصدار › 29.3. إدارة Widgets › الأسطر 4884–4888 -->
+<!-- entry: p29|3|0 lines: 4884-4888 origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب الإصدار › 29.3. إدارة Widgets › الأسطر 4884–4888 -->
 #### 29.3. إدارة Widgets
 
 > 🟢 **مستوى الأمان:** إعداد واجهة قابل للعكس؛ لا تفترض أنه يحقق تحسناً ملموساً في الأداء.
 
 لإخفاء زر Widgets استخدم **Settings → Personalization → Taskbar → Widgets: Off** إذا ظهر الخيار. هذا يغيّر ظهور العنصر ولا يثبت أن جميع مكوناته أزيلت أو أن مقداراً محدداً من RAM/CPU سيُحرر. تجنب إزالة حزمة Web Experience Host أو تغيير سياسة Registry كحل عام؛ قد تتأثر وظائف تعتمد عليها وقد تختلف الإعدادات بحسب الإصدار والمؤسسة.
-
-<!-- entry: p29|4|0 origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب الإصدار › 29.4. ميزات متفرقة جديدة في Windows 11 2026 › الأسطر 4890–4917 -->
+<!-- entry: p29|4|0 lines: 4890-4914 origin: الجزء التاسع والعشرون: ميزات Windows 11 بحسب الإصدار › 29.4. ميزات متفرقة جديدة في Windows 11 2026 › الأسطر 4890–4914 -->
 #### 29.4. ميزات متفرقة جديدة في Windows 11 2026
 
 > 🟢 **مستوى الأمان:** آمن.
@@ -703,10 +667,7 @@ File Explorer → انقر بزر الأيمن على أي ملف/مجلد
 يمكن تفعيل الخيار من **Settings → System → For developers → Sudo**. هذا يسمح لبعض أوامر Terminal بالعمل بصلاحيات مرتفعة؛ لا تفعّله إلا عند الحاجة، واختر وضعاً مناسباً، وافحص الأمر قبل تشغيله. لا تضف `sudo` إلى أوامر من الإنترنت دون فهمها؛ الرفع لا يجعلها آمنة.
 
 ---
-
-
-<!-- book-chapter:p21 -->
-<!-- entry: p17|1|0 origin: الجزء السابع عشر: Task Scheduler — أتمتة المهام › 17.1. إنشاء مهمة مجدولة محدودة الصلاحيات › الأسطر 4965–4984 -->
+<!-- entry: p17|1|0 lines: 4965-4984 origin: الجزء السابع عشر: Task Scheduler — أتمتة المهام › 17.1. إنشاء مهمة مجدولة محدودة الصلاحيات › الأسطر 4965–4984 -->
 #### 17.1. إنشاء مهمة مجدولة محدودة الصلاحيات
 
 أنشئ المهمة بعد اختبار السكربت يدوياً، واستخدم مساراً محمياً لا يستطيع مستخدم آخر استبدال ملفه. لا تشغّل مهام مجهولة مخفية أو بصلاحية Highest لمجرد أن الجدولة تتطلبها.
@@ -727,4 +688,3 @@ Register-ScheduledTask -TaskName 'UserTaskCheck' -Action $action -Trigger $trigg
 راجع المهمة في Task Scheduler، واختبرها مرة واحدة ثم احذفها إذا لم تعد مطلوبة.
 
 > 📚 **مرجع:** [Microsoft — ScheduledTasks module](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/)
-

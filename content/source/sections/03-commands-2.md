@@ -20,8 +20,7 @@ Get-Disk | Where IsOffline | Select Number,FriendlyName,OfflineReason
 - **التوافق:** Windows 8+
 - **التراجع/الإزالة:** Set-Disk -Number 1 -IsOffline $true
 - **المرجع:** <https://learn.microsoft.com/powershell/module/storage/set-disk>
-
-<!-- entry: p16|10|9 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2696–2716 -->
+<!-- entry: p16|10|9 lines: 2696-2716 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2696–2716 -->
 ##### Get-StoragePool — مساحات التخزين
 
 > **الفئة:** Disk & Storage Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -43,8 +42,7 @@ Get-StoragePool | Select FriendlyName,HealthStatus,OperationalStatus,Size
 - **التوافق:** Windows 8+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/storage/get-storagepool>
-
-<!-- entry: p16|10|10 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2718–2736 -->
+<!-- entry: p16|10|10 lines: 2718-2736 origin: الجزء السادس عشر: إدارة الأقراص المتقدمة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2718–2736 -->
 ##### fsutil dirty query — هل القرص متسخ؟
 
 > **الفئة:** Disk & Storage Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -64,8 +62,7 @@ fsutil dirty query C:
 - **التوافق:** Windows XP+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/fsutil-dirty>
-
-<!-- entry: p28|5|0 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › 28.5. أوامر تشخيص الطاقة — قراءة أولاً › الأسطر 2816–2834 -->
+<!-- entry: p28|5|0 lines: 2816-2834 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › 28.5. أوامر تشخيص الطاقة — قراءة أولاً › الأسطر 2816–2834 -->
 #### 28.5. أوامر تشخيص الطاقة — قراءة أولاً
 
 الأوامر التالية تقرأ حالة الطاقة أو سجلات الاستيقاظ. لا تستخدم تعطيل جهاز إيقاظ إلا إذا حددت الجهاز المقصود وعرفت أثره؛ قد يمنع ذلك لوحة المفاتيح أو الشبكة من إيقاظ الجهاز.
@@ -85,8 +82,7 @@ Get-CimInstance -Namespace root/wmi -ClassName MSAcpi_ThermalZoneTemperature -Er
 ```
 
 إذا لم تظهر نتيجة أو خالفت أداة الشركة، فلا تستنتج عطلاً من ذلك؛ اعتمد حساساً موثقاً للطراز.
-
-<!-- entry: p28|6|1 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2838–2852 -->
+<!-- entry: p28|6|1 lines: 2838-2852 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2838–2852 -->
 ##### powercfg /devicequery — أجهزة إيقاظ النظام
 
 > **الفئة:** Windows Power Management · **البيئة:** CMD · **النوع:** تشخيص/قراءة فقط · **الخطورة:** منخفضة · **الصلاحيات:** عادةً لا تحتاج Administrator
@@ -102,8 +98,7 @@ powercfg /lastwake
 - **طريقة الاستخدام:** قارن وقت الاستيقاظ وسجل Windows مع الأجهزة الظاهرة. لا تعطل جهازاً قبل معرفة وظيفته.
 - **التراجع:** إذا غيّرت إذن جهاز بعينه، أعد الإذن من Device Manager/Power Management أو استخدم `powercfg /deviceenablewake "اسم الجهاز"` بعد التحقق من الاسم.
 - **المرجع:** [Microsoft — Powercfg command-line options](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options)
-
-<!-- entry: p28|6|2 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2854–2873 -->
+<!-- entry: p28|6|2 lines: 2854-2870 origin: الجزء الثامن والعشرون: إدارة الحرارة والطاقة (Thermal & Power Management) › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 2854–2870 -->
 ##### MSAcpi_ThermalZoneTemperature — حساس ACPI اختياري
 
 > **الفئة:** System Diagnostics · **البيئة:** PowerShell · **النوع:** قراءة فقط · **الخطورة:** منخفضة · **الصلاحيات:** قد تختلف حسب العتاد
@@ -121,10 +116,7 @@ Get-CimInstance -Namespace root/wmi -ClassName MSAcpi_ThermalZoneTemperature -Er
 - **المرجع:** [Microsoft — Get-CimInstance](https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/get-ciminstance)
 
 > 📚 **مراجع:** دليل الصيانة وحدود الحرارة المنشورة من مُصنّع جهازك/معالجك/بطاقتك؛ [Microsoft — Powercfg command-line options](https://learn.microsoft.com/windows-hardware/design/device-experiences/powercfg-command-line-options).
-
-
-<!-- book-chapter:p31 -->
-<!-- entry: p9|1|0 origin: الجزء التاسع: تحسين الشبكات › 9.1. إعدادات TCP/IP — ابدأ بالقيم الافتراضية › الأسطر 2936–2971 -->
+<!-- entry: p9|1|0 lines: 2936-2971 origin: الجزء التاسع: تحسين الشبكات › 9.1. إعدادات TCP/IP — ابدأ بالقيم الافتراضية › الأسطر 2936–2971 -->
 #### 9.1. إعدادات TCP/IP — ابدأ بالقيم الافتراضية
 
 > ⚠️ تغيّر أوامر `netsh` إعدادات الشبكة على مستوى النظام وقد تؤثر في كل الاتصالات. احتفظ بمخرجات `netsh int tcp show global` قبل التعديل، وغيّر خياراً واحداً في كل مرة. القيم الافتراضية ليست بطيئة تلقائياً، ولا تضمن هذه التغييرات خفض Ping الألعاب.
@@ -161,8 +153,7 @@ netsh int tcp set supplemental template=internet congestionprovider=cubic
 لا توجد خوارزمية تضمن خفض Ping لكل الألعاب؛ قارن الإعداد الحالي بالبديل على الخادم والمسار نفسيهما.
 
 > 📚 **مرجع:** [Microsoft - Netsh TCP](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-interface)
-
-<!-- entry: p9|7|0 origin: الجزء التاسع: تحسين الشبكات › 9.7. فحص إعدادات TCP — تجنّب وصفات Registry القديمة › الأسطر 3064–3077 -->
+<!-- entry: p9|7|0 lines: 3064-3077 origin: الجزء التاسع: تحسين الشبكات › 9.7. فحص إعدادات TCP — تجنّب وصفات Registry القديمة › الأسطر 3064–3077 -->
 #### 9.7. فحص إعدادات TCP — تجنّب وصفات Registry القديمة
 
 لا توجد حزمة `netsh` واحدة ترفع أداء كل الشبكات. ابدأ بفحص القيم الحالية فقط:
@@ -177,8 +168,7 @@ netsh interface tcp show heuristics
 > ⚠️ **التراجع:** `netsh int tcp reset` يعيد إعدادات TCP الواسعة إلى قيم افتراضية، وليس تراجعاً دقيقاً عن تغيير واحد. سجّل الحالة السابقة، ثم أعد كل خيار غيّرته إلى قيمته الأصلية.
 >
 > 📚 **مراجع:** [Microsoft — Network Adapter Performance Tuning](https://learn.microsoft.com/en-us/windows-server/networking/technologies/network-subsystem/net-sub-performance-tuning-nics)؛ [Microsoft — Netsh Interface TCP](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-interface).
-
-<!-- entry: p9|9|1 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3114–3134 -->
+<!-- entry: p9|9|1 lines: 3114-3134 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3114–3134 -->
 ##### Get-NetTCPConnection مع العملية المالكة
 
 > **الفئة:** Network & Internet Tools · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -200,8 +190,7 @@ Get-NetTCPConnection -State Established | Select LocalPort,RemoteAddress,RemoteP
 - **التوافق:** Windows 8 / Server 2012+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/nettcpip/get-nettcpconnection>
-
-<!-- entry: p9|9|2 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3136–3157 -->
+<!-- entry: p9|9|2 lines: 3136-3157 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3136–3157 -->
 ##### Test-NetConnection — اختبار منفذ
 
 > **الفئة:** Network & Internet Tools · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -224,8 +213,7 @@ Test-NetConnection -ComputerName example.com -Port 443
 - **التوافق:** Windows 8.1+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/nettcpip/test-netconnection>
-
-<!-- entry: p9|9|3 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3159–3179 -->
+<!-- entry: p9|9|3 lines: 3159-3179 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3159–3179 -->
 ##### pathping — تتبّع مع إحصاء الفقد
 
 > **الفئة:** Network & Internet Tools · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -247,8 +235,7 @@ pathping -q 50 -p 200 8.8.8.8
 - **التوافق:** Windows NT+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/pathping>
-
-<!-- entry: p9|9|4 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3181–3202 -->
+<!-- entry: p9|9|4 lines: 3181-3202 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3181–3202 -->
 ##### netsh wlan show wlanreport
 
 > **الفئة:** Network & Internet Tools · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -271,8 +258,7 @@ netsh wlan show wlanreport
 - **التوافق:** Windows 8+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/netsh-wlan>
-
-<!-- entry: p9|9|5 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3204–3224 -->
+<!-- entry: p9|9|5 lines: 3204-3224 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3204–3224 -->
 ##### netsh wlan show profile — كلمة سر الواي فاي
 
 > **الفئة:** Security & Privacy · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -294,8 +280,7 @@ netsh wlan show profile name="SSID" key=clear
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** netsh wlan delete profile name="SSID" لحذف الشبكة
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/netsh-wlan>
-
-<!-- entry: p9|9|6 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3226–3248 -->
+<!-- entry: p9|9|6 lines: 3226-3248 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3226–3248 -->
 ##### pktmon — التقاط حزم مدمج
 
 > **الفئة:** Network & Internet Tools · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -319,8 +304,7 @@ pktmon start --capture --comp nics -f %TEMP%\cap.etl
 - **التوافق:** Windows 10 1809+
 - **التراجع/الإزالة:** pktmon filter remove
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/pktmon>
-
-<!-- entry: p9|9|7 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3250–3271 -->
+<!-- entry: p9|9|7 lines: 3250-3271 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3250–3271 -->
 ##### Resolve-DnsName — استعلام DNS
 
 > **الفئة:** Network & Internet Tools · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -343,8 +327,7 @@ Resolve-DnsName example.com -Type MX -Server 1.1.1.1
 - **التوافق:** Windows 8+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/dnsclient/resolve-dnsname>
-
-<!-- entry: p9|9|9 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3295–3315 -->
+<!-- entry: p9|9|9 lines: 3295-3315 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3295–3315 -->
 ##### Get-SmbShare — المشاركات المفتوحة
 
 > **الفئة:** Network & Internet Tools · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -366,8 +349,7 @@ Get-SmbShare; Get-SmbSession
 - **التوافق:** Windows 8+
 - **التراجع/الإزالة:** Remove-SmbShare -Name X
 - **المرجع:** <https://learn.microsoft.com/powershell/module/smbshare/get-smbshare>
-
-<!-- entry: p9|9|11 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3339–3359 -->
+<!-- entry: p9|9|11 lines: 3339-3359 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3339–3359 -->
 ##### curl.exe -w — توقيت اتصال HTTP
 
 > **الفئة:** Network & Internet Tools · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -389,8 +371,7 @@ curl.exe -s -o NUL -w "dns:%{time_namelookup} connect:%{time_connect} total:%{ti
 - **التوافق:** Windows 10 1803+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://curl.se/docs/manpage.html>
-
-<!-- entry: p9|9|12 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3361–3386 -->
+<!-- entry: p9|9|12 lines: 3361-3383 origin: الجزء التاسع: تحسين الشبكات › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3361–3383 -->
 ##### arp -a — أجهزة الشبكة المحلية
 
 > **الفئة:** Network & Internet Tools · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -414,10 +395,7 @@ arp -a
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/arp>
 
 ---
-
-
-<!-- book-chapter:p27 -->
-<!-- entry: p27|2|0 origin: الجزء السابع والعشرون: تحسين الشبكة للألعاب (Gaming Network Optimization) › 27.2. فحص إعدادات TCP دون وصفات Buffer ثابتة › الأسطر 3404–3414 -->
+<!-- entry: p27|2|0 lines: 3404-3414 origin: الجزء السابع والعشرون: تحسين الشبكة للألعاب (Gaming Network Optimization) › 27.2. فحص إعدادات TCP دون وصفات Buffer ثابتة › الأسطر 3404–3414 -->
 #### 27.2. فحص إعدادات TCP دون وصفات Buffer ثابتة
 
 > 🟡 **مستوى الأمان:** تشخيص قراءة فقط.
@@ -429,8 +407,7 @@ Get-NetTCPSetting | Format-List *
 ```
 
 اترك القيم المعتادة ما لم يحدد قياس أو توثيق مورد الشبكة سبباً لتغيير محدد. تجنب `Set-ItemProperty` على مفاتيح AFD العامة، ولا تطبق إعدادات ECN/RSS/CTCP/Timestamps كحزمة للألعاب. انظر [الفصل 9.1](#/c/p9) لفحص TCP، وسجل الحالة السابقة قبل أي تغيير.
-
-<!-- entry: p10|5|0 origin: الجزء العاشر: الأمن المتقدم › 10.5. تدقيق SMBv1 وNetBIOS › الأسطر 3505–3511 -->
+<!-- entry: p10|5|0 lines: 3505-3511 origin: الجزء العاشر: الأمن المتقدم › 10.5. تدقيق SMBv1 وNetBIOS › الأسطر 3505–3511 -->
 #### 10.5. تدقيق SMBv1 وNetBIOS
 
 SMBv1 بروتوكول قديم عالي المخاطر؛ تحقق أولاً مما إذا كان مفعلاً أو مطلوباً لجهاز/تطبيق قديم، ثم أزله ضمن تغيير مخطط وبعد التأكد من توافق العملاء والخوادم. لا تشغّل أمر إزالة لمجرد وجوده في دليل عام؛ الخيارات تختلف حسب إصدار Windows.
@@ -438,8 +415,7 @@ SMBv1 بروتوكول قديم عالي المخاطر؛ تحقق أولاً م
 بالنسبة إلى NetBIOS over TCP/IP، لا تعطلها عموماً على كل محولات الشبكة. افحص الاعتماد على اكتشاف/تسمية الأجهزة القديمة وسياسة الشبكة أولاً، وغيّر إعداد المحول المتأثر فقط بتوجيه مسؤول الشبكة.
 
 > 📚 **مرجع:** [Microsoft — Detect, enable, and disable SMBv1, SMBv2, and SMBv3](https://learn.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smbv1-v2-v3)
-
-<!-- entry: p10|7|1 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3527–3548 -->
+<!-- entry: p10|7|1 lines: 3527-3548 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3527–3548 -->
 ##### whoami /priv — صلاحيات الحساب
 
 > **الفئة:** User & Permission Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -462,8 +438,7 @@ whoami /all
 - **التوافق:** Windows Vista+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/whoami>
-
-<!-- entry: p10|7|2 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3550–3571 -->
+<!-- entry: p10|7|2 lines: 3550-3571 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3550–3571 -->
 ##### Get-LocalUser — تدقيق الحسابات
 
 > **الفئة:** User & Permission Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -486,8 +461,7 @@ Get-LocalUser | Select Name,Enabled,LastLogon,PasswordLastSet,PasswordRequired
 - **التوافق:** Windows 10+ / PowerShell 5.1
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.localaccounts/get-localuser>
-
-<!-- entry: p10|7|3 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3573–3593 -->
+<!-- entry: p10|7|3 lines: 3573-3593 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3573–3593 -->
 ##### Get-LocalGroupMember — أعضاء Administrators
 
 > **الفئة:** User & Permission Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -509,8 +483,7 @@ Get-LocalGroupMember -Group Administrators
 - **التوافق:** Windows 10+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.localaccounts/get-localgroupmember>
-
-<!-- entry: p10|7|4 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3595–3615 -->
+<!-- entry: p10|7|4 lines: 3595-3615 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3595–3615 -->
 ##### Disable-LocalUser — تعطيل حساب
 
 > **الفئة:** User & Permission Management · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -532,8 +505,7 @@ Disable-LocalUser -Name "Guest"
 - **التوافق:** Windows 10+
 - **التراجع/الإزالة:** Enable-LocalUser -Name Guest
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.localaccounts/disable-localuser>
-
-<!-- entry: p10|7|5 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3617–3638 -->
+<!-- entry: p10|7|5 lines: 3617-3638 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3617–3638 -->
 ##### net accounts — سياسة كلمات السر
 
 > **الفئة:** User & Permission Management · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator (للتعديل)
@@ -556,8 +528,7 @@ net accounts
 - **التوافق:** Windows XP+
 - **التراجع/الإزالة:** أعد القيم السابقة (سجّلها أولًا)
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands>
-
-<!-- entry: p10|7|6 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3640–3661 -->
+<!-- entry: p10|7|6 lines: 3640-3661 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3640–3661 -->
 ##### auditpol — سياسة التدقيق
 
 > **الفئة:** Security & Privacy · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -580,8 +551,7 @@ auditpol /get /category:*
 - **التوافق:** Windows Vista+
 - **التراجع/الإزالة:** auditpol /restore
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/auditpol>
-
-<!-- entry: p10|7|7 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3663–3683 -->
+<!-- entry: p10|7|7 lines: 3663-3683 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3663–3683 -->
 ##### secedit /export — تصدير السياسة الأمنية
 
 > **الفئة:** Security & Privacy · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -603,8 +573,7 @@ secedit /export /cfg %TEMP%\sec.cfg /areas SECURITYPOLICY
 - **التوافق:** Windows XP+
 - **التراجع/الإزالة:** غير مطلوب للتصدير
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/secedit>
-
-<!-- entry: p10|7|8 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3685–3705 -->
+<!-- entry: p10|7|8 lines: 3685-3705 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3685–3705 -->
 ##### Get-AuthenticodeSignature — توقيع الملفات
 
 > **الفئة:** Security & Privacy · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -626,8 +595,7 @@ Get-AuthenticodeSignature "C:\Path\app.exe" | Select Status,SignerCertificate
 - **التوافق:** PowerShell 3+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.security/get-authenticodesignature>
-
-<!-- entry: p10|7|9 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3707–3727 -->
+<!-- entry: p10|7|9 lines: 3707-3727 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3707–3727 -->
 ##### cmdkey /list — الاعتمادات المخزّنة
 
 > **الفئة:** Security & Privacy · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** عادي
@@ -649,8 +617,7 @@ cmdkey /list
 - **التوافق:** Windows XP+
 - **التراجع/الإزالة:** أعد الإدخال يدويًا
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/cmdkey>
-
-<!-- entry: p10|7|11 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3751–3771 -->
+<!-- entry: p10|7|11 lines: 3751-3771 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3751–3771 -->
 ##### fltmc filters — مرشّحات نظام الملفات
 
 > **الفئة:** Windows Hidden Commands & Features · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -672,8 +639,7 @@ fltmc filters
 - **التوافق:** Windows Vista+
 - **التراجع/الإزالة:** غير مطلوب (fltmc unload قد يعطّل الحماية)
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands>
-
-<!-- entry: p10|7|12 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3773–3791 -->
+<!-- entry: p10|7|12 lines: 3773-3791 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3773–3791 -->
 ##### محاولات تسجيل الدخول الفاشلة (4625)
 
 > **الفئة:** Security & Privacy · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -693,8 +659,7 @@ Get-WinEvent -FilterHashtable @{LogName='Security';Id=4625} -MaxEvents 20 | Sele
 - **التوافق:** Windows Vista+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.diagnostics/get-winevent>
-
-<!-- entry: p10|7|14 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3815–3836 -->
+<!-- entry: p10|7|14 lines: 3815-3836 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3815–3836 -->
 ##### Alternate Data Streams — بيانات مخفية داخل الملفات
 
 > **الفئة:** Security & Privacy · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -717,8 +682,7 @@ Get-Item .\file.exe -Stream *
 - **التوافق:** PowerShell 3+ / NTFS
 - **التراجع/الإزالة:** غير مطلوب للقراءة
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/get-item>
-
-<!-- entry: p10|7|15 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3838–3858 -->
+<!-- entry: p10|7|15 lines: 3838-3858 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3838–3858 -->
 ##### WMI Event Subscriptions — البقاء الخفي بـ WMI
 
 > **الفئة:** Security & Privacy · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -740,8 +704,7 @@ Get-CimInstance -Namespace root/subscription -ClassName __EventConsumer | Select
 - **التوافق:** PowerShell 3+
 - **التراجع/الإزالة:** غير مطلوب للقراءة (لا تحذف شيئًا دون فهمه)
 - **المرجع:** <https://learn.microsoft.com/windows/win32/wmisdk/receiving-a-wmi-event>
-
-<!-- entry: p10|7|16 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3860–3878 -->
+<!-- entry: p10|7|16 lines: 3860-3878 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3860–3878 -->
 ##### Get-BitsTransfer -AllUsers — مهام BITS
 
 > **الفئة:** Security & Privacy · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -761,8 +724,7 @@ Get-BitsTransfer -AllUsers | Select DisplayName,JobState,OwnerAccount
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** Remove-BitsTransfer (لمهمة معروفة فقط)
 - **المرجع:** <https://learn.microsoft.com/powershell/module/bitstransfer/get-bitstransfer>
-
-<!-- entry: p10|7|17 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3880–3900 -->
+<!-- entry: p10|7|17 lines: 3880-3900 origin: الجزء العاشر: الأمن المتقدم › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 3880–3900 -->
 ##### Get-ProcessMitigation — Exploit Protection
 
 > **الفئة:** Security & Privacy · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** معلومات · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -784,8 +746,7 @@ Get-ProcessMitigation -System
 - **التوافق:** Windows 10 1709+
 - **التراجع/الإزالة:** غير مطلوب للقراءة
 - **المرجع:** <https://learn.microsoft.com/powershell/module/processmitigations/get-processmitigation>
-
-<!-- entry: p18|1|0 origin: الجزء الثامن عشر: Windows Firewall المتقدم › 18.1. فتح وإغلاق المنافذ عبر PowerShell › الأسطر 3932–3962 -->
+<!-- entry: p18|1|0 lines: 3932-3962 origin: الجزء الثامن عشر: Windows Firewall المتقدم › 18.1. فتح وإغلاق المنافذ عبر PowerShell › الأسطر 3932–3962 -->
 #### 18.1. فتح وإغلاق المنافذ عبر PowerShell
 
 **مثال محدود للسماح بمنفذ على شبكة Private فقط:**
@@ -817,8 +778,7 @@ Remove-NetFirewallRule -DisplayName "Allow HTTP 8080"
 ```
 
 > 📚 **مرجع:** [Microsoft - NetFirewallRule](https://learn.microsoft.com/en-us/powershell/module/netsecurity/new-netfirewallrule)
-
-<!-- entry: p18|3|0 origin: الجزء الثامن عشر: Windows Firewall المتقدم › 18.3. تحليل القواعد الحالية › الأسطر 3970–3988 -->
+<!-- entry: p18|3|0 lines: 3970-3985 origin: الجزء الثامن عشر: Windows Firewall المتقدم › 18.3. تحليل القواعد الحالية › الأسطر 3970–3985 -->
 #### 18.3. تحليل القواعد الحالية
 
 ```powershell
@@ -835,10 +795,7 @@ netsh advfirewall export "$env:USERPROFILE\Desktop\firewall_backup.wfw"
 # ⚠️ الاستيراد يغيّر القواعد الحالية؛ استخدمه فقط لاستعادة ملف تعرف مصدره وتأكدت من ملاءمته
 # netsh advfirewall import "$env:USERPROFILE\Desktop\firewall_backup.wfw"
 ```
-
-
-<!-- book-chapter:p19 -->
-<!-- entry: p19|3|0 origin: الجزء التاسع عشر: Event Viewer — تحليل الأحداث واستكشاف الأعطال › 19.3. البحث المتقدم في السجلات › الأسطر 4019–4047 -->
+<!-- entry: p19|3|0 lines: 4019-4047 origin: الجزء التاسع عشر: Event Viewer — تحليل الأحداث واستكشاف الأعطال › 19.3. البحث المتقدم في السجلات › الأسطر 4019–4047 -->
 #### 19.3. البحث المتقدم في السجلات
 
 **البحث عن محاولات دخول فاشلة:**
@@ -868,9 +825,7 @@ wevtutil epl Security (Join-Path $logDir 'Security_Export.evtx')
 احمِ الملف ولا تشاركه علناً؛ قد يحتوي أسماء حسابات وعناوين وأحداث دخول.
 
 ---
-
-
-<!-- entry: p19|4|1 origin: الجزء التاسع عشر: Event Viewer — تحليل الأحداث واستكشاف الأعطال › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4054–4074 -->
+<!-- entry: p19|4|1 lines: 4054-4074 origin: الجزء التاسع عشر: Event Viewer — تحليل الأحداث واستكشاف الأعطال › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4054–4074 -->
 ##### Get-WinEvent — أخطاء آخر 24 ساعة
 
 > **الفئة:** System Monitoring & Logging · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator (لسجل Security)
@@ -892,8 +847,7 @@ Get-WinEvent -FilterHashtable @{LogName='System';Level=1,2;StartTime=(Get-Date).
 - **التوافق:** PowerShell 2+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.diagnostics/get-winevent>
-
-<!-- entry: p19|4|2 origin: الجزء التاسع عشر: Event Viewer — تحليل الأحداث واستكشاف الأعطال › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4076–4099 -->
+<!-- entry: p19|4|2 lines: 4076-4099 origin: الجزء التاسع عشر: Event Viewer — تحليل الأحداث واستكشاف الأعطال › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4076–4099 -->
 ##### wevtutil — تصدير وتفريغ السجلات
 
 > **الفئة:** System Monitoring & Logging · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -918,9 +872,7 @@ wevtutil qe System /c:10 /rd:true /f:text
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/wevtutil>
 
 ---
-
-
-<!-- entry: p12|5|1 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4152–4173 -->
+<!-- entry: p12|5|1 lines: 4152-4173 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4152–4173 -->
 ##### w32tm — فحص ومزامنة الوقت
 
 > **الفئة:** Windows Troubleshooting & Repair · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator (للمزامنة)
@@ -943,8 +895,7 @@ w32tm /query /status
 - **التوافق:** Windows XP+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands>
-
-<!-- entry: p12|5|2 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4175–4193 -->
+<!-- entry: p12|5|2 lines: 4175-4193 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4175–4193 -->
 ##### أحداث الإطفاء المفاجئ والشاشة الزرقاء
 
 > **الفئة:** Windows Troubleshooting & Repair · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -964,8 +915,7 @@ Get-WinEvent -FilterHashtable @{LogName='System';Id=41,1001} -MaxEvents 10 | Sel
 - **التوافق:** Windows Vista+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.diagnostics/get-winevent>
-
-<!-- entry: p12|5|3 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4195–4216 -->
+<!-- entry: p12|5|3 lines: 4195-4216 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4195–4216 -->
 ##### Checkpoint-Computer — نقطة استعادة قبل أي تعديل
 
 > **الفئة:** Windows Troubleshooting & Repair · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -988,8 +938,7 @@ Checkpoint-Computer -Description "Before tweak" -RestorePointType MODIFY_SETTING
 - **التوافق:** Windows PowerShell 5.1 (غير متاح في PowerShell 7)
 - **التراجع/الإزالة:** Restore-Computer -RestorePoint <رقم> (PowerShell 5.1)
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/checkpoint-computer>
-
-<!-- entry: p12|5|4 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4218–4244 -->
+<!-- entry: p12|5|4 lines: 4218-4241 origin: الجزء الثاني عشر: حل المشكلات الشائعة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4218–4241 -->
 ##### reagentc /info — حالة بيئة الاسترداد
 
 > **الفئة:** Windows Troubleshooting & Repair · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -1014,10 +963,7 @@ reagentc /info
 - **المرجع:** <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands>
 
 ---
-
-
-<!-- book-chapter:p20 -->
-<!-- entry: p20|5|1 origin: الجزء العشرون: إصلاح مشاكل Windows Update › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4297–4317 -->
+<!-- entry: p20|5|1 lines: 4297-4317 origin: الجزء العشرون: إصلاح مشاكل Windows Update › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4297–4317 -->
 ##### DISM — تنظيف مخزن المكوّنات
 
 > **الفئة:** System Optimization & Performance · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** Administrator
@@ -1039,8 +985,7 @@ DISM /Online /Cleanup-Image /AnalyzeComponentStore
 - **التوافق:** Windows 8.1+
 - **التراجع/الإزالة:** لا رجوع لإزالة التحديثات القديمة
 - **المرجع:** <https://learn.microsoft.com/windows-hardware/manufacture/desktop/clean-up-the-winsxs-folder>
-
-<!-- entry: p20|5|2 origin: الجزء العشرون: إصلاح مشاكل Windows Update › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4319–4339 -->
+<!-- entry: p20|5|2 lines: 4319-4339 origin: الجزء العشرون: إصلاح مشاكل Windows Update › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4319–4339 -->
 ##### هل ينتظر الجهاز إعادة تشغيل؟
 
 > **الفئة:** Windows Troubleshooting & Repair · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** عادي
@@ -1062,8 +1007,7 @@ Test-Path 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servi
 - **التوافق:** Windows 7+
 - **التراجع/الإزالة:** غير مطلوب
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/test-path>
-
-<!-- entry: p20|5|3 origin: الجزء العشرون: إصلاح مشاكل Windows Update › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4341–4361 -->
+<!-- entry: p20|5|3 lines: 4341-4361 origin: الجزء العشرون: إصلاح مشاكل Windows Update › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 4341–4361 -->
 ##### Get-WindowsUpdateLog — سجل Windows Update قابل للقراءة
 
 > **الفئة:** Windows Troubleshooting & Repair · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تشخيص · **الخطورة حسب المصدر:** منخفضة · **الصلاحيات:** Administrator
@@ -1085,9 +1029,7 @@ Get-WindowsUpdateLog -LogPath $env:USERPROFILE\WU.log
 - **المرجع:** <https://learn.microsoft.com/powershell/module/windowsupdate/get-windowsupdatelog>
 
 ---
-
-
-<!-- entry: p13|1|0 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.1. التثبيت والإعداد الأساسي › الأسطر 4379–4407 -->
+<!-- entry: p13|1|0 lines: 4379-4407 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.1. التثبيت والإعداد الأساسي › الأسطر 4379–4407 -->
 #### 13.1. التثبيت والإعداد الأساسي
 
 **التثبيت بأمر واحد (Windows 10 2004+ / Windows 11):**
@@ -1117,8 +1059,7 @@ wsl --list --verbose
 ```
 > 💡 يجب أن يظهر `VERSION 2` بجانب كل توزيعة.
 > 📚 **مرجع:** [Microsoft - WSL](https://learn.microsoft.com/en-us/windows/wsl/)
-
-<!-- entry: p13|4|0 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.4. أوامر WSL المهمة › الأسطر 4446–4464 -->
+<!-- entry: p13|4|0 lines: 4446-4464 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.4. أوامر WSL المهمة › الأسطر 4446–4464 -->
 #### 13.4. أوامر WSL المهمة
 
 ```powershell
@@ -1138,8 +1079,7 @@ wsl --import Ubuntu "D:\WSL\Ubuntu" "D:\Ubuntu_backup.tar"
 # تشغيل أمر Linux مباشرة من PowerShell
 wsl ls -la /home
 ```
-
-<!-- entry: p13|5|0 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.5. تشغيل Docker داخل WSL2 › الأسطر 4466–4486 -->
+<!-- entry: p13|5|0 lines: 4466-4483 origin: الجزء الثالث عشر: WSL2 — Linux داخل Windows › 13.5. تشغيل Docker داخل WSL2 › الأسطر 4466–4483 -->
 #### 13.5. تشغيل Docker داخل WSL2
 
 ```powershell
@@ -1158,10 +1098,7 @@ docker run -d -p 127.0.0.1:8080:80 nginx
 # ثم افتح المتصفح على: http://localhost:8080
 ```
 > 💡 الشبكة مشتركة بين Windows وWSL2، أي خدمة على `localhost` داخل Linux متاحة من Windows أيضاً.
-
-
-<!-- book-chapter:m13 -->
-<!-- entry: p14|1|0 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.1. تفعيل Hyper-V › الأسطر 4554–4566 -->
+<!-- entry: p14|1|0 lines: 4554-4566 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.1. تفعيل Hyper-V › الأسطر 4554–4566 -->
 #### 14.1. تفعيل Hyper-V
 
 ```powershell
@@ -1175,8 +1112,7 @@ Control Panel → Programs → Turn Windows features on or off → Hyper-V ✅
 ```
 > ⚠️ يتطلب إعادة تشغيل. تأكد من تفعيل Virtualization في BIOS أولاً.
 > 📚 **مرجع:** [Microsoft - Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/)
-
-<!-- entry: p14|3|0 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.3. Checkpoint (نقطة استعادة للـ VM) › الأسطر 4594–4606 -->
+<!-- entry: p14|3|0 lines: 4594-4606 origin: الجزء الرابع عشر: Hyper-V وبيئات الاختبار › 14.3. Checkpoint (نقطة استعادة للـ VM) › الأسطر 4594–4606 -->
 #### 14.3. Checkpoint (نقطة استعادة للـ VM)
 
 ```powershell
@@ -1190,8 +1126,7 @@ Restore-VMCheckpoint -Name "قبل_التجربة" -VMName "TestVM"
 Remove-VMCheckpoint -VMName "TestVM" -Name "قبل_التجربة"
 ```
 > ⚠️ Checkpoint ليس نسخة احتياطية أو حاجزاً أمنياً ضد البرمجيات الخبيثة؛ قد يستهلك مساحة كبيرة، واسترجاعه يعيد حالة القرص الافتراضي فقط ولا يتراجع عن تغييرات خارج الـVM. استخدمه في التطوير/الاختبار، واحتفظ بنسخة مستقلة للبيانات المهمة.
-
-<!-- entry: p17|3|0 origin: الجزء السابع عشر: Task Scheduler — أتمتة المهام › 17.3. إدارة المهام الموجودة › الأسطر 5002–5024 -->
+<!-- entry: p17|3|0 lines: 5002-5021 origin: الجزء السابع عشر: Task Scheduler — أتمتة المهام › 17.3. إدارة المهام الموجودة › الأسطر 5002–5021 -->
 #### 17.3. إدارة المهام الموجودة
 
 ```powershell
@@ -1212,10 +1147,7 @@ Get-ScheduledTaskInfo -TaskName "WeeklyCleanup"
 ```
 
 > ⚠️ لا تعطّل مهام تحديث Microsoft Edge أو Adobe أو Google لمجرد تقليل المهام الخلفية؛ قد يؤدي ذلك إلى تأخير تحديثات الأمان. إذا كانت مهمة تطبيق غير مستخدم، أزل التطبيق بالطريقة الرسمية أو غيّر إعداد التحديث عبر واجهته، لا بإيقاف مهام عامة.
-
-
-<!-- book-chapter:p23 -->
-<!-- entry: p23|7|1 origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batch الموحدة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5135–5155 -->
+<!-- entry: p23|7|1 lines: 5135-5155 origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batch الموحدة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5135–5155 -->
 ##### Remove-Item -WhatIf — تنظيف TEMP بتجربة
 
 > **الفئة:** System Optimization & Performance · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** مرتفعة · **الصلاحيات:** عادي
@@ -1237,8 +1169,7 @@ Remove-Item "$env:TEMP\*" -Recurse -Force -WhatIf
 - **التوافق:** PowerShell 3+
 - **التراجع/الإزالة:** لا رجوع بعد الحذف
 - **المرجع:** <https://learn.microsoft.com/powershell/module/microsoft.powershell.management/remove-item>
-
-<!-- entry: p23|7|2 origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batch الموحدة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5157–5175 -->
+<!-- entry: p23|7|2 lines: 5157-5175 origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batch الموحدة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5157–5175 -->
 ##### forfiles — حذف ملفات أقدم من 30 يومًا
 
 > **الفئة:** File & Directory Operations · **البيئة:** CMD · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** مرتفعة · **الصلاحيات:** عادي
@@ -1258,8 +1189,7 @@ forfiles /p C:\Logs /s /m *.log /d -30 /c "cmd /c echo @path"
 - **التوافق:** Windows Vista+
 - **التراجع/الإزالة:** لا رجوع بعد del
 - **المرجع:** <https://learn.microsoft.com/windows-server/administration/windows-commands/forfiles>
-
-<!-- entry: p23|7|3 origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batch الموحدة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5177–5202 -->
+<!-- entry: p23|7|3 lines: 5177-5199 origin: الجزء الثالث والعشرون: سكربتات PowerShell/Batch الموحدة › أوامر CLI إضافية مُدمجة من الموسوعة › الأسطر 5177–5199 -->
 ##### متغير بيئة دائم عبر .NET بدل setx
 
 > **الفئة:** Task Automation & Scripting · **البيئة:** PowerShell · **المصدر:** مدمج · **النوع:** تعديل · **الخطورة حسب المصدر:** متوسطة · **الصلاحيات:** عادي (Machine يحتاج Administrator)
@@ -1283,18 +1213,31 @@ forfiles /p C:\Logs /s /m *.log /d -30 /c "cmd /c echo @path"
 - **المرجع:** <https://learn.microsoft.com/dotnet/api/system.environment.setenvironmentvariable>
 
 ---
+<!-- entry: p32|17|0 lines: 5773-5799 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › ⚡ أمثلة تثبيت عبر winget — راجع الحزمة قبل التنفيذ › الأسطر 5773–5799 -->
+#### ⚡ أمثلة تثبيت عبر winget — راجع الحزمة قبل التنفيذ
 
+المعرّفات أدناه أمثلة وليست ضماناً لحالة الحزمة أو ناشرها الحالية. قبل كل تثبيت منفرداً، نفّذ بحثاً مثل `winget search Firefox` ثم افحص المعرّف الذي اخترته عبر `winget show --id Mozilla.Firefox --exact`، وتحقق من **Publisher** و**Source** واتفاقيات التثبيت؛ لا تلصق القائمة كاملة في PowerShell دون مراجعتها. قد تتغير المعرّفات أو إتاحة الحزم.
 
-<!-- book-chapter:p30 -->
-<!-- entry: p32|18|0 origin: الجزء 32: أمثلة على برامج Windows (تحقق قبل التنزيل) › ⚠️ قبل تثبيت الأدوات التجارية أو أدوات الصيانة › الأسطر 5801–5809 -->
-#### ⚠️ قبل تثبيت الأدوات التجارية أو أدوات الصيانة
+```powershell
+# الأساسيات لأي مستخدم
+winget install -e voidtools.Everything
+winget install -e 7zip.7zip
+winget install -e VideoLAN.VLC
+winget install -e SumatraPDF.SumatraPDF
+winget install -e Bitwarden.Bitwarden
+winget install -e ShareX.ShareX
+winget install -e ditto-cp.Ditto
+winget install -e Mozilla.Firefox
+winget install -e Notepad++.Notepad++
+winget install -e Microsoft.PowerToys
 
-لا يمكن تصنيف منتج كامل بأنه ضار أو سيئ لمجرد العلامة التجارية؛ الملكية والسلوك والتراخيص والإصدارات تتغير. قبل تثبيت أو تحديث أي برنامج — بما في ذلك CCleaner وµTorrent وIObit وDriver Booster وAdobe Acrobat Reader وAvast/AVG وChrome أو أدوات «PC Optimizer» — تحقق من صفحة الناشر الرسمية، وسياسة الخصوصية، وخيارات التثبيت والإعلانات والتحديث، ومتطلبات جهازك. لا تثبّت أداة تنظيف/تعريفات أو مضاد فيروسات إضافياً لمجرد وعد التسريع، ولا تشغّل برنامجاً مقرصناً أو مفعلاً بملف غير رسمي.
+# للمبرمجين
+winget install -e Microsoft.VisualStudioCode
+winget install -e Git.Git
+winget install -e Microsoft.WindowsTerminal
 
-> 💡 **قاعدة الاختيار:** اختر أداة واحدة موثوقة تؤدي حاجتك، من مصدر رسمي، بصلاحيات أقل ما يمكن؛ راجع الأذونات والاشتراكات، واختبرها قبل اعتمادها.
-
-*هذه أمثلة منتقاة وليست قائمة شاملة أو تصديقاً أمنياً/تجارياً؛ تحقق من المصادر الرسمية والخصائص الحالية قبل الاستخدام.*
-
-*استخدمه بحكمة وعلى مسؤوليتك الخاصة.*
-
-
+# لصناع المحتوى
+winget install -e OBSProject.OBSStudio
+winget install -e Audacity.Audacity
+winget install -e HandBrake.HandBrake
+```
