@@ -28,6 +28,7 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
     const scopes = [['all', 'الكل'], ...(book.typed?.sections || []).map((section) => [section.id, section.title])];
     $('#search-scopes').innerHTML = scopes.map(([id, title]) =>
       `<button type="button" data-scope="${id}" aria-pressed="${scope === id}">${esc(title)}</button>`).join('');
+    applyBidi($('#search-scopes'));
     $$('#search-scopes button').forEach((button) => button.addEventListener('click', () => {
       scope = button.dataset.scope;
       renderScopes();
@@ -94,7 +95,7 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
     hits.sort((a, b) => b.score - a.score);
     const shown = hits.slice(0, 60);
     selected = 0;
-    $('#search-count').innerHTML = `<span class="mono">${fmt(hits.length)}</span>&nbsp;نتيجة`;
+    $('#search-count').innerHTML = `<span class="mono" dir="ltr" lang="en">${fmt(hits.length)}</span>&nbsp;نتيجة`;
     if (!shown.length) {
       results.innerHTML = `<div class="empty-state"><b>لا توجد نتائج لـ «${esc(raw)}»</b>جرّب كلمة أقصر، أو اسم الأمر بالإنجليزية، أو وسّع النطاق إلى «الكل».</div>`;
       applyBidi(results);
