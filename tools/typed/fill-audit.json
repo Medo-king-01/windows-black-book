@@ -7803,6 +7803,16 @@
     "rule": "version-mention",
     "value": "Windows 11"
    },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + D · Win + E · Win + L · Alt + Tab · Win + V · Win + Shift + S · Ctrl + Shift + Esc · Win + I · Win + X · Win + Z"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -7822,22 +7832,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -7846,6 +7844,21 @@
   "id": "p34-7069",
   "title": "التصغير والتكبير والإغلاق",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + D · Win + M · Win + Shift + M · Alt + F4 · Win + Down · Win + Up · Win + Home"
+   },
+   "نسخة ويندوز": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "Windows 10 و11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -7865,28 +7878,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -7900,6 +7895,16 @@
     "rule": "version-mention",
     "value": "Windows 11، Win 11"
    },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + Left/Right · Win + Up · Win + Alt + Up · Win + Alt + Down · Win + Z"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -7919,22 +7924,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -7943,6 +7936,21 @@
   "id": "p34-7091",
   "title": "نقل النوافذ بين الشاشات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + Shift + Left/Right · Win + P"
+   },
+   "نسخة ويندوز": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "Windows 10 و11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -7962,28 +7970,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -7992,6 +7982,21 @@
   "id": "p34-7100",
   "title": "سطح المكتب الافتراضي (Virtual Desktops)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + Tab · Win + Ctrl + D · Win + Ctrl + F4 · Win + Ctrl + Left/Right"
+   },
+   "نسخة ويندوز": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "Windows 10 و11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8011,28 +8016,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8046,6 +8033,21 @@
     "rule": "requirement-mention",
     "value": "صلاحيات المسؤول (Administrator)"
    },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + T · Win + 1..9 · Win + Shift + 1..9 · Win + Ctrl + Shift + 1..9"
+   },
+   "نسخة ويندوز": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "Windows 10 و11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8060,28 +8062,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8090,6 +8074,21 @@
   "id": "p34-7136",
   "title": "اختصارات الملفات (عالمية)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Ctrl + C · Ctrl + X · Ctrl + V · Ctrl + Z · Ctrl + Y · Ctrl + A · Delete · Shift + Delete"
+   },
+   "نسخة ويندوز": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "Windows 10 و11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8109,28 +8108,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8139,6 +8120,21 @@
   "id": "p34-7149",
   "title": "34.5 المتصفح (Edge/Chrome — معظمها يعمل في كليهما)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Ctrl + T · Ctrl + W · Ctrl + Shift + T · Ctrl + Tab · Ctrl + Shift + Tab · Ctrl + 1-8 · Ctrl + 9 · Ctrl + L · Ctrl + K · Ctrl + Shift + N · Ctrl + F · Ctrl + H · Ctrl + J · Ctrl + D · Ctrl + Shift + B · F5 · Ctrl + F5 · Ctrl + +/- · Ctrl + 0"
+   },
+   "نسخة ويندوز": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — اختصارات متصفح (Edge/Chrome)، مش خاصة بإصدار Windows"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.google.com/chrome/answer/157179?hl=en وhttps://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8158,28 +8154,11 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8188,6 +8167,21 @@
   "id": "p34-7199",
   "title": "إدراج الرموز والإيموجي",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + . أو Win + ; · Win + V"
+   },
+   "نسخة ويندوز": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (لوحة الإيموجي موجودة في الاتنين) (تقدير)"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8207,28 +8201,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8242,6 +8218,16 @@
     "rule": "version-mention",
     "value": "Windows 11"
    },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + I · Win + A · Win + N · Win + C · Win + S · Win + R · Win + X · Win + U · Win + Pause/Break · Win + Space · Win + Ctrl + Space · Win + Ctrl + V · Win + Alt + B"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8261,22 +8247,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8285,6 +8259,16 @@
   "id": "p34-7232",
   "title": "داخل Task Manager",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Tab · Alt + E · Ctrl + Shift + N (داخل Task Manager)"
+   },
+   "نسخة ويندوز": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8305,16 +8289,6 @@
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
    },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
    "المصدر": {
     "bucket": "unk",
     "rule": "source-silent",
@@ -8323,8 +8297,6 @@
   },
   "markers": [
    "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
    "المصدر"
   ],
   "empty": []
@@ -8339,6 +8311,16 @@
     "rule": "version-mention",
     "value": "Windows 11"
    },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + Shift + S · Win + PrtScn · PrtScn · Alt + PrtScn · Win + Shift + R"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8358,22 +8340,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8382,6 +8352,21 @@
   "id": "p34-7250",
   "title": "34.10 Xbox Game Bar والألعاب",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + G · Win + Alt + G · Win + Alt + R · Win + Alt + PrtScn · Win + Alt + M · Win + Alt + B"
+   },
+   "نسخة ويندوز": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "Windows 10 22H2 أو أحدث وWindows 11 (بعض ميزات Game Bar تحتاج 22H2+)"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/customize-game-bar-on-windows"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8401,28 +8386,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8431,6 +8398,21 @@
   "id": "p34-7261",
   "title": "34.11 الطرفية (Command Prompt / PowerShell / Terminal)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Ctrl + C · Ctrl + V · Ctrl + A · Ctrl + M · Ctrl + Shift + C · Ctrl + Shift + V · Ctrl + Shift + +/- · Ctrl + Shift + W · Ctrl + Shift + T · Ctrl + Tab · Ctrl + Shift + Arrow · Shift + Arrow · Shift + Home/End · Ctrl + Shift + Home/End"
+   },
+   "نسخة ويندوز": {
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Windows 10 و11 (تقدير)"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec وhttps://learn.microsoft.com/en-us/windows/terminal/customize-settings/actions"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8450,28 +8432,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8485,6 +8449,21 @@
     "rule": "requirement-mention",
     "value": "صلاحيات المسؤول (Administrator)"
    },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + V · Win + Shift + S · Win + Z · Win + Ctrl + D · Win + Shift + Left/Right · Win + . · Win + X ثم اختيار العنصر · Win + Ctrl + Shift + B"
+   },
+   "نسخة ويندوز": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 11 لـ Win + Z وWin + Ctrl + V؛ الباقي في Windows 10 و11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8499,28 +8478,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8534,6 +8495,16 @@
     "rule": "version-mention",
     "value": "Win 10، Windows 11"
    },
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + Z · Win + Alt + Up/Down · Win + N · Win + A · Win + C · Win + W · Win + Shift + R · Win + Ctrl + V · Win + Alt + B · Win + Alt + K"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8553,22 +8524,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8577,6 +8536,21 @@
   "id": "p34-7312",
   "title": "34.14 اختصارات خاصة بالمبرمجين وصناع المحتوى",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + Shift + S · Win + V · Win + . · Win + Ctrl + D · Win + Z · Win + E · Win + R · Win + X ثم A · Win + Shift + M · Ctrl + Shift + Esc · Win + Alt + R"
+   },
+   "نسخة ويندوز": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Windows 10 و11 — Win + Z في Windows 11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8596,28 +8570,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -8626,6 +8582,21 @@
   "id": "p34-7330",
   "title": "قائمة `Win + X` (Power User Menu)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "Win + X (القائمة نفسها؛ أسماء العناصر وترتيبها بيتغيروا حسب الإصدار واللغة)"
+   },
+   "نسخة ويندوز": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "Windows 10 و11"
+   },
+   "المصدر": {
+    "bucket": "doc",
+    "rule": "grounded:doc",
+    "value": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -8645,28 +8616,10 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "نسخة ويندوز": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "نسخة ويندوز",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -11556,6 +11509,16 @@
   "id": "p33-6321",
   "title": "3. الأيقونات والرسوميات والخطوط",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -11580,22 +11543,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -11768,6 +11721,16 @@
   "id": "p33-6443",
   "title": "3. أدوات ذكاء اصطناعي متخصصة",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -11792,22 +11755,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -11898,6 +11851,16 @@
   "id": "p33-6505",
   "title": "3. تعلم اللغات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -11922,22 +11885,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -11946,6 +11899,16 @@
   "id": "p33-6517",
   "title": "4. القراءة والكتب المجانية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -11970,22 +11933,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12035,6 +11988,16 @@
   "id": "p33-6557",
   "title": "2. تعلم البرمجة تفاعلياً",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12059,22 +12022,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12083,6 +12036,16 @@
   "id": "p33-6571",
   "title": "3. توثيق ومراجع برمجية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12107,22 +12070,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12131,6 +12084,16 @@
   "id": "p33-6582",
   "title": "4. أدوات مطورين متخصصة",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12155,22 +12118,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12220,6 +12173,16 @@
   "id": "p33-6619",
   "title": "2. الخصوصية وVPN",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12244,22 +12207,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12268,6 +12221,16 @@
   "id": "p33-6632",
   "title": "3. فحص الملفات والروابط",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12292,22 +12255,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12316,6 +12269,16 @@
   "id": "p33-6643",
   "title": "4. بريد مؤقت (للتسجيل في مواقع بدون كشف بريدك)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12340,22 +12303,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12487,6 +12440,16 @@
   "id": "p33-6720",
   "title": "4. التخزين السحابي",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12511,22 +12474,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12617,6 +12570,16 @@
   "id": "p33-6776",
   "title": "3. الترجمة",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12641,22 +12604,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12665,6 +12618,16 @@
   "id": "p33-6785",
   "title": "4. كتابة الملاحظات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12689,22 +12652,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12713,6 +12666,16 @@
   "id": "p33-6798",
   "title": "1. محركات بحث بديلة",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12737,22 +12700,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12761,6 +12714,16 @@
   "id": "p33-6810",
   "title": "2. أدوات يومية سريعة",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12785,22 +12748,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12809,6 +12762,16 @@
   "id": "p33-6826",
   "title": "3. اختصارات الروابط وأدوات الويب",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12833,22 +12796,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12857,6 +12810,16 @@
   "id": "p33-6837",
   "title": "🎓 للطلاب",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12881,22 +12844,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12905,6 +12858,16 @@
   "id": "p33-6855",
   "title": "🎬 لصناع المحتوى",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12929,22 +12892,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -12953,6 +12906,16 @@
   "id": "p33-6871",
   "title": "👨‍💻 للمبرمجين",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -12977,22 +12940,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13001,6 +12954,16 @@
   "id": "p33-6886",
   "title": "🎮 للاعبين (Gamers)",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13025,22 +12988,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13049,6 +13002,16 @@
   "id": "p33-6901",
   "title": "🎨 للمصممين",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13073,22 +13036,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13097,6 +13050,16 @@
   "id": "p33-6921",
   "title": "1. أدوات تحسين النظام",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13121,22 +13084,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13191,6 +13144,11 @@
     "rule": "source-url",
     "value": "https://getsharex.com"
    },
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13215,16 +13173,11 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار"
+   "الأمر أو المسار",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13238,6 +13191,11 @@
     "rule": "source-url",
     "value": "https://github.com/gorhill/uBlock"
    },
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13262,16 +13220,11 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار"
+   "الأمر أو المسار",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13280,6 +13233,16 @@
   "id": "p33-6987",
   "title": "📊 القسم الثالث عشر: عروض تقديمية وتعاون",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13304,22 +13267,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13328,6 +13281,16 @@
   "id": "p33-7001",
   "title": "📧 القسم الرابع عشر: التواصل والاجتماعات",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13352,22 +13315,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13376,6 +13329,16 @@
   "id": "p33-7012",
   "title": "🧮 القسم الخامس عشر: أدوات رياضية وعلمية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13400,22 +13363,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13424,6 +13377,16 @@
   "id": "p33-7024",
   "title": "دليل المواقع حسب الفئة",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة تجمع عدة مواقع، وروابطها الرسمية في الخطوات"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13448,22 +13411,12 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "المصدر",
+   "التراجع"
   ],
   "empty": []
  },
@@ -13472,6 +13425,16 @@
   "id": "p33-7028",
   "title": "✅ نصائح ختامية",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
+   "المصدر": {
+    "bucket": "text",
+    "rule": "grounded:src",
+    "value": "https://aindrop.io"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13496,22 +13459,11 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
    "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -13525,6 +13477,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer"
    },
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة جدول بدائل لعدة مواقع، مفيش أمر تنفيذي واحد"
+   },
    "نسخة ويندوز": {
     "bucket": "type",
     "rule": "structural",
@@ -13549,16 +13506,11 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على جهازك"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
-   "التراجع",
-   "الأمر أو المسار"
+   "الأمر أو المسار",
+   "التراجع"
   ],
   "empty": []
  },
@@ -14861,6 +14813,11 @@
   "id": "p24-688",
   "title": "🎮 تحسين أداء الألعاب",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — خريطة تنقل داخل الكتاب، مفيش مصدر خارجي"
+   },
    "الخطوات": {
     "bucket": "na",
     "rule": "structural",
@@ -14890,20 +14847,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "الخطوات",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -14912,6 +14864,11 @@
   "id": "p24-702",
   "title": "🔒 تأمين النظام",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — خريطة تنقل داخل الكتاب، مفيش مصدر خارجي"
+   },
    "الخطوات": {
     "bucket": "na",
     "rule": "structural",
@@ -14941,20 +14898,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "الخطوات",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -14963,6 +14915,11 @@
   "id": "p24-716",
   "title": "🧹 تخصيص Windows وإزالة الانتفاخ",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — خريطة تنقل داخل الكتاب، مفيش مصدر خارجي"
+   },
    "الخطوات": {
     "bucket": "na",
     "rule": "structural",
@@ -14992,20 +14949,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "الخطوات",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -15064,6 +15016,11 @@
   "id": "p24-750",
   "title": "💻 بيئة تطوير احترافية",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — خريطة تنقل داخل الكتاب، مفيش مصدر خارجي"
+   },
    "الخطوات": {
     "bucket": "na",
     "rule": "structural",
@@ -15093,20 +15050,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "الخطوات",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -15115,6 +15067,11 @@
   "id": "p24-762",
   "title": "⚙️ أتمتة وإدارة النظام",
   "fills": {
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — خريطة تنقل داخل الكتاب، مفيش مصدر خارجي"
+   },
    "الخطوات": {
     "bucket": "na",
     "rule": "structural",
@@ -15144,20 +15101,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "الخطوات",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -15171,6 +15123,11 @@
     "rule": "inline-path",
     "value": "Settings → System → Storage"
    },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — خريطة تنقل داخل الكتاب، مفيش مصدر خارجي"
+   },
    "نسخة ويندوز": {
     "bucket": "na",
     "rule": "structural",
@@ -15195,19 +15152,14 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "المصدر",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  },
@@ -15226,6 +15178,11 @@
     "rule": "source-url",
     "value": "https://learn.microsoft.com/en-us/windows/client-management/advanced-troubleshooting-boot-problems"
    },
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة قائمة روابط مراجع، مفيش أمر تنفيذي"
+   },
    "مستوى الخطر": {
     "bucket": "type",
     "rule": "structural",
@@ -15245,18 +15202,13 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "الأمر أو المسار"
+   "التراجع"
   ],
   "empty": []
  },
@@ -15270,6 +15222,11 @@
     "rule": "source-url",
     "value": "https://www.ntlite.com/"
    },
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — البطاقة قائمة مصادر وروابط، مفيش أمر تنفيذي"
+   },
    "نسخة ويندوز": {
     "bucket": "na",
     "rule": "structural",
@@ -15294,19 +15251,14 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "الأمر أو المسار"
+   "التراجع"
   ],
   "empty": []
  },
@@ -15315,6 +15267,16 @@
   "id": "p24-762b",
   "title": "جدول التقدير الزمني للتطبيق",
   "fills": {
+   "الأمر أو المسار": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — الجدول الزمني هو محتوى البطاقة، مفيش أمر تنفيذي"
+   },
+   "المصدر": {
+    "bucket": "na",
+    "rule": "grounded:na",
+    "value": "لا ينطبق — جدول زمني داخل الكتاب، مفيش مصدر خارجي"
+   },
    "نسخة ويندوز": {
     "bucket": "na",
     "rule": "structural",
@@ -15339,25 +15301,15 @@
     "bucket": "na",
     "rule": "structural",
     "value": "لا ينطبق — مفيش تغيير على النظام"
-   },
-   "الأمر أو المسار": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
-   },
-   "المصدر": {
-    "bucket": "unk",
-    "rule": "source-silent",
-    "value": "غير مذكور في المصدر"
    }
   },
   "markers": [
+   "الأمر أو المسار",
+   "المصدر",
    "نسخة ويندوز",
    "المتطلبات",
    "النتيجة المتوقعة",
-   "التراجع",
-   "الأمر أو المسار",
-   "المصدر"
+   "التراجع"
   ],
   "empty": []
  }

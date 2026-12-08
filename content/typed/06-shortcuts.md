@@ -32,13 +32,13 @@ Windows 11
 | `Win + X` | فتح قائمة الوصول السريع (Power User Menu) |
 | `Win + Z` | فتح تخطيطات Snap (جديد في Windows 11) |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + D · Win + E · Win + L · Alt + Tab · Win + V · Win + Shift + S · Ctrl + Shift + Esc · Win + I · Win + X · Win + Z
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -51,7 +51,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -67,13 +67,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Win + Up` | تكبير النافذة | تكبير كامل |
 | `Win + Home` | تصغير كل النوافذة ما عدا النشطة | مفيد جداً للتركيز |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + D · Win + M · Win + Shift + M · Alt + F4 · Win + Down · Win + Up · Win + Home
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -100,13 +100,13 @@ Windows 11، Win 11
 | `Win + Alt + Down` | تقسيم النافذة إلى النصف السفلي | **جديد في Windows 11** |
 | `Win + Z` | فتح تخطيطات Snap Layouts | **جديد في Windows 11** — يظهر خيارات تقسيم متعددة |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + Left/Right · Win + Up · Win + Alt + Up · Win + Alt + Down · Win + Z
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -119,7 +119,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -130,13 +130,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Win + Shift + Left/Right` | نقل النافذة إلى الشاشة التالية |
 | `Win + P` | إدارة خيارات العرض (Duplicate/Extend/Second screen only) |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + Shift + Left/Right · Win + P
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -149,7 +149,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -162,13 +162,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Win + Ctrl + F4` | إغلاق سطح المكتب الافتراضي الحالي |
 | `Win + Ctrl + Left/Right` | التنقل بين أسطح المكتب الافتراضية |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + Tab · Win + Ctrl + D · Win + Ctrl + F4 · Win + Ctrl + Left/Right
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -181,7 +181,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -194,13 +194,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Win + Shift + 1, 2, 3...` | فتح نسخة جديدة من التطبيق المثبت |
 | `Win + Ctrl + Shift + 1, 2, 3...` | فتح نسخة التطبيق المثبّت في الموضع المحدد كمسؤول، إذا كان الاختصار مدعوماً ومتاحاً |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + T · Win + 1..9 · Win + Shift + 1..9 · Win + Ctrl + Shift + 1..9
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -213,7 +213,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -230,13 +230,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Delete` | حذف إلى سلة المحذوفات |
 | `Shift + Delete` | حذف نهائي (بدون سلة المحذوفات) |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Ctrl + C · Ctrl + X · Ctrl + V · Ctrl + Z · Ctrl + Y · Ctrl + A · Delete · Shift + Delete
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -249,7 +249,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+لا ينطبق — اختصارات متصفح (Edge/Chrome)، مش خاصة بإصدار Windows
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -277,13 +277,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Ctrl + + / -` | تكبير/تصغير الصفحة |
 | `Ctrl + 0` | إعادة التكبير للوضع الافتراضي |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Ctrl + T · Ctrl + W · Ctrl + Shift + T · Ctrl + Tab · Ctrl + Shift + Tab · Ctrl + 1-8 · Ctrl + 9 · Ctrl + L · Ctrl + K · Ctrl + Shift + N · Ctrl + F · Ctrl + H · Ctrl + J · Ctrl + D · Ctrl + Shift + B · F5 · Ctrl + F5 · Ctrl + +/- · Ctrl + 0
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.google.com/chrome/answer/157179?hl=en وhttps://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge
 ::: end
 
 ::: card
@@ -296,7 +296,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (لوحة الإيموجي موجودة في الاتنين) (تقدير)
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -307,13 +307,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Win + .` أو `Win + ;` | فتح لوحة الإيموجي والرموز |
 | `Win + V` | فتح سجل الحافظة (يحتوي على إيموجي أيضاً) |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + . أو Win + ; · Win + V
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -348,13 +348,13 @@ Windows 11
 | `Win + Ctrl + V` | فتح صفحة إخراج الصوت في Quick Settings | متاح في إصدارات Windows 11 المدعومة؛ قد يختلف التوفر |
 | `Win + Alt + B` | تفعيل/إيقاف HDR | **جديد في Windows 11** |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + I · Win + A · Win + N · Win + C · Win + S · Win + R · Win + X · Win + U · Win + Pause/Break · Win + Space · Win + Ctrl + Space · Win + Ctrl + V · Win + Alt + B
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -367,7 +367,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -379,7 +379,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Alt + E` | إنهاء المهمة المحددة |
 | `Ctrl + Shift + N` | تشغيل مهمة جديدة |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Tab · Alt + E · Ctrl + Shift + N (داخل Task Manager)
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
@@ -412,13 +412,13 @@ Windows 11
 | `Alt + PrtScn` | لقطة للنافذة النشطة فقط | |
 | `Win + Shift + R` | بدء قص فيديو عبر Snipping Tool في إصدارات Windows 11 المدعومة | قد يتطلب تحديثاً حديثاً؛ راجع توفر الأداة وإصدار Windows |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + Shift + S · Win + PrtScn · PrtScn · Alt + PrtScn · Win + Shift + R
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -431,7 +431,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 22H2 أو أحدث وWindows 11 (بعض ميزات Game Bar تحتاج 22H2+)
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -446,13 +446,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Win + Alt + M` | كتم/إلغاء كتم الميكروفون |
 | `Win + Alt + B` | تفعيل/إيقاف HDR (أثناء اللعب) |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + G · Win + Alt + G · Win + Alt + R · Win + Alt + PrtScn · Win + Alt + M · Win + Alt + B
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/customize-game-bar-on-windows
 ::: end
 
 ::: card
@@ -465,7 +465,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 (تقدير)
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -488,13 +488,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Shift + Home/End` | تحديد لبداية/نهاية السطر |
 | `Ctrl + Shift + Home/End` | تحديد لبداية/نهاية الشاشة |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Ctrl + C · Ctrl + V · Ctrl + A · Ctrl + M · Ctrl + Shift + C · Ctrl + Shift + V · Ctrl + Shift + +/- · Ctrl + Shift + W · Ctrl + Shift + T · Ctrl + Tab · Ctrl + Shift + Arrow · Shift + Arrow · Shift + Home/End · Ctrl + Shift + Home/End
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec وhttps://learn.microsoft.com/en-us/windows/terminal/customize-settings/actions
 ::: end
 
 ::: card
@@ -507,7 +507,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 11 لـ Win + Z وWin + Ctrl + V؛ الباقي في Windows 10 و11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -528,13 +528,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Win + Plus/Minus` | تكبير الشاشة (Magnifier) | مفيد لقراءة النصوص الصغيرة أو التفاصيل الدقيقة |
 | `Win + Esc` | إغلاق Magnifier | |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + V · Win + Shift + S · Win + Z · Win + Ctrl + D · Win + Shift + Left/Right · Win + . · Win + X ثم اختيار العنصر · Win + Ctrl + Shift + B
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -566,13 +566,13 @@ Win 10، Windows 11
 | `Win + Alt + B` | تبديل HDR | يتطلب شاشة/إعداداً يدعم HDR؛ راجع إعدادات Windows |
 | `Win + Alt + K` | كتم/إلغاء كتم الميكروفون | **جديد** — في التطبيقات المدعومة |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + Z · Win + Alt + Up/Down · Win + N · Win + A · Win + C · Win + W · Win + Shift + R · Win + Ctrl + V · Win + Alt + B · Win + Alt + K
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -585,7 +585,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11 — Win + Z في Windows 11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -605,13 +605,13 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 | `Ctrl + Shift + Esc` | Task Manager | مراقبة استهلاك الموارد أثناء التطوير |
 | `Win + Alt + R` | تسجيل الشاشة | تسجيل شرح سريع للأكواد |
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + Shift + S · Win + V · Win + . · Win + Ctrl + D · Win + Z · Win + E · Win + R · Win + X ثم A · Win + Shift + M · Ctrl + Shift + Esc · Win + Alt + R
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 
 ::: card
@@ -624,7 +624,7 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 ::: field القسم
 6. الاختصارات
 ::: field نسخة ويندوز
-غير مذكور في المصدر
+Windows 10 و11
 ::: field مستوى الخطر
 منخفض — اختصار كيبورد، مفيش تغيير على النظام
 ::: field المتطلبات
@@ -634,12 +634,12 @@ origin: الجزء الرابع والثلاثون: دليل شامل لاختص
 
 **ملاحظة:** اختيار Terminal (Admin) أو أداة إدارية يفتح صلاحيات مرتفعة؛ استخدمه فقط عند الحاجة وبعد فهم الأمر الذي ستنفذه.
 ::: field الأمر أو المسار
-غير مذكور في المصدر
+Win + X (القائمة نفسها؛ أسماء العناصر وترتيبها بيتغيروا حسب الإصدار واللغة)
 ::: field النتيجة المتوقعة
 بتنفّذ الوظيفة المذكورة في الجدول
 ::: field التراجع
 لا ينطبق — مفيش تغيير على النظام
 ::: field المصدر
-غير مذكور في المصدر
+https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
 ::: end
 

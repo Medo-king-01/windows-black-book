@@ -1,0 +1,230 @@
+{
+ "p34-7050": {
+  "الأمر أو المسار": [
+   "Win + D · Win + E · Win + L · Alt + Tab · Win + V · Win + Shift + S · Ctrl + Shift + Esc · Win + I · Win + X · Win + Z",
+   "src"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7069": {
+  "الأمر أو المسار": [
+   "Win + D · Win + M · Win + Shift + M · Alt + F4 · Win + Down · Win + Up · Win + Home",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "doc"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7081": {
+  "الأمر أو المسار": [
+   "Win + Left/Right · Win + Up · Win + Alt + Up · Win + Alt + Down · Win + Z",
+   "src"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7091": {
+  "الأمر أو المسار": [
+   "Win + Shift + Left/Right · Win + P",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "doc"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7100": {
+  "الأمر أو المسار": [
+   "Win + Tab · Win + Ctrl + D · Win + Ctrl + F4 · Win + Ctrl + Left/Right",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "doc"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7109": {
+  "الأمر أو المسار": [
+   "Win + T · Win + 1..9 · Win + Shift + 1..9 · Win + Ctrl + Shift + 1..9",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "doc"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7136": {
+  "الأمر أو المسار": [
+   "Ctrl + C · Ctrl + X · Ctrl + V · Ctrl + Z · Ctrl + Y · Ctrl + A · Delete · Shift + Delete",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "doc"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7149": {
+  "الأمر أو المسار": [
+   "Ctrl + T · Ctrl + W · Ctrl + Shift + T · Ctrl + Tab · Ctrl + Shift + Tab · Ctrl + 1-8 · Ctrl + 9 · Ctrl + L · Ctrl + K · Ctrl + Shift + N · Ctrl + F · Ctrl + H · Ctrl + J · Ctrl + D · Ctrl + Shift + B · F5 · Ctrl + F5 · Ctrl + +/- · Ctrl + 0",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "لا ينطبق — اختصارات متصفح (Edge/Chrome)، مش خاصة بإصدار Windows",
+   "na"
+  ],
+  "المصدر": [
+   "https://support.google.com/chrome/answer/157179?hl=en وhttps://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge",
+   "doc"
+  ]
+ },
+ "p34-7199": {
+  "الأمر أو المسار": [
+   "Win + . أو Win + ; · Win + V",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11 (لوحة الإيموجي موجودة في الاتنين) (تقدير)",
+   "est"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7206": {
+  "الأمر أو المسار": [
+   "Win + I · Win + A · Win + N · Win + C · Win + S · Win + R · Win + X · Win + U · Win + Pause/Break · Win + Space · Win + Ctrl + Space · Win + Ctrl + V · Win + Alt + B",
+   "src"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7232": {
+  "الأمر أو المسار": [
+   "Tab · Alt + E · Ctrl + Shift + N (داخل Task Manager)",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ]
+ },
+ "p34-7240": {
+  "الأمر أو المسار": [
+   "Win + Shift + S · Win + PrtScn · PrtScn · Alt + PrtScn · Win + Shift + R",
+   "src"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7250": {
+  "الأمر أو المسار": [
+   "Win + G · Win + Alt + G · Win + Alt + R · Win + Alt + PrtScn · Win + Alt + M · Win + Alt + B",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 22H2 أو أحدث وWindows 11 (بعض ميزات Game Bar تحتاج 22H2+)",
+   "doc"
+  ],
+  "المصدر": [
+   "https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/customize-game-bar-on-windows",
+   "doc"
+  ]
+ },
+ "p34-7261": {
+  "الأمر أو المسار": [
+   "Ctrl + C · Ctrl + V · Ctrl + A · Ctrl + M · Ctrl + Shift + C · Ctrl + Shift + V · Ctrl + Shift + +/- · Ctrl + Shift + W · Ctrl + Shift + T · Ctrl + Tab · Ctrl + Shift + Arrow · Shift + Arrow · Shift + Home/End · Ctrl + Shift + Home/End",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11 (تقدير)",
+   "est"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec وhttps://learn.microsoft.com/en-us/windows/terminal/customize-settings/actions",
+   "doc"
+  ]
+ },
+ "p34-7280": {
+  "الأمر أو المسار": [
+   "Win + V · Win + Shift + S · Win + Z · Win + Ctrl + D · Win + Shift + Left/Right · Win + . · Win + X ثم اختيار العنصر · Win + Ctrl + Shift + B",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 11 لـ Win + Z وWin + Ctrl + V؛ الباقي في Windows 10 و11",
+   "src"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7297": {
+  "الأمر أو المسار": [
+   "Win + Z · Win + Alt + Up/Down · Win + N · Win + A · Win + C · Win + W · Win + Shift + R · Win + Ctrl + V · Win + Alt + B · Win + Alt + K",
+   "src"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7312": {
+  "الأمر أو المسار": [
+   "Win + Shift + S · Win + V · Win + . · Win + Ctrl + D · Win + Z · Win + E · Win + R · Win + X ثم A · Win + Shift + M · Ctrl + Shift + Esc · Win + Alt + R",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11 — Win + Z في Windows 11",
+   "src"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ },
+ "p34-7330": {
+  "الأمر أو المسار": [
+   "Win + X (القائمة نفسها؛ أسماء العناصر وترتيبها بيتغيروا حسب الإصدار واللغة)",
+   "src"
+  ],
+  "نسخة ويندوز": [
+   "Windows 10 و11",
+   "doc"
+  ],
+  "المصدر": [
+   "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+   "doc"
+  ]
+ }
+}
