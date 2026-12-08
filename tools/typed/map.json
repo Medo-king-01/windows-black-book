@@ -434,7 +434,7 @@
   "entry": "🎮 تحسين أداء الألعاب",
   "entry_index": 1,
   "line": 688,
-  "target": "nowhere",
+  "target": "refs",
   "words": 50,
   "langs": [],
   "source": "section"
@@ -448,7 +448,7 @@
   "entry": "🔒 تأمين النظام",
   "entry_index": 2,
   "line": 702,
-  "target": "nowhere",
+  "target": "refs",
   "words": 43,
   "langs": [],
   "source": "section"
@@ -462,7 +462,7 @@
   "entry": "🧹 تخصيص Windows وإزالة الانتفاخ",
   "entry_index": 3,
   "line": 716,
-  "target": "nowhere",
+  "target": "refs",
   "words": 49,
   "langs": [],
   "source": "section"
@@ -476,7 +476,7 @@
   "entry": "🔧 حل مشكلة حالية",
   "entry_index": 4,
   "line": 730,
-  "target": "nowhere",
+  "target": "refs",
   "words": 78,
   "langs": [],
   "source": "section"
@@ -490,7 +490,7 @@
   "entry": "💻 بيئة تطوير احترافية",
   "entry_index": 5,
   "line": 750,
-  "target": "nowhere",
+  "target": "refs",
   "words": 34,
   "langs": [],
   "source": "section"
@@ -504,7 +504,7 @@
   "entry": "⚙️ أتمتة وإدارة النظام",
   "entry_index": 6,
   "line": 762,
-  "target": "nowhere",
+  "target": "refs",
   "words": 105,
   "langs": [],
   "source": "section"
@@ -518,7 +518,7 @@
   "entry": "24.2. جدول الصيانة الدورية",
   "entry_index": 1,
   "line": 783,
-  "target": "nowhere",
+  "target": "refs",
   "words": 244,
   "langs": [],
   "source": "section"
@@ -6185,7 +6185,7 @@
   "entry": "وثائق Microsoft الرسمية",
   "entry_index": 1,
   "line": 7485,
-  "target": "nowhere",
+  "target": "refs",
   "words": 332,
   "langs": [],
   "source": "section"
@@ -6199,7 +6199,7 @@
   "entry": "مصادر إضافية",
   "entry_index": 1,
   "line": 7543,
-  "target": "nowhere",
+  "target": "refs",
   "words": 24,
   "langs": [],
   "source": "section"

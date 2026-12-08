@@ -37,12 +37,14 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
   function typedNav() {
     const typed = book.typed;
     if (!typed?.sections?.length) return '';
-    const open = state.openGroups.has('typed');
+    const open = store.get('typedOpen', true) || state.openGroups.has('typed');
+    const index = `<li class="nav-typed nav-typed-index" data-search="فهرس الأقسام النوعية"><a class="nav-typed-link" href="#/t">
+      <span class="n">${icon('layers')}</span><span>فهرس الأقسام</span><span class="mono">${typed.stats.cards}</span></a></li>`;
     return `<div class="nav-group ${open ? 'open' : ''}" data-group="typed">
       <button type="button" aria-expanded="${open}">${icon('layers')}<span>الأقسام النوعية</span>
         <span class="count">${typed.stats.cards}</span>${icon('chev', 'icon chev')}</button>
-      <ul class="nav-list">${typed.sections.map((section, i) => `<li class="nav-typed" data-search="${esc(normalize(section.title))}">
-        <a class="nav-typed-link" href="#/t/${section.id}"><span class="n">${String(i + 1).padStart(2, '0')}</span><span>${esc(section.title.replace(/^\d+\.\s*/, ''))}</span>${section.converted ? `<span class="done on">${icon('check')}</span>` : ''}</a></li>`).join('')}</ul>
+      <ul class="nav-list">${index}${typed.sections.map((section, i) => `<li class="nav-typed" data-search="${esc(normalize(section.title + ' ' + (section.simple || '')))}">
+        <a class="nav-typed-link" href="#/t/${section.id}" title="${esc(section.simple || '')}"><span class="n">${String(i + 1).padStart(2, '0')}</span><span>${esc(section.title.replace(/^\d+\.\s*/, ''))}</span><span class="mono">${section.cards.length}</span></a></li>`).join('')}</ul>
     </div>`;
   }
 
@@ -54,7 +56,11 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
       link.classList.toggle('active', sameChapter && sameSection);
     });
     $('#nav-home').classList.toggle('active', !route.c && !route.t);
-    $$('.nav-typed-link').forEach((link) => link.classList.toggle('active', Boolean(route.t) && link.getAttribute('href') === '#/t/' + route.t));
+    $$('.nav-typed-link').forEach((link) => {
+      const href = link.getAttribute('href');
+      const onIndex = href === '#/t' && !route.c && !route.page && (route.t || '') === '';
+      link.classList.toggle('active', onIndex || (Boolean(route.t) && href === '#/t/' + route.t));
+    });
     if (route.c) {
       const group = groupOf[route.c];
       const element = group && $(`.nav-group[data-group="${group.id}"]`);
@@ -135,7 +141,7 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
         <button type="button" aria-expanded="true">${icon('star')}<span>المفضلة</span><span class="count">${favoriteChapters.length + favoriteSections.length}</span></button>
         <ul class="nav-list">${favoriteItems}</ul>
       </div>` : '';
-    $('#nav-groups').innerHTML = typedNav() + book.groups.map((group) => {
+    $('#nav-groups').innerHTML = typedNav() + `<div class="nav-sep" role="presentation"><span>الفهرس الموضوعي — الفصول الأصلية</span></div>` + book.groups.map((group) => {
       const open = state.openGroups.has(group.id);
       const readCount = group.chapters.filter((key) => state.read.has(key)).length;
       return `<div class="nav-group ${open ? 'open' : ''}" data-group="${group.id}">
@@ -152,6 +158,7 @@ export function createNavigation({ book, state, save, groupOf, order, normalize,
       button.setAttribute('aria-expanded', String(groupElement.classList.contains('open')));
       if (id !== 'fav') {
         groupElement.classList.contains('open') ? state.openGroups.add(id) : state.openGroups.delete(id);
+        if (id === 'typed') store.set('typedOpen', groupElement.classList.contains('open'));
         save();
       }
     }));

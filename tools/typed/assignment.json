@@ -22,8 +22,8 @@
   "p2|4": "repair",
   "p2|5": "apps",
   "p2|6": "commands",
-  "p24|1": "nowhere",
-  "p24|2": "nowhere",
+  "p24|1": "refs",
+  "p24|2": "refs",
   "p3|1": "commands",
   "p3|2": "commands",
   "p3|3": "commands",
@@ -247,8 +247,8 @@
   "appD|8": "concepts",
   "appD|9": "concepts",
   "appD|10": "concepts",
-  "appE|1": "nowhere",
-  "appE|2": "nowhere"
+  "appE|1": "refs",
+  "appE|2": "refs"
  },
  "entries": {
   "intro|6|1": "settings",

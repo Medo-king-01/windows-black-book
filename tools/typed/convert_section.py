@@ -224,6 +224,12 @@ def main(section_id: str):
               for c in chapters
               for si, sec in enumerate(c["sections"], 1)
               for ei, ent in enumerate(sec["entries"] or [sec], 1)}
+    # A chapter with no #### sections is one entry of its own (appendix A/B/C, the outro).
+    for c in chapters:
+        if not c["sections"]:
+            by_key[(c["key"], 0, 0)] = (c, {"title": ""}, {"title": c["title"], "text": c["text"],
+                                                          "line": c["line"], "lines": c["lines"],
+                                                          "langs": c["langs"]})
     rows = [r for r in rows if r["target"] == section_id]
     section_title = taxonomy.SECTION_TITLE[section_id]
     cards, problems, empty_counts = [], [], Counter()

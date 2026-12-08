@@ -55,11 +55,21 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
     const parts = h.split('/').filter(Boolean);
     if (parts[0] === 'c' && B.chapters[parts[1]]) return { c: parts[1], s: parts[2] || '' };
     if (parts[0] === 't') return { c: '', s: '', t: parts[1] || '', card: parts[2] || '' };
+    if (parts[0] === 'end') return { c: '', s: '', page: 'end' };
     return { c: '', s: parts[0] === 'home' ? parts[1] || '' : '' };
   }
   function route() {
     const r = parseRoute();
-    document.body.classList.toggle('reader-active', Boolean(r.c) || Boolean(r.t));
+    document.body.classList.toggle('reader-active', Boolean(r.c) || Boolean(r.t) || Boolean(r.page));
+    if (r.page) {
+      currentChapter = null;
+      $('#view').innerHTML = typedView.renderPage(r.page);
+      typedView.bind($('#view'));
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      $('#progress-line').style.width = '0';
+      markActiveNav();
+      return;
+    }
     if (r.t !== undefined) {
       currentChapter = null;
       renderTypedRoute(r.t, r.card);
@@ -167,7 +177,9 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
           .map(([ic, n, l], i) => `<div class="card stat rise" style="--i:${i + 1}">${icon(ic)}<b data-count="${n}">0</b><span>${l}</span></div>`).join('')}
       </div>
 
-      <div class="sec-h"><div><span class="tag">01 · BEFORE YOU START</span><h2>قبل أي تعديل</h2><p>إرشادات مرنة قبل التغييرات المؤثرة؛ ما يلزم منها يعتمد على الإجراء.</p></div></div>
+      ${typedHomeBlock()}
+
+      <div class="sec-h"><div><span class="tag">02 · BEFORE YOU START</span><h2>قبل أي تعديل</h2><p>إرشادات مرنة قبل التغييرات المؤثرة؛ ما يلزم منها يعتمد على الإجراء.</p></div></div>
       <div class="safety">
         <div class="card">
           <div class="warn-banner">${icon('alert')}<span>${esc(m.warning)}</span></div>
@@ -182,7 +194,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
         </div>
       </div>
 
-      <div class="sec-h"><div><span class="tag">02 · DECISION MAP</span><h2>إلى أين تريد الذهاب؟</h2><p>اختر هدفك وانتقل مباشرة إلى القسم المناسب.</p></div></div>
+      <div class="sec-h"><div><span class="tag">03 · DECISION MAP</span><h2>إلى أين تريد الذهاب؟</h2><p>اختر هدفك وانتقل مباشرة إلى القسم المناسب.</p></div></div>
       <div class="decisions">
         ${B.decisions.map((d, i) => `<div class="card decision rise" style="--i:${i}">
           <h3><span class="e">${d.emoji}</span>${esc(d.goal)}</h3>
@@ -190,7 +202,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
         </div>`).join('')}
       </div>
 
-      <div class="sec-h"><div><span class="tag">03 · BOOK PARTS</span><h2>أبواب الكتاب</h2><p>${B.groups.length} أبواب موضوعية تنظّم ${total} فصلاً وملحقاً في تسلسل واضح.</p></div></div>
+      <div class="sec-h"><div><span class="tag">04 · TOPIC INDEX</span><h2>الفهرس الموضوعي — الفصول الأصلية</h2><p>${B.groups.length} أبواب موضوعية تنظّم ${total} فصلاً وملحقاً. المسار القديم باقٍ ويعمل كما هو، والفهرس النوعي فوقه هو الأساس.</p></div></div>
       <div class="groups">
         ${B.groups.map((g, i) => {
           const done = g.chapters.filter((k) => state.read.has(k)).length;
@@ -201,7 +213,7 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
           </article>`;
         }).join('')}
       </div>
-      ${typedHomeBlock()}`;
+      `;
 
     $$('[data-check]').forEach((cb) => cb.addEventListener('change', () => {
       state.checks[cb.dataset.check] = cb.checked;
@@ -220,14 +232,14 @@ import { copyText, bindCodeCopyButtons } from '../features/clipboard/clipboard.j
   function typedHomeBlock() {
     const t = B.typed;
     if (!t?.sections?.length) return '';
-    const done = t.sections.filter((s) => s.converted).length;
-    return `<div class="sec-h"><div><span class="tag">04 · TYPE SECTIONS</span><h2>الأقسام النوعية</h2><p>نفس المحتوى مرتباً بحسب نوع المادة: ${t.sections.length} أقسام، ${done} منها محوَّل إلى بطاقات حتى الآن (${fmt(t.stats.cards)} بطاقة).</p></div></div>
+    return `<div class="sec-h"><div><span class="tag">01 · TYPE SECTIONS</span><h2>الفهرس النوعي</h2><p>المحتوى كله مرتباً بحسب نوع المادة: ${t.sections.length} أقسام و${fmt(t.stats.cards)} بطاقة، كل بطاقة تبدأ بشرح مبسّط «ببساطة» ثم الحقول التسعة.</p></div>
+        <a class="btn ghost" href="#/end">${icon('book')}خاتمة الكتاب</a></div>
       <div class="typed-grid">
-        ${t.sections.map((s, i) => `<a class="card typed-card ${s.converted ? '' : 'soon'}" href="#/t/${s.id}" style="--i:${i}">
+        ${t.sections.map((s, i) => `<a class="card typed-card" href="#/t/${s.id}" style="--i:${i}">
           <span class="typed-num mono">${String(i + 1).padStart(2, '0')}</span>
           <h3>${esc(s.title.replace(/^\d+\.\s*/, ''))}</h3>
-          <p>${esc(s.desc)}</p>
-          <div class="typed-meta">${s.converted ? `<span class="chip teal">${fmt(s.cards.length)} بطاقة</span>` : '<span class="chip">لم يُحوَّل بعد</span>'}</div>
+          <p class="typed-simple">${esc(s.simple || s.desc)}</p>
+          <div class="typed-meta"><span class="chip teal">${fmt(s.cards.length)} بطاقة</span><span class="chip mono">${fmt(s.words)} كلمة</span></div>
         </a>`).join('')}
       </div>`;
   }
