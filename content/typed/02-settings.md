@@ -43,7 +43,7 @@ Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ←
 ::: field النتيجة المتوقعة
 البرامج المعطّلة ما بتشتغلش تلقائياً مع الإقلاع، فيقل عدد العمليات وقت الإقلاع (تقدير)
 ::: field التراجع
-Task Manager ← Startup apps ← اختر البرنامج ← Enable
+Task Manager ← Startup apps ← اختر البرنامج ← Enable (تقدير)
 ::: field المصدر
 https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows
 ::: end
