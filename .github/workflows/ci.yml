@@ -40,7 +40,48 @@ jobs:
         run: python tools/build.py
 
       - name: Verify generated data is committed
-        run: git diff --exit-code -- data/generated/book.js
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def load(text):
+              text = text.removeprefix("window.BOOK = ").strip().removesuffix(";")
+              return json.loads(text)
+
+          committed = load(subprocess.check_output(
+              ["git", "show", "HEAD:data/generated/book.js"], text=True
+          ))
+          rebuilt = load(Path("data/generated/book.js").read_text(encoding="utf-8"))
+
+          differences = []
+          def compare(left, right, path="$"):
+              if type(left) is not type(right):
+                  differences.append((path, repr(left)[:160], repr(right)[:160]))
+              elif isinstance(left, dict):
+                  for key in sorted(set(left) | set(right)):
+                      if key not in left or key not in right:
+                          differences.append((f"{path}.{key}", "missing" if key not in left else "present",
+                                               "missing" if key not in right else "present"))
+                      else:
+                          compare(left[key], right[key], f"{path}.{key}")
+              elif isinstance(left, list):
+                  if len(left) != len(right):
+                      differences.append((f"{path}.length", str(len(left)), str(len(right))))
+                  for index, (a, b) in enumerate(zip(left, right)):
+                      compare(a, b, f"{path}[{index}]")
+              elif left != right:
+                  differences.append((path, repr(left)[:160], repr(right)[:160]))
+
+          compare(committed, rebuilt)
+          if differences:
+              print("Generated book differs from committed data:")
+              for item in differences[:30]:
+                  print(" -", *item)
+              raise SystemExit(1)
+          print("Generated book matches the committed artifact.")
+          PY
 
       - name: Run JavaScript unit tests
         run: npm test
