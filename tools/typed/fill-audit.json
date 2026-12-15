@@ -3338,9 +3338,9 @@
     "value": "البرامج المعطّلة ما بتشتغلش تلقائياً مع الإقلاع، فيقل عدد العمليات وقت الإقلاع (تقدير)"
    },
    "التراجع": {
-    "bucket": "text",
-    "rule": "grounded:src",
-    "value": "Task Manager ← Startup apps ← اختر البرنامج ← Enable"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Task Manager ← Startup apps ← اختر البرنامج ← Enable (تقدير)"
    },
    "الأمر أو المسار": {
     "bucket": "text",
