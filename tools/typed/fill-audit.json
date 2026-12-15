@@ -3343,9 +3343,9 @@
     "value": "Task Manager ← Startup apps ← اختر البرنامج ← Enable (تقدير)"
    },
    "الأمر أو المسار": {
-    "bucket": "text",
-    "rule": "grounded:src",
-    "value": "Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ← Disable"
+    "bucket": "est",
+    "rule": "grounded:est",
+    "value": "Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ← Disable (تقدير)"
    }
   },
   "markers": [],
