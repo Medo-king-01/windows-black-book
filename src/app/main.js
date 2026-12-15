@@ -70,7 +70,11 @@ import { applyBidi } from '../utils/bidi.js';
     return sectionId ? `#/t/${sectionId}` : '#/t';
   }
   function parseRoute() {
-    const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+    const rawHash = location.hash.replace(/^#\/?/, '');
+    // A malformed percent-escape in a manually edited URL must not prevent the reader
+    // from booting; treat it as an unknown route and fall back to the home view.
+    let h;
+    try { h = decodeURIComponent(rawHash); } catch { h = ''; }
     const parts = h.split('/').filter(Boolean);
     // Old topic chapters are no longer served: every #/c/<chapter> link redirects to the
     // typed section that now holds that chapter's content.
