@@ -89,7 +89,6 @@ export function createSearch({ book, order, parseRoute, scrollToId, setNav }) {
         score += Math.min(entry.n.split(term).length - 1, 6);
       });
       if (entry.nt.includes(query)) score += 15;
-      if (!entry.id) score -= 2;
       hits.push({ entry, score });
     }
     hits.sort((a, b) => b.score - a.score);

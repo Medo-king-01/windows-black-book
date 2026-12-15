@@ -1,0 +1,90 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "audit/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Rebuild generated book data
+        run: python tools/build.py
+
+      - name: Verify generated data is committed
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          def load(text):
+              text = text.removeprefix("window.BOOK = ").strip().removesuffix(";")
+              return json.loads(text)
+
+          committed = load(subprocess.check_output(
+              ["git", "show", "HEAD:data/generated/book.js"], text=True
+          ))
+          rebuilt = load(Path("data/generated/book.js").read_text(encoding="utf-8"))
+
+          differences = []
+          def compare(left, right, path="$"):
+              if type(left) is not type(right):
+                  differences.append((path, repr(left)[:160], repr(right)[:160]))
+              elif isinstance(left, dict):
+                  for key in sorted(set(left) | set(right)):
+                      if key not in left or key not in right:
+                          differences.append((f"{path}.{key}", "missing" if key not in left else "present",
+                                               "missing" if key not in right else "present"))
+                      else:
+                          compare(left[key], right[key], f"{path}.{key}")
+              elif isinstance(left, list):
+                  if len(left) != len(right):
+                      differences.append((f"{path}.length", str(len(left)), str(len(right))))
+                  for index, (a, b) in enumerate(zip(left, right)):
+                      compare(a, b, f"{path}[{index}]")
+              elif left != right:
+                  differences.append((path, repr(left)[:160], repr(right)[:160]))
+
+          compare(committed, rebuilt)
+          if differences:
+              print("Generated book differs from committed data:")
+              for item in differences[:30]:
+                  print(" -", *item)
+              raise SystemExit(1)
+          print("Generated book matches the committed artifact.")
+          PY
+
+      - name: Run JavaScript unit tests
+        run: npm test
+
+      - name: Run Python build and integration tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
