@@ -39,7 +39,7 @@ Task Manager — مفيش صلاحيات مسؤول مطلوبة لتعطيل ب
 
 📚 **مرجع:** [Microsoft - Tips to improve PC performance](https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows)
 ::: field الأمر أو المسار
-Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ← Disable
+Ctrl + Shift + Esc ← تبويب Startup apps ← اختر البرنامج ← Disable (تقدير)
 ::: field النتيجة المتوقعة
 البرامج المعطّلة ما بتشتغلش تلقائياً مع الإقلاع، فيقل عدد العمليات وقت الإقلاع (تقدير)
 ::: field التراجع
