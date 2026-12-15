@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "audit/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Rebuild generated book data
+        run: python tools/build.py
+
+      - name: Verify generated data is committed
+        run: git diff --exit-code -- data/generated/book.js
+
+      - name: Run JavaScript unit tests
+        run: npm test
+
+      - name: Run Python build and integration tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
