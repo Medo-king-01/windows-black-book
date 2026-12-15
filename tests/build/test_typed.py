@@ -145,7 +145,7 @@ class TypedSectionTests(unittest.TestCase):
             for field, fill in self.audit[card["id"]]["fills"].items():
                 value = fill["value"]
                 bucket = fill["bucket"]
-                self.assertIn(bucket, ("text", "doc", "type", "na", "unk"), f"{card['id']}.{field}")
+                self.assertIn(bucket, ("text", "doc", "type", "est", "na", "unk"), f"{card['id']}.{field}")
                 if bucket == "text":
                     # a quote must appear in the entry, or be the book's own legend line for a
                     # marker the entry carries, or that line plus the source's own wording
@@ -157,6 +157,9 @@ class TypedSectionTests(unittest.TestCase):
                                     f"{card['id']}.{field} quotes text that is not in the source: {value[:50]}")
                 elif bucket == "doc":
                     self.assertIn(value, allowed_doc, f"{card['id']}.{field} uses an unverified reference")
+                elif bucket == "est":
+                    # Estimates must be explicitly labelled; they cannot masquerade as verified facts.
+                    self.assertIn("تقدير", value, f"{card['id']}.{field} has an unlabelled estimate")
                 elif bucket in ("na", "unk"):
                     self.assertTrue(value.startswith(MARKER_PREFIX) or value == MARKER_SILENT,
                                     f"{card['id']}.{field} marker is not a marker: {value[:40]}")
